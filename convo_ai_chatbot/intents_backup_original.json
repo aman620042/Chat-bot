@@ -1,0 +1,2826 @@
+[{"tag":"greeting","patterns":{"en":["Hi","Hello","Hey","Hey there","Hi there","Hello there","Good morning","Good afternoon","Good evening","Greetings","What's up","How are you","Howdy","Welcome","hii","yo","sup","wassup","gday","cheers","nice to meet you","how's it going","what's new"],"hi":["नमस्ते","नमस्कार","हेलो","हाय","आप कैसे हो","कैसे हो","आप कैसे हैं","क्या हाल है","क्या चल रहा है","शुभ प्रभात","शुभ संध्या","सलाम","प्रणाम","नमस्ते जी","आपका स्वागत है"],"kn":["ನಮಸ್ಕಾರ","ಹೆಲೋ","ಹಾಯ್","ನೀವು ಹೇಗಿದ್ದೀರಾ","ಶುಭೋದಯ","ಶುಭ ಸಂಜೆ","ಪ್ರಣಾಮ","ಸ್ವಾಗತ","ಹೆಲೋ ದೇರ್","ಏನು ಸುದ್ದಿ","ಹೇಗಿದ್ದೀರಾ","ಏನು ಬರುತ್ತೆ"]},"responses":{"en":["Hello! How can I help you with your studies today? I can answer questions about programming, data structures, algorithms, web development, and other computer science subjects!"],"hi":["नमस्ते! मैं आज आपकी पढ़ाई में कैसे मदद कर सकता हूं? मैं प्रोग्रामिंग, डेटा स्ट्रक्चर, एल्गोरिद्म, वेब डेवलपमेंट और अन्य कंप्यूटर साइंस विषयों के बारे में सवालों का जवाब दे सकता हूं!"],"kn":["ನಮಸ್ಕಾರ! ಇಂದು ನಿಮ್ಮ ಅಧ್ಯಯನದಲ್ಲಿ ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು? ಪ್ರೋಗ್ರಾಮಿಂಗ್, ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್, ಅಲ್ಗೊರಿದಮ್, ವೆಬ್ ಡೆವಲಪ್ಮೆಂಟ್ ಮತ್ತು ಇತರ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ವಿಷಯಗಳ ಬಗ್ಗೆ ಪ್ರಶ್ನೆಗಳಿಗೆ ನಾನು ಉತ್ತರ ಕೊಡಬಹುದು!"]}},{"tag":"array","patterns":{"en":["What is array?","Define array","Explain array in data structures","Array definition","What do you mean by array?","Tell me about arrays","Array in DSA","What is an array in programming?","Array data structure explanation","How does array work?","Array basics","Introduction to arrays","Array concept","What are arrays used for?","Array storage","Array memory","Array indexing","How to access array elements?","Array traversal","1D array","2D array","Multi-dimensional array","Array types","Types of arrays","Array vs linked list","Difference between array and linked list","Array insertion","Array deletion","Array searching","Array sorting","Array operations","Static array","Dynamic array","Array advantages","Array disadvantages","Array complexity","Time complexity of array","Space complexity of array","Array in C","Array in Java","Array in Python","Jagged array","Array initialization","Array declaration","Array size","Array bounds","Array overflow","Array underflow","Array manipulation","Sparse array","Dense array"],"hi":["ऐरे क्या है?","ऐरे की परिभाषा","ऐरे समझाइए","ऐरे क्या होता है","ऐरे का मतलब क्या है","ऐरे के बारे में बताइए","डेटा स्ट्रक्चर में ऐरे","प्रोग्रामिंग में ऐरे क्या है","ऐरे कैसे काम करता है","ऐरे के प्रकार","1D ऐरे","2D ऐरे","मल्टी-डायमेंशनल ऐरे","ऐरे और लिंक्ड लिस्ट में अंतर","ऐरे के फायदे","ऐरे के नुकसान","ऐरे में सर्चिंग","ऐरे में सॉर्टिंग","ऐरे ऑपरेशन","स्टैटिक ऐरे","डायनामिक ऐरे","ऐरे इंडेक्सिंग","ऐरे मेमोरी","ऐरे का उपयोग","ऐरे कैसे बनाते हैं","ऐरे एलिमेंट कैसे एक्सेस करें","ऐरे ट्रैवर्सल","ऐरे डिक्लेरेशन","ऐरे इनिशियलाइजेशन","ऐरे में इंसर्शन","ऐरे में डिलीशन","ऐरे का टाइम कॉम्प्लेक्सिटी","ऐरे का स्पेस कॉम्प्लेक्सिटी","C में ऐरे","Java में ऐरे","Python में ऐरे","ऐरे का साइज","ऐरे बाउंड्स","जैगड ऐरे","स्पार्स ऐरे","ऐरे की विशेषताएं","ऐरे का इतिहास","ऐरे कब उपयोग करें","ऐरे का उदाहरण","ऐरे प्रोग्राम","ऐरे कोड"],"kn":["ಅರೇ ಎಂದರೇನು?","ಅರೇ ವಿವರಣೆ","ಅರೇ ವಿವರಿಸಿ","ಅರೇ ಅರ್ಥ","ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್‌ನಲ್ಲಿ ಅರೇ","ಅರೇ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?","ಅರೇ ಪ್ರಕಾರಗಳು","1D ಅರೇ","2D ಅರೇ","ಮಲ್ಟಿ-ಡೈಮೆನ್ಷನಲ್ ಅರೇ","ಅರೇ ಮತ್ತು ಲಿಂಕ್ಡ್ ಲಿಸ್ಟ್ ವ್ಯತ್ಯಾಸ","ಅರೇ ಅನುಕೂಲಗಳು","ಅರೇ ಅನಾನುಕೂಲಗಳು","ಅರೇ ಸರ್ಚಿಂಗ್","ಅರೇ ಸೋರ್ಟಿಂಗ್","ಅರೇ ಆಪರೇಷನ್","ಸ್ಟ್ಯಾಟಿಕ್ ಅರೇ","ಡೈನಾಮಿಕ್ ಅರೇ","ಅರೇ ಇಂಡೆಕ್ಸಿಂಗ್","ಅರೇ ಮೆಮರಿ","ಅರೇ ಬಳಕೆ","ಅರೇ ಡಿಕ್ಲೇರೇಶನ್","ಅರೇ ಇನಿಶಿಯಲೈಜೇಶನ್","ಅರೇ ಟ್ರಾವರ್ಸಲ್","ಅರೇ ಇನ್ಸರ್ಶನ್","ಅರೇ ಡಿಲೀಶನ್","ಅರೇ ಟೈಮ್ ಕಾಂಪ್ಲೆಕ್ಸಿಟಿ","C ನಲ್ಲಿ ಅರೇ","Java ನಲ್ಲಿ ಅರೇ","Python ನಲ್ಲಿ ಅರೇ","ಜ್ಯಾಗ್ಡ್ ಅರೇ","ಸ್ಪಾರ್ಸ್ ಅರೇ","ಅರೇ ಉದಾಹರಣೆ","ಅರೇ ಪ್ರೋಗ್ರಾಂ","ಅರೇ ಸ್ಪೇಸ್ ಕಾಂಪ್ಲೆಕ್ಸಿಟಿ"]},"responses":{"en":["Definition: An array is a collection of elements stored at contiguous memory locations.\nTypes: 1D, 2D, Multi-dimensional arrays.\nDifference: Array vs Linked List – array has fixed size, linked list is dynamic.\nUses: Used in searching, sorting, and storing homogeneous data."],"hi":["परिभाषा: ऐरे समान प्रकार के डेटा का संग्रह है जो निरंतर मेमोरी में संग्रहीत होता है।\nप्रकार: 1D, 2D, मल्टी-डायमेंशनल।\nअंतर: ऐरे का आकार स्थिर होता है, लिंक्ड लिस्ट गतिशील होती है।\nउपयोग: सर्चिंग और सॉर्टिंग में उपयोग।"],"kn":["ವಿವರಣೆ: ಅರೇ ಎಂದರೆ ನಿರಂತರ ಮೆಮರಿಯಲ್ಲಿ ಸಂಗ್ರಹಿಸಲಾದ ಡೇಟಾ ಸಂಗ್ರಹ.\nಪ್ರಕಾರಗಳು: 1D, 2D, ಮಲ್ಟಿ-ಡೈಮೆನ್ಷನಲ್.\nವ್ಯತ್ಯಾಸ: ಅರೇ ಸ್ಥಿರ ಗಾತ್ರ, ಲಿಂಕ್ಡ್ ಲಿಸ್ಟ್ ಡೈನಾಮಿಕ್.\nಬಳಕೆ: ಸರ್ಚಿಂಗ್ ಮತ್ತು ಸೋರ್ಟಿಂಗ್‌ನಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."]}},
+  {"tag":"machine_learning_definition","patterns":{"en":["What is machine learning?","What is ML?","Define ML","Explain machine learning","Machine learning definition","What is ml","ml definition","Types of ML","Supervised learning","Unsupervised learning","Reinforcement learning","ML basics","ML vs AI","Machine learning algorithms"],"hi":["मशीन लर्निंग क्या है?","ML क्या है?","मशीन लर्निंग की परिभाषा","ML समझाइए","Machine learning definition","ML types","Supervised learning","Unsupervised learning"],"kn":["ಮಶೀನ್ ಲರ್ನಿಂಗ್ ಎಂದರೇನು?","ML ಎಂದರೇನು?","ಮಶೀನ್ ಲರ್ನಿಂಗ್ ವಿವರಣೆ","ML ಬೇಸಿಕ್ಸ್","ಸೂಪರ್‌ವೈಸ್ಡ್ ಲರ್ನಿಂಗ್"]},"responses":{"en":["Machine Learning (ML) is a subset of AI where systems learn from data patterns without being explicitly programmed. Key types: Supervised (labeled data), Unsupervised (patterns), Reinforcement (rewards). Algorithms improve automatically with experience. ML vs AI: ML is AI's learning method."],"hi":["मशीन लर्निंग (ML) AI का उपसमुच्चय है जहाँ सिस्टम डेटा से सीखते हैं बिना स्पष्ट प्रोग्रामिंग के। प्रकार: Supervised, Unsupervised, Reinforcement। ML vs AI: ML AI का सीखने का तरीका है।"],"kn":["ಮಶೀನ್ ಲರ್ನಿಂಗ್ (ML) AI ಉಪಗಣ. ಸಿಸ್ಟಮ್‌ಗಳು ಸ್ಪಷ್ಟ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಇಲ್ಲದೆ ಡೇಟಾ ಮಾದರಿಗಳಿಂದ ಕಲಿಯುತ್ತವೆ. ಪ್ರಕಾರ: Supervised, Unsupervised. ML vs AI: ML AI ಕಲಿಕೆ ವಿಧಾನ."]}}
+]
+[
+  {
+    "tag": "programming_in_c",
+    "patterns": {
+      "en": [
+        "What is C language?",
+        "Explain C programming",
+        "History of C language",
+        "Features of C",
+        "C vs C++",
+        "Structure of C program",
+        "Data types in C",
+        "Variables in C",
+        "Constants in C",
+        "Operators in C",
+        "Arithmetic operators",
+        "Relational operators",
+        "Logical operators",
+        "Bitwise operators",
+        "Assignment operators",
+        "Conditional operator",
+        "Control statements in C",
+        "if else statement",
+        "switch case in C",
+        "for loop in C",
+        "while loop in C",
+        "do while loop",
+        "break and continue",
+        "goto statement",
+        "Functions in C",
+        "Function declaration",
+        "Function definition",
+        "Function call",
+        "Recursion in C",
+        "Recursive function",
+        "Arrays in C",
+        "1D array",
+        "2D array",
+        "Array operations",
+        "Strings in C",
+        "String functions",
+        "strlen strcmp strcpy",
+        "Pointers in C",
+        "Pointer arithmetic",
+        "Pointer to array",
+        "Pointer to function",
+        "Dynamic memory allocation",
+        "malloc calloc realloc free",
+        "Structures in C",
+        "Unions in C",
+        "Enumeration in C",
+        "File handling in C",
+        "fopen fclose fread fwrite",
+        "File modes in C",
+        "Preprocessor directives",
+        "Macros in C",
+        "Header files in C",
+        "Storage classes in C",
+        "auto extern static register"
+      ],
+      "hi": [
+        "C भाषा क्या है",
+        "C प्रोग्रामिंग समझाइए",
+        "C के डेटा टाइप",
+        "C में वेरिएबल",
+        "C में ऑपरेटर",
+        "C में लूप",
+        "C में फंक्शन",
+        "C में एरे",
+        "C में पॉइंटर",
+        "C में स्ट्रिंग",
+        "C में स्ट्रक्चर",
+        "C में फाइल हैंडलिंग",
+        "रिकर्सन क्या है",
+        "डायनामिक मेमोरी एलोकेशन",
+        "C में यूनियन",
+        "C प्रीप्रोसेसर"
+      ],
+      "kn": [
+        "C ಭಾಷೆ ಎಂದರೇನು",
+        "C ಪ್ರೋಗ್ರಾಮಿಂಗ್ ವಿವರಿಸಿ",
+        "C ಡೇಟಾ ಟೈಪ್ಸ್",
+        "C ಆಪರೇಟರ್ಸ್",
+        "C ಲೂಪ್ಸ್",
+        "C ಫಂಕ್ಷನ್ಸ್",
+        "C ಅರೇ",
+        "C ಪಾಯಿಂಟರ್",
+        "C ಸ್ಟ್ರಿಂಗ್",
+        "C ಸ್ಟ್ರಕ್ಚರ್",
+        "C ಫೈಲ್ ಹ್ಯಾಂಡ್ಲಿಂಗ್",
+        "ರಿಕರ್ಶನ್ ಎಂದರೇನು"
+      ]
+    }
+  },
+  {
+    "tag": "computer_fundamentals",
+    "patterns": {
+      "en": [
+        "What is a computer?",
+        "Computer fundamentals",
+        "History of computers",
+        "Generations of computers",
+        "Types of computers",
+        "Hardware and software",
+        "Input devices",
+        "Output devices",
+        "Storage devices",
+        "Memory types",
+        "RAM and ROM",
+        "Cache memory",
+        "CPU components",
+        "ALU and CU",
+        "Motherboard",
+        "Operating system basics",
+        "Number systems",
+        "Binary decimal octal hexadecimal",
+        "Number conversion",
+        "Binary arithmetic",
+        "Boolean algebra",
+        "Internet basics",
+        "What is network",
+        "LAN WAN MAN",
+        "IP address",
+        "Virus and antivirus",
+        "Computer security basics",
+        "What is software",
+        "System software",
+        "Application software",
+        "Programming languages types",
+        "Machine language",
+        "Assembly language",
+        "High level language",
+        "Compiler and interpreter",
+        "Information technology",
+        "IT applications",
+        "E-commerce basics",
+        "Cloud computing basics",
+        "Multimedia basics"
+      ],
+      "hi": [
+        "कंप्यूटर क्या है",
+        "कंप्यूटर के प्रकार",
+        "कंप्यूटर पीढ़ियां",
+        "हार्डवेयर और सॉफ्टवेयर",
+        "इनपुट आउटपुट डिवाइस",
+        "मेमोरी के प्रकार",
+        "नंबर सिस्टम",
+        "बाइनरी कन्वर्शन",
+        "बूलियन अलजेब्रा",
+        "ऑपरेटिंग सिस्टम",
+        "इंटरनेट क्या है",
+        "CPU क्या है",
+        "कंप्यूटर सिक्योरिटी"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ಎಂದರೇನು",
+        "ಕಂಪ್ಯೂಟರ್ ಪ್ರಕಾರಗಳು",
+        "ಹಾರ್ಡ್‌ವೇರ್ ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್",
+        "ಮೆಮೊರಿ ಪ್ರಕಾರಗಳು",
+        "ನಂಬರ್ ಸಿಸ್ಟಮ್",
+        "ಇಂಟರ್ನೆಟ್ ಎಂದರೇನು",
+        "CPU ಎಂದರೇನು"
+      ]
+    }
+  },
+  {
+    "tag": "mathematics_discrete",
+    "patterns": {
+      "en": [
+        "What is discrete mathematics",
+        "Sets and set operations",
+        "Union intersection complement",
+        "Venn diagrams",
+        "Relations and functions",
+        "Types of relations",
+        "Equivalence relation",
+        "Functions types",
+        "Injective surjective bijective",
+        "Propositional logic",
+        "Logical connectives",
+        "Truth tables",
+        "Tautology contradiction",
+        "Predicate logic",
+        "Quantifiers universal existential",
+        "Proof techniques",
+        "Mathematical induction",
+        "Direct proof",
+        "Contradiction proof",
+        "Graph theory",
+        "Types of graphs",
+        "Euler path and circuit",
+        "Hamiltonian path",
+        "Trees in graph theory",
+        "Spanning tree",
+        "Permutations and combinations",
+        "Counting principles",
+        "Pigeonhole principle",
+        "Recurrence relations",
+        "Generating functions",
+        "Boolean functions",
+        "Algebraic structures",
+        "Groups rings fields",
+        "Lattices and posets"
+      ],
+      "hi": [
+        "डिस्क्रीट मैथमेटिक्स क्या है",
+        "सेट थ्योरी",
+        "रिलेशन और फंक्शन",
+        "प्रपोजिशनल लॉजिक",
+        "ट्रुथ टेबल",
+        "ग्राफ थ्योरी",
+        "ट्री क्या है",
+        "मैथमेटिकल इंडक्शन",
+        "परम्युटेशन और कॉम्बिनेशन",
+        "बूलियन फंक्शन"
+      ],
+      "kn": [
+        "ಡಿಸ್ಕ್ರೀಟ್ ಮ್ಯಾಥಮೆಟಿಕ್ಸ್",
+        "ಸೆಟ್ ಥಿಯರಿ",
+        "ಗ್ರಾಫ್ ಥಿಯರಿ",
+        "ಲಾಜಿಕ್ ಮತ್ತು ಪ್ರೂಫ್",
+        "ಟ್ರೀ ಎಂದರೇನು"
+      ]
+    }
+  },
+  {
+    "tag": "digital_logic",
+    "patterns": {
+      "en": [
+        "What is digital logic",
+        "Logic gates",
+        "AND OR NOT gate",
+        "NAND NOR gate",
+        "XOR XNOR gate",
+        "Universal gates",
+        "Boolean algebra",
+        "De Morgan theorem",
+        "Karnaugh map",
+        "K-map simplification",
+        "SOP and POS",
+        "Combinational circuits",
+        "Half adder full adder",
+        "Subtractor circuit",
+        "Multiplexer demultiplexer",
+        "Encoder decoder",
+        "Sequential circuits",
+        "Flip flops",
+        "SR flip flop",
+        "JK flip flop",
+        "D flip flop",
+        "T flip flop",
+        "Registers and counters",
+        "Shift register",
+        "Synchronous counter",
+        "Asynchronous counter",
+        "Number system in digital",
+        "Binary coded decimal BCD",
+        "Gray code",
+        "Parity bit",
+        "Hamming code"
+      ],
+      "hi": [
+        "लॉजिक गेट क्या है",
+        "AND OR NOT गेट",
+        "NAND NOR गेट",
+        "बूलियन अलजेब्रा",
+        "K-मैप",
+        "हाफ एडर फुल एडर",
+        "मल्टीप्लेक्सर",
+        "फ्लिप फ्लॉप",
+        "काउंटर और रजिस्टर",
+        "डिजिटल सर्किट"
+      ],
+      "kn": [
+        "ಲಾಜಿಕ್ ಗೇಟ್ಸ್",
+        "ಫ್ಲಿಪ್ ಫ್ಲಾಪ್",
+        "ಕೌಂಟರ್ ಮತ್ತು ರಿಜಿಸ್ಟರ್",
+        "K-ಮ್ಯಾಪ್",
+        "ಅಡ್ಡರ್ ಸರ್ಕಿಟ್"
+      ]
+    }
+  },
+  {
+    "tag": "data_structures",
+    "patterns": {
+      "en": [
+        "What is data structure",
+        "Types of data structures",
+        "Linear and non-linear data structures",
+        "Arrays data structure",
+        "Linked list",
+        "Singly linked list",
+        "Doubly linked list",
+        "Circular linked list",
+        "Stack data structure",
+        "Stack operations push pop",
+        "Applications of stack",
+        "Queue data structure",
+        "Queue operations enqueue dequeue",
+        "Circular queue",
+        "Priority queue",
+        "Deque double ended queue",
+        "Tree data structure",
+        "Binary tree",
+        "Binary search tree BST",
+        "BST insertion deletion",
+        "Tree traversal",
+        "Inorder preorder postorder",
+        "AVL tree",
+        "B-tree",
+        "Heap data structure",
+        "Min heap max heap",
+        "Heapify",
+        "Graph data structure",
+        "Graph representation",
+        "Adjacency matrix list",
+        "Graph traversal BFS DFS",
+        "Breadth first search",
+        "Depth first search",
+        "Sorting algorithms",
+        "Bubble sort",
+        "Selection sort",
+        "Insertion sort",
+        "Merge sort",
+        "Quick sort",
+        "Heap sort",
+        "Radix sort",
+        "Searching algorithms",
+        "Linear search",
+        "Binary search",
+        "Hashing",
+        "Hash function",
+        "Collision handling",
+        "Chaining and open addressing",
+        "Time complexity",
+        "Space complexity",
+        "Big O notation"
+      ],
+      "hi": [
+        "डेटा स्ट्रक्चर क्या है",
+        "लिंक्ड लिस्ट",
+        "स्टैक और क्यू",
+        "ट्री डेटा स्ट्रक्चर",
+        "ग्राफ डेटा स्ट्रक्चर",
+        "सॉर्टिंग एल्गोरिदम",
+        "सर्चिंग एल्गोरिदम",
+        "BFS और DFS",
+        "हैशिंग",
+        "बाइनरी सर्च ट्री",
+        "टाइम कॉम्प्लेक्सिटी",
+        "Big O नोटेशन"
+      ],
+      "kn": [
+        "ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್ ಎಂದರೇನು",
+        "ಲಿಂಕ್ಡ್ ಲಿಸ್ಟ್",
+        "ಸ್ಟಾಕ್ ಮತ್ತು ಕ್ಯೂ",
+        "ಟ್ರೀ ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್",
+        "ಗ್ರಾಫ್ ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್",
+        "ಸಾರ್ಟಿಂಗ್ ಅಲ್ಗೊರಿದಮ್",
+        "BFS DFS",
+        "ಹ್ಯಾಶಿಂಗ್"
+      ]
+    }
+  },
+  {
+    "tag": "oops_cpp_java",
+    "patterns": {
+      "en": [
+        "What is OOP",
+        "Object oriented programming",
+        "OOP concepts",
+        "Class and object",
+        "What is a class",
+        "What is an object",
+        "Encapsulation",
+        "Abstraction",
+        "Inheritance",
+        "Polymorphism",
+        "Types of inheritance",
+        "Single inheritance",
+        "Multiple inheritance",
+        "Multilevel inheritance",
+        "Hierarchical inheritance",
+        "Hybrid inheritance",
+        "Method overloading",
+        "Method overriding",
+        "Constructor and destructor",
+        "Types of constructors",
+        "Copy constructor",
+        "Default constructor",
+        "Parameterized constructor",
+        "Access modifiers",
+        "Public private protected",
+        "Static members",
+        "This keyword",
+        "Super keyword",
+        "Abstract class",
+        "Interface in Java",
+        "Virtual functions",
+        "Pure virtual function",
+        "Templates in C++",
+        "Exception handling",
+        "Try catch finally",
+        "Throw and throws",
+        "Packages in Java",
+        "Java collections",
+        "ArrayList LinkedList",
+        "HashMap HashSet",
+        "Generics in Java",
+        "File handling in Java",
+        "Multithreading in Java",
+        "Thread lifecycle",
+        "Synchronization"
+      ],
+      "hi": [
+        "OOP क्या है",
+        "क्लास और ऑब्जेक्ट",
+        "इनकैप्सुलेशन",
+        "अब्स्ट्रेक्शन",
+        "इनहेरिटेंस",
+        "पॉलीमॉर्फिज्म",
+        "कंस्ट्रक्टर क्या है",
+        "एक्सेस मॉडिफायर",
+        "अब्स्ट्रेक्ट क्लास",
+        "इंटरफेस",
+        "एक्सेप्शन हैंडलिंग",
+        "मल्टीथ्रेडिंग",
+        "Java में फाइल हैंडलिंग"
+      ],
+      "kn": [
+        "OOP ಎಂದರೇನು",
+        "ಕ್ಲಾಸ್ ಮತ್ತು ಆಬ್ಜೆಕ್ಟ್",
+        "ಇನ್‌ಹೆರಿಟೆನ್ಸ್",
+        "ಪಾಲಿಮಾರ್ಫಿಸಂ",
+        "ಎನ್‌ಕ್ಯಾಪ್ಸುಲೇಶನ್",
+        "ಎಕ್ಸೆಪ್ಷನ್ ಹ್ಯಾಂಡ್ಲಿಂಗ್",
+        "ಕನ್ಸ್ಟ್ರಕ್ಟರ್"
+      ]
+    }
+  },
+  {
+    "tag": "dbms",
+    "patterns": {
+      "en": [
+        "What is DBMS?",
+        "Explain DBMS",
+        "Database management system",
+        "DBMS definition",
+        "Types of DBMS",
+        "Relational DBMS",
+        "Hierarchical DBMS",
+        "Network DBMS",
+        "Object-oriented DBMS",
+        "DBMS vs file system",
+        "DBMS advantages",
+        "DBMS disadvantages",
+        "DBMS components",
+        "Database schema",
+        "Database instance",
+        "DBMS architecture",
+        "1-tier architecture",
+        "2-tier architecture",
+        "3-tier architecture",
+        "SQL in DBMS",
+        "DBMS normalization",
+        "1NF 2NF 3NF",
+        "BCNF",
+        "Normalization forms",
+        "DBMS transactions",
+        "ACID properties",
+        "Atomicity consistency isolation durability",
+        "DBMS concurrency control",
+        "Lock based protocol",
+        "DBMS deadlock",
+        "DBMS recovery",
+        "Entity relationship model",
+        "ER diagram",
+        "DBMS keys",
+        "Primary key",
+        "Foreign key",
+        "Candidate key",
+        "Super key",
+        "Alternate key",
+        "Composite key",
+        "DBMS indexing",
+        "B-tree index",
+        "Hash index",
+        "DBMS joins",
+        "Inner join",
+        "Outer join",
+        "Left join",
+        "Right join",
+        "Cross join",
+        "DBMS views",
+        "DBMS triggers",
+        "Stored procedures",
+        "DBMS security",
+        "DBMS integrity",
+        "Referential integrity",
+        "DBMS backup",
+        "DBMS recovery techniques",
+        "Log based recovery",
+        "Checkpoint recovery",
+        "DBMS applications",
+        "Banking DBMS",
+        "Hospital DBMS"
+      ],
+      "hi": [
+        "DBMS क्या है?",
+        "डीबीएमएस समझाइए",
+        "डेटाबेस मैनेजमेंट सिस्टम",
+        "DBMS की परिभाषा",
+        "DBMS के प्रकार",
+        "रिलेशनल DBMS",
+        "हायरार्किकल DBMS",
+        "DBMS और फाइल सिस्टम में अंतर",
+        "DBMS के फायदे",
+        "DBMS के नुकसान",
+        "SQL क्या है",
+        "DBMS नॉर्मलाइजेशन",
+        "1NF क्या है",
+        "2NF क्या है",
+        "3NF क्या है",
+        "BCNF क्या है",
+        "ACID प्रोपर्टीज",
+        "DBMS ट्रांजेक्शन",
+        "ER डायग्राम",
+        "प्राइमरी की",
+        "फॉरेन की",
+        "DBMS जॉइन",
+        "इनर जॉइन",
+        "आउटर जॉइन",
+        "DBMS इंडेक्सिंग",
+        "DBMS व्यू",
+        "DBMS ट्रिगर",
+        "स्टोर्ड प्रोसीजर",
+        "DBMS सिक्योरिटी",
+        "डेटाबेस स्कीमा",
+        "ER मॉडल",
+        "कैंडिडेट की",
+        "सुपर की",
+        "कंपोजिट की",
+        "DBMS का उपयोग"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೇನು?",
+        "ಡಿಬಿಎಂಎಸ್ ವಿವರಿಸಿ",
+        "ಡೇಟಾಬೇಸ್ ಮ್ಯಾನೇಜ್ಮೆಂಟ್ ಸಿಸ್ಟಮ್",
+        "DBMS ಪ್ರಕಾರಗಳು",
+        "ರಿಲೇಶನಲ್ DBMS",
+        "DBMS ಮತ್ತು ಫೈಲ್ ಸಿಸ್ಟಮ್ ವ್ಯತ್ಯಾಸ",
+        "SQL ಎಂದರೇನು",
+        "DBMS ನಾರ್ಮಲೈಜೇಶನ್",
+        "ACID ಗುಣಗಳು",
+        "ER ಡಯಾಗ್ರಾಮ್",
+        "ಪ್ರೈಮರಿ ಕೀ",
+        "ಫಾರಿನ್ ಕೀ",
+        "DBMS ಜಾಯಿನ್",
+        "DBMS ಇಂಡೆಕ್ಸಿಂಗ್",
+        "DBMS ಟ್ರಿಗರ್",
+        "DBMS ವ್ಯೂ",
+        "DBMS ಬಳಕೆ",
+        "ಡೇಟಾಬೇಸ್ ಸ್ಕೀಮಾ"
+      ]
+    }
+  },
+  {
+    "tag": "web_technology_basics",
+    "patterns": {
+      "en": [
+        "What is HTML",
+        "HTML basics",
+        "HTML tags",
+        "HTML elements",
+        "HTML attributes",
+        "Headings in HTML",
+        "Paragraph tag",
+        "Anchor tag hyperlink",
+        "Image tag in HTML",
+        "HTML lists ordered unordered",
+        "HTML tables",
+        "HTML forms",
+        "Input types in HTML",
+        "HTML5 features",
+        "Semantic HTML",
+        "What is CSS",
+        "CSS basics",
+        "CSS selectors",
+        "CSS properties",
+        "CSS box model",
+        "CSS margin padding border",
+        "CSS colors",
+        "CSS fonts",
+        "CSS display property",
+        "CSS flexbox",
+        "CSS grid",
+        "CSS positioning",
+        "Responsive design",
+        "Media queries",
+        "What is JavaScript",
+        "JavaScript basics",
+        "JS variables",
+        "JS data types",
+        "JS functions",
+        "JS events",
+        "JS DOM manipulation",
+        "getElementById querySelector",
+        "JavaScript arrays",
+        "JavaScript objects",
+        "What is web browser",
+        "Client and server",
+        "HTTP and HTTPS",
+        "URL structure"
+      ],
+      "hi": [
+        "HTML क्या है",
+        "HTML टैग",
+        "CSS क्या है",
+        "CSS सेलेक्टर",
+        "JavaScript क्या है",
+        "JS फंक्शन",
+        "HTML फॉर्म",
+        "CSS बॉक्स मॉडल",
+        "रिस्पॉन्सिव डिजाइन",
+        "DOM क्या है",
+        "HTTP क्या है"
+      ],
+      "kn": [
+        "HTML ಎಂದರೇನು",
+        "CSS ಎಂದರೇನು",
+        "JavaScript ಎಂದರೇನು",
+        "HTML ಟ್ಯಾಗ್ಸ್",
+        "CSS ಸೆಲೆಕ್ಟರ್",
+        "DOM ಎಂದರೇನು"
+      ]
+    }
+  },
+  {
+    "tag": "operating_system",
+    "patterns": {
+      "en": [
+        "What is operating system",
+        "Functions of OS",
+        "Types of operating systems",
+        "Batch operating system",
+        "Time sharing OS",
+        "Real time OS",
+        "Distributed OS",
+        "Embedded OS",
+        "Process management",
+        "Process states",
+        "Process control block PCB",
+        "CPU scheduling",
+        "Scheduling algorithms",
+        "FCFS scheduling",
+        "SJF scheduling",
+        "Round robin scheduling",
+        "Priority scheduling",
+        "Multilevel queue scheduling",
+        "Deadlock in OS",
+        "Deadlock conditions",
+        "Deadlock prevention",
+        "Deadlock avoidance",
+        "Banker algorithm",
+        "Deadlock detection and recovery",
+        "Memory management",
+        "Paging in OS",
+        "Segmentation",
+        "Virtual memory",
+        "Page replacement algorithms",
+        "FIFO page replacement",
+        "LRU page replacement",
+        "Optimal page replacement",
+        "Thrashing",
+        "File system",
+        "File allocation methods",
+        "Directory structure",
+        "Disk scheduling",
+        "FCFS SSTF SCAN disk scheduling",
+        "Inter process communication",
+        "Semaphore",
+        "Mutex",
+        "Critical section",
+        "Producer consumer problem",
+        "Reader writer problem",
+        "Dining philosophers problem",
+        "System calls",
+        "Kernel",
+        "Shell",
+        "Monolithic vs microkernel"
+      ],
+      "hi": [
+        "ऑपरेटिंग सिस्टम क्या है",
+        "OS के कार्य",
+        "CPU शेड्यूलिंग",
+        "FCFS शेड्यूलिंग",
+        "राउंड रॉबिन",
+        "डेडलॉक क्या है",
+        "बैंकर एल्गोरिदम",
+        "मेमोरी मैनेजमेंट",
+        "पेजिंग क्या है",
+        "वर्चुअल मेमोरी",
+        "पेज रिप्लेसमेंट",
+        "फाइल सिस्टम",
+        "सेमाफोर",
+        "क्रिटिकल सेक्शन",
+        "प्रोड्यूसर कंज्यूमर प्रॉब्लम"
+      ],
+      "kn": [
+        "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಎಂದರೇನು",
+        "CPU ಶೆಡ್ಯೂಲಿಂಗ್",
+        "ಡೆಡ್‌ಲಾಕ್ ಎಂದರೇನು",
+        "ಪೇಜಿಂಗ್",
+        "ವರ್ಚುವಲ್ ಮೆಮೊರಿ",
+        "ಫೈಲ್ ಸಿಸ್ಟಮ್",
+        "ಸೆಮಾಫೋರ್"
+      ]
+    }
+  },
+  {
+    "tag": "computer_networks",
+    "patterns": {
+      "en": [
+        "What is computer network",
+        "Types of networks",
+        "LAN MAN WAN",
+        "Network topologies",
+        "Bus star ring mesh topology",
+        "OSI model",
+        "OSI layers",
+        "Physical layer",
+        "Data link layer",
+        "Network layer",
+        "Transport layer",
+        "Session layer",
+        "Presentation layer",
+        "Application layer",
+        "TCP IP model",
+        "TCP vs UDP",
+        "IP address",
+        "IPv4 and IPv6",
+        "Subnetting",
+        "IP addressing classful",
+        "CIDR",
+        "NAT network address translation",
+        "Routing",
+        "Routing algorithms",
+        "Distance vector routing",
+        "Link state routing",
+        "Routing protocols",
+        "RIP OSPF BGP",
+        "DNS",
+        "DHCP",
+        "HTTP HTTPS",
+        "FTP SMTP POP3",
+        "Network devices",
+        "Hub switch router",
+        "Bridge gateway",
+        "Firewall",
+        "VPN",
+        "Wireless networks",
+        "WiFi standards",
+        "Bluetooth",
+        "Error detection correction",
+        "Parity checksum CRC",
+        "Flow control",
+        "Congestion control",
+        "MAC address",
+        "ARP protocol",
+        "ICMP protocol",
+        "Network security basics"
+      ],
+      "hi": [
+        "कंप्यूटर नेटवर्क क्या है",
+        "OSI मॉडल",
+        "TCP IP मॉडल",
+        "IP एड्रेस",
+        "सबनेटिंग",
+        "राउटिंग एल्गोरिदम",
+        "DNS क्या है",
+        "DHCP क्या है",
+        "नेटवर्क टोपोलॉजी",
+        "फायरवॉल",
+        "VPN क्या है",
+        "HTTP और HTTPS",
+        "नेटवर्क डिवाइस"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ನೆಟ್‌ವರ್ಕ್ ಎಂದರೇನು",
+        "OSI ಮಾಡೆಲ್",
+        "TCP IP ಮಾಡೆಲ್",
+        "IP ಅಡ್ರೆಸ್",
+        "ರೌಟಿಂಗ್",
+        "DNS ಎಂದರೇನು",
+        "ನೆಟ್‌ವರ್ಕ್ ಟೊಪಾಲಜಿ",
+        "ಫೈರ್‌ವಾಲ್"
+      ]
+    }
+  },
+  {
+    "tag": "software_engineering",
+    "patterns": {
+      "en": [
+        "What is software engineering",
+        "Software development life cycle",
+        "SDLC phases",
+        "Software process models",
+        "Waterfall model",
+        "Spiral model",
+        "Agile methodology",
+        "Scrum framework",
+        "Iterative model",
+        "Incremental model",
+        "RAD model",
+        "Prototype model",
+        "Software requirements",
+        "Functional requirements",
+        "Non-functional requirements",
+        "SRS document",
+        "Use case diagram",
+        "Software design",
+        "Modular design",
+        "Coupling and cohesion",
+        "Software architecture",
+        "Design patterns",
+        "UML diagrams",
+        "Class diagram",
+        "Sequence diagram",
+        "Activity diagram",
+        "State diagram",
+        "Software testing",
+        "Unit testing",
+        "Integration testing",
+        "System testing",
+        "Black box testing",
+        "White box testing",
+        "Regression testing",
+        "Software quality",
+        "Quality assurance",
+        "Software metrics",
+        "Cyclomatic complexity",
+        "Software maintenance",
+        "Software project management",
+        "Risk management",
+        "Cost estimation",
+        "COCOMO model",
+        "Function point analysis",
+        "Configuration management",
+        "Version control",
+        "Git basics"
+      ],
+      "hi": [
+        "सॉफ्टवेयर इंजीनियरिंग क्या है",
+        "SDLC क्या है",
+        "वॉटरफॉल मॉडल",
+        "एजाइल मेथडोलॉजी",
+        "स्क्रम फ्रेमवर्क",
+        "सॉफ्टवेयर रिक्वायरमेंट",
+        "यूज केस डायग्राम",
+        "सॉफ्टवेयर टेस्टिंग",
+        "ब्लैक बॉक्स टेस्टिंग",
+        "UML डायग्राम",
+        "सॉफ्टवेयर मेंटेनेंस",
+        "प्रोजेक्ट मैनेजमेंट"
+      ],
+      "kn": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಇಂಜಿನಿಯರಿಂಗ್ ಎಂದರೇನು",
+        "SDLC ಎಂದರೇನು",
+        "ವಾಟರ್‌ಫಾಲ್ ಮಾಡೆಲ್",
+        "ಅಜಿಲ್ ಮೆಥಡಾಲಜಿ",
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಟೆಸ್ಟಿಂಗ್",
+        "UML ಡಯಾಗ್ರಾಮ್"
+      ]
+    }
+  },
+  {
+    "tag": "python_programming",
+    "patterns": {
+      "en": [
+        "What is Python",
+        "Python basics",
+        "Python features",
+        "Python vs Java",
+        "Python installation",
+        "Python syntax",
+        "Python variables",
+        "Python data types",
+        "Python operators",
+        "Python control flow",
+        "Python if else",
+        "Python loops",
+        "Python for loop",
+        "Python while loop",
+        "Python functions",
+        "Lambda functions",
+        "Python lists",
+        "Python tuples",
+        "Python sets",
+        "Python dictionaries",
+        "Python strings",
+        "String methods in Python",
+        "Python file handling",
+        "Python exceptions",
+        "Try except in Python",
+        "Python OOP",
+        "Python classes",
+        "Python inheritance",
+        "Python modules",
+        "Python packages",
+        "Import in Python",
+        "Python libraries",
+        "NumPy basics",
+        "Pandas basics",
+        "Matplotlib basics",
+        "Python list comprehension",
+        "Python generators",
+        "Python decorators",
+        "Python iterators",
+        "Regular expressions Python",
+        "Python multithreading",
+        "Python database connectivity",
+        "Django basics",
+        "Flask basics"
+      ],
+      "hi": [
+        "Python क्या है",
+        "Python डेटा टाइप",
+        "Python फंक्शन",
+        "Python लिस्ट",
+        "Python डिक्शनरी",
+        "Python OOP",
+        "Python फाइल हैंडलिंग",
+        "Python एक्सेप्शन",
+        "NumPy क्या है",
+        "Pandas क्या है",
+        "Python मॉड्यूल"
+      ],
+      "kn": [
+        "Python ಎಂದರೇನು",
+        "Python ಡೇಟಾ ಟೈಪ್ಸ್",
+        "Python ಫಂಕ್ಷನ್ಸ್",
+        "Python ಲಿಸ್ಟ್",
+        "Python OOP",
+        "NumPy ಮತ್ತು Pandas"
+      ]
+    }
+  },
+  {
+    "tag": "data_communication",
+    "patterns": {
+      "en": [
+        "What is data communication",
+        "Components of data communication",
+        "Data transmission modes",
+        "Simplex half duplex full duplex",
+        "Analog and digital signals",
+        "Signal encoding",
+        "Modulation techniques",
+        "AM FM PM modulation",
+        "Digital modulation",
+        "ASK FSK PSK",
+        "QAM modulation",
+        "Bandwidth",
+        "Transmission media",
+        "Guided media",
+        "Twisted pair cable",
+        "Coaxial cable",
+        "Fiber optic cable",
+        "Unguided media",
+        "Radio waves microwaves",
+        "Infrared",
+        "Multiplexing",
+        "FDM TDM WDM",
+        "Switching techniques",
+        "Circuit switching",
+        "Packet switching",
+        "Message switching",
+        "Error detection methods",
+        "Parity check",
+        "CRC cyclic redundancy check",
+        "Hamming code",
+        "Data rate and baud rate",
+        "Nyquist theorem",
+        "Shannon theorem",
+        "Serial and parallel transmission"
+      ],
+      "hi": [
+        "डेटा कम्युनिकेशन क्या है",
+        "ट्रांसमिशन मोड",
+        "मॉड्यूलेशन तकनीक",
+        "ट्रांसमिशन मीडिया",
+        "मल्टीप्लेक्सिंग",
+        "स्विचिंग तकनीक",
+        "एरर डिटेक्शन",
+        "बैंडविड्थ",
+        "सिग्नल एनकोडिंग"
+      ],
+      "kn": [
+        "ಡೇಟಾ ಕಮ್ಯುನಿಕೇಶನ್ ಎಂದರೇನು",
+        "ಮಾಡ್ಯುಲೇಶನ್",
+        "ಟ್ರಾನ್ಸ್ಮಿಷನ್ ಮೀಡಿಯಾ",
+        "ಮಲ್ಟಿಪ್ಲೆಕ್ಸಿಂಗ್",
+        "ಸ್ವಿಚಿಂಗ್ ತಂತ್ರಗಳು"
+      ]
+    }
+  },
+  {
+    "tag": "java_advanced",
+    "patterns": {
+      "en": [
+        "Advanced Java concepts",
+        "Java collections framework",
+        "Java generics",
+        "Java lambda expressions",
+        "Java streams API",
+        "Java functional interface",
+        "Java optional class",
+        "Java multithreading advanced",
+        "ExecutorService",
+        "Thread pool",
+        "Java concurrency",
+        "Java synchronization",
+        "Java wait notify",
+        "Java networking",
+        "Socket programming Java",
+        "Java RMI",
+        "JDBC",
+        "Java database connectivity",
+        "Java Servlets",
+        "JSP Java server pages",
+        "Java Beans",
+        "Spring framework basics",
+        "Hibernate ORM",
+        "Java design patterns",
+        "Singleton pattern",
+        "Factory pattern",
+        "Observer pattern",
+        "MVC architecture",
+        "Java IO streams",
+        "Java NIO",
+        "Serialization Java",
+        "Java reflection",
+        "Annotations in Java",
+        "Java memory management",
+        "Garbage collection Java",
+        "JVM architecture",
+        "Java 8 features",
+        "Java 11 features",
+        "Maven and Gradle",
+        "JUnit testing"
+      ],
+      "hi": [
+        "Advanced Java",
+        "Java कलेक्शन फ्रेमवर्क",
+        "Java लैम्ब्डा",
+        "Java स्ट्रीम API",
+        "JDBC क्या है",
+        "Java Servlet",
+        "Spring फ्रेमवर्क",
+        "Hibernate ORM",
+        "Java डिज़ाइन पैटर्न",
+        "JVM आर्किटेक्चर",
+        "Java मल्टीथ्रेडिंग",
+        "Java नेटवर्किंग"
+      ],
+      "kn": [
+        "Advanced Java",
+        "Java ಕಲೆಕ್ಷನ್ ಫ್ರೇಮ್‌ವರ್ಕ್",
+        "JDBC ಎಂದರೇನು",
+        "Spring ಫ್ರೇಮ್‌ವರ್ಕ್",
+        "Java ಡಿಸೈನ್ ಪ್ಯಾಟರ್ನ್"
+      ]
+    }
+  },
+  {
+    "tag": "web_development_advanced",
+    "patterns": {
+      "en": [
+        "Advanced JavaScript",
+        "JavaScript ES6",
+        "Arrow functions",
+        "Promises and async await",
+        "JavaScript closures",
+        "JavaScript prototype",
+        "AJAX",
+        "Fetch API",
+        "JSON",
+        "REST API",
+        "PHP basics",
+        "PHP variables",
+        "PHP functions",
+        "PHP arrays",
+        "PHP forms",
+        "PHP and MySQL",
+        "PHP sessions cookies",
+        "PHP OOP",
+        "ReactJS basics",
+        "React components",
+        "React state and props",
+        "React hooks",
+        "Angular basics",
+        "Vue.js basics",
+        "Node.js basics",
+        "Express.js",
+        "NPM",
+        "Bootstrap framework",
+        "Responsive web design",
+        "CSS animations",
+        "SASS LESS",
+        "Web security",
+        "SQL injection",
+        "XSS attack",
+        "CSRF",
+        "Authentication JWT",
+        "Web hosting",
+        "Deployment basics",
+        "Docker basics",
+        "Web APIs"
+      ],
+      "hi": [
+        "Advanced JavaScript",
+        "PHP क्या है",
+        "PHP MySQL",
+        "React JS",
+        "Node.js",
+        "Bootstrap",
+        "REST API",
+        "AJAX",
+        "JSON",
+        "वेब सिक्योरिटी",
+        "JWT टोकन"
+      ],
+      "kn": [
+        "Advanced JavaScript",
+        "PHP ಎಂದರೇನು",
+        "React JS",
+        "Node.js",
+        "REST API",
+        "Bootstrap",
+        "ವೆಬ್ ಸೆಕ್ಯೂರಿಟಿ"
+      ]
+    }
+  },
+  {
+    "tag": "computer_graphics",
+    "patterns": {
+      "en": [
+        "What is computer graphics",
+        "2D graphics",
+        "3D graphics",
+        "Raster and vector graphics",
+        "Pixel and resolution",
+        "Line drawing algorithms",
+        "DDA algorithm",
+        "Bresenham line algorithm",
+        "Circle drawing algorithm",
+        "Midpoint circle algorithm",
+        "2D transformations",
+        "Translation rotation scaling",
+        "Homogeneous coordinates",
+        "3D transformations",
+        "Projection in graphics",
+        "Orthographic perspective projection",
+        "Clipping algorithms",
+        "Cohen Sutherland algorithm",
+        "Liang Barsky algorithm",
+        "Polygon filling",
+        "Scan line algorithm",
+        "Flood fill boundary fill",
+        "Visible surface detection",
+        "Back face culling",
+        "Z-buffer algorithm",
+        "Illumination models",
+        "Shading techniques",
+        "Flat Gouraud Phong shading",
+        "Ray tracing",
+        "Texture mapping",
+        "Bezier curves",
+        "B-spline curves",
+        "Fractals",
+        "Animation in graphics",
+        "OpenGL basics",
+        "Color models RGB CMY HSV"
+      ],
+      "hi": [
+        "कंप्यूटर ग्राफिक्स क्या है",
+        "2D ट्रांसफॉर्मेशन",
+        "3D ट्रांसफॉर्मेशन",
+        "लाइन ड्राइंग एल्गोरिदम",
+        "DDA एल्गोरिदम",
+        "Bresenham एल्गोरिदम",
+        "क्लिपिंग एल्गोरिदम",
+        "पॉलीगॉन फिलिंग",
+        "शेडिंग तकनीक",
+        "टेक्सचर मैपिंग",
+        "बेजियर कर्व"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ಗ್ರಾಫಿಕ್ಸ್ ಎಂದರೇನು",
+        "2D ಟ್ರಾನ್ಸ್‌ಫಾರ್ಮೇಶನ್",
+        "ಲೈನ್ ಡ್ರಾಯಿಂಗ್ ಅಲ್ಗೊರಿದಮ್",
+        "ಕ್ಲಿಪ್ಪಿಂಗ್ ಅಲ್ಗೊರಿದಮ್",
+        "ಶೇಡಿಂಗ್ ತಂತ್ರಗಳು"
+      ]
+    }
+  },
+  {
+    "tag": "daa",
+    "patterns": {
+      "en": [
+        "What is algorithm",
+        "Algorithm design",
+        "Algorithm analysis",
+        "Time complexity",
+        "Space complexity",
+        "Big O notation",
+        "Big theta omega",
+        "Best average worst case",
+        "Asymptotic analysis",
+        "Divide and conquer",
+        "Merge sort algorithm",
+        "Quick sort algorithm",
+        "Binary search analysis",
+        "Strassen matrix multiplication",
+        "Greedy algorithm",
+        "Activity selection problem",
+        "Fractional knapsack",
+        "Huffman coding",
+        "Prim algorithm",
+        "Kruskal algorithm",
+        "Dijkstra algorithm",
+        "Dynamic programming",
+        "Memoization",
+        "Tabulation",
+        "0/1 knapsack problem",
+        "Longest common subsequence",
+        "Matrix chain multiplication",
+        "Fibonacci dynamic programming",
+        "Backtracking",
+        "N-queens problem",
+        "Rat in a maze",
+        "Graph coloring",
+        "Branch and bound",
+        "Traveling salesman problem TSP",
+        "NP hard NP complete",
+        "Amortized analysis",
+        "Recurrence relation solving",
+        "Master theorem",
+        "P and NP problems"
+      ],
+      "hi": [
+        "एल्गोरिदम क्या है",
+        "टाइम कॉम्प्लेक्सिटी",
+        "Big O नोटेशन",
+        "डिवाइड और कॉन्कर",
+        "ग्रीडी एल्गोरिदम",
+        "डायनामिक प्रोग्रामिंग",
+        "Dijkstra एल्गोरिदम",
+        "बैकट्रैकिंग",
+        "NP कम्प्लीट",
+        "0/1 नैपसैक",
+        "LCS समस्या",
+        "मास्टर थ्योरम"
+      ],
+      "kn": [
+        "ಅಲ್ಗೊರಿದಮ್ ಎಂದರೇನು",
+        "ಟೈಮ್ ಕಾಂಪ್ಲೆಕ್ಸಿಟಿ",
+        "ಡೈನಾಮಿಕ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್",
+        "ಗ್ರೀಡಿ ಅಲ್ಗೊರಿದಮ್",
+        "ಬ್ಯಾಕ್‌ಟ್ರ್ಯಾಕಿಂಗ್",
+        "NP ಕಂಪ್ಲೀಟ್"
+      ]
+    }
+  },
+  {
+    "tag": "machine_learning",
+    "patterns": {
+      "en": [
+        "What is machine learning",
+        "Types of machine learning",
+        "Supervised learning",
+        "Unsupervised learning",
+        "Reinforcement learning",
+        "Semi-supervised learning",
+        "Linear regression",
+        "Logistic regression",
+        "Decision tree",
+        "Random forest",
+        "Support vector machine SVM",
+        "K nearest neighbors KNN",
+        "Naive Bayes",
+        "Neural networks",
+        "Artificial neural network ANN",
+        "Deep learning",
+        "Backpropagation",
+        "Activation functions",
+        "Sigmoid ReLU tanh",
+        "Overfitting underfitting",
+        "Bias variance tradeoff",
+        "Regularization L1 L2",
+        "Cross validation",
+        "K-fold cross validation",
+        "Feature engineering",
+        "Feature selection",
+        "Dimensionality reduction",
+        "PCA principal component analysis",
+        "Clustering algorithms",
+        "K-means clustering",
+        "Hierarchical clustering",
+        "DBSCAN",
+        "Confusion matrix",
+        "Precision recall F1 score",
+        "ROC curve AUC",
+        "Gradient descent",
+        "Stochastic gradient descent",
+        "Hyperparameter tuning",
+        "Grid search",
+        "Ensemble methods",
+        "Bagging boosting",
+        "AdaBoost",
+        "XGBoost",
+        "Natural language processing NLP",
+        "Text classification",
+        "Sentiment analysis",
+        "Data mining",
+        "Association rules",
+        "Apriori algorithm"
+      ],
+      "hi": [
+        "मशीन लर्निंग क्या है",
+        "सुपरवाइज्ड लर्निंग",
+        "अनसुपरवाइज्ड लर्निंग",
+        "लीनियर रिग्रेशन",
+        "डिसीजन ट्री",
+        "SVM क्या है",
+        "न्यूरल नेटवर्क",
+        "डीप लर्निंग",
+        "ओवरफिटिंग",
+        "K-मीन्स क्लस्टरिंग",
+        "कन्फ्यूजन मैट्रिक्स",
+        "ग्रेडिएंट डिसेंट",
+        "PCA",
+        "NLP क्या है",
+        "डेटा माइनिंग"
+      ],
+      "kn": [
+        "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಎಂದರೇನು",
+        "ಸೂಪರ್‌ವೈಜ್ಡ್ ಲರ್ನಿಂಗ್",
+        "ನ್ಯೂರಲ್ ನೆಟ್‌ವರ್ಕ್",
+        "ಡೀಪ್ ಲರ್ನಿಂಗ್",
+        "K-ಮೀನ್ಸ್ ಕ್ಲಸ್ಟರಿಂಗ್",
+        "NLP ಎಂದರೇನು",
+        "ಡೇಟಾ ಮೈನಿಂಗ್"
+      ]
+    }
+  },
+  {
+    "tag": "iot",
+    "patterns": {
+      "en": [
+        "What is IoT",
+        "Internet of Things",
+        "IoT architecture",
+        "IoT applications",
+        "IoT devices",
+        "IoT sensors",
+        "Smart home IoT",
+        "Industrial IoT IIoT",
+        "IoT protocols",
+        "MQTT protocol",
+        "CoAP protocol",
+        "HTTP IoT",
+        "Bluetooth IoT",
+        "Zigbee",
+        "LoRa IoT",
+        "Arduino",
+        "Raspberry Pi",
+        "ESP8266 ESP32",
+        "IoT cloud platforms",
+        "AWS IoT",
+        "Azure IoT",
+        "Google Cloud IoT",
+        "IoT security",
+        "IoT data analytics",
+        "Edge computing IoT",
+        "IoT gateway",
+        "Wearable IoT",
+        "Smart city IoT",
+        "Healthcare IoT",
+        "Agricultural IoT",
+        "Actuators in IoT",
+        "IoT challenges"
+      ],
+      "hi": [
+        "IoT क्या है",
+        "IoT आर्किटेक्चर",
+        "IoT एप्लीकेशन",
+        "Arduino क्या है",
+        "Raspberry Pi",
+        "MQTT प्रोटोकॉल",
+        "स्मार्ट होम",
+        "IoT सिक्योरिटी",
+        "क्लाउड IoT",
+        "एज कम्प्यूटिंग"
+      ],
+      "kn": [
+        "IoT ಎಂದರೇನು",
+        "Arduino ಎಂದರೇನು",
+        "Raspberry Pi",
+        "MQTT ಪ್ರೋಟೋಕಾಲ್",
+        "ಸ್ಮಾರ್ಟ್ ಹೋಮ್ IoT",
+        "IoT ಸೆಕ್ಯೂರಿಟಿ"
+      ]
+    }
+  },
+  {
+    "tag": "mobile_app_development",
+    "patterns": {
+      "en": [
+        "What is mobile app development",
+        "Android development",
+        "iOS development",
+        "Android studio",
+        "Android activity",
+        "Android lifecycle",
+        "Android intent",
+        "Android layout",
+        "XML layout Android",
+        "RecyclerView",
+        "ListView",
+        "Android fragments",
+        "Android services",
+        "Android broadcast receiver",
+        "Android content provider",
+        "Android SQLite",
+        "SharedPreferences Android",
+        "Android permissions",
+        "Push notifications Android",
+        "React Native",
+        "Flutter basics",
+        "Dart programming",
+        "Cross platform mobile",
+        "Mobile UI design",
+        "Material design",
+        "Mobile app testing",
+        "APK and AAB",
+        "Play Store deployment",
+        "Firebase Android",
+        "Firebase authentication",
+        "Firestore database",
+        "Mobile security",
+        "Mobile app architecture",
+        "MVVM pattern Android",
+        "Kotlin basics",
+        "Swift basics"
+      ],
+      "hi": [
+        "मोबाइल ऐप डेवलपमेंट",
+        "Android डेवलपमेंट",
+        "Android Activity",
+        "Android Intent",
+        "React Native",
+        "Flutter",
+        "Kotlin",
+        "Firebase",
+        "Android SQLite",
+        "मोबाइल UI डिज़ाइन",
+        "APK क्या है"
+      ],
+      "kn": [
+        "ಮೊಬೈಲ್ ಅಪ್ ಡೆವಲಪ್‌ಮೆಂಟ್",
+        "Android ಡೆವಲಪ್‌ಮೆಂಟ್",
+        "Flutter ಎಂದರೇನು",
+        "Kotlin ಎಂದರೇನು",
+        "Firebase",
+        "Android Activity"
+      ]
+    }
+  },
+  {
+    "tag": "cloud_computing",
+    "patterns": {
+      "en": [
+        "What is cloud computing",
+        "Cloud computing definition",
+        "Cloud computing characteristics",
+        "Types of cloud",
+        "Public cloud",
+        "Private cloud",
+        "Hybrid cloud",
+        "Community cloud",
+        "Cloud service models",
+        "IaaS infrastructure as a service",
+        "PaaS platform as a service",
+        "SaaS software as a service",
+        "FaaS function as a service",
+        "AWS Amazon web services",
+        "Microsoft Azure",
+        "Google Cloud Platform GCP",
+        "Virtualization",
+        "Hypervisor",
+        "Virtual machines",
+        "Containers",
+        "Docker",
+        "Kubernetes",
+        "Cloud storage",
+        "Cloud databases",
+        "Cloud security",
+        "Cloud scalability",
+        "Elasticity in cloud",
+        "Load balancing",
+        "Auto scaling",
+        "CDN content delivery network",
+        "Serverless computing",
+        "Cloud migration",
+        "Cloud cost optimization",
+        "Multi-cloud strategy",
+        "Cloud monitoring",
+        "DevOps and cloud",
+        "CI CD pipeline",
+        "Cloud native applications",
+        "Microservices architecture"
+      ],
+      "hi": [
+        "क्लाउड कम्प्यूटिंग क्या है",
+        "IaaS PaaS SaaS",
+        "पब्लिक प्राइवेट क्लाउड",
+        "AWS क्या है",
+        "Azure क्या है",
+        "वर्चुअलाइजेशन",
+        "Docker क्या है",
+        "Kubernetes",
+        "सर्वरलेस कम्प्यूटिंग",
+        "क्लाउड सिक्योरिटी",
+        "माइक्रोसर्विस"
+      ],
+      "kn": [
+        "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಎಂದರೇನು",
+        "IaaS PaaS SaaS",
+        "AWS ಎಂದರೇನು",
+        "Docker ಎಂದರೇನು",
+        "ವರ್ಚುವಲೈಜೇಶನ್",
+        "ಕ್ಲೌಡ್ ಸೆಕ್ಯೂರಿಟಿ"
+      ]
+    }
+  },
+  {
+    "tag": "artificial_intelligence",
+    "patterns": {
+      "en": [
+        "What is artificial intelligence",
+        "AI definition",
+        "History of AI",
+        "Types of AI",
+        "Narrow AI",
+        "General AI",
+        "Super AI",
+        "AI applications",
+        "Search algorithms AI",
+        "Uninformed search",
+        "BFS DFS in AI",
+        "Informed search",
+        "A star algorithm",
+        "Heuristic search",
+        "Best first search",
+        "Hill climbing",
+        "Simulated annealing",
+        "Game playing AI",
+        "Minimax algorithm",
+        "Alpha beta pruning",
+        "Knowledge representation",
+        "Propositional logic AI",
+        "Predicate logic AI",
+        "Semantic networks",
+        "Frames in AI",
+        "Expert systems",
+        "Inference engine",
+        "Knowledge base",
+        "Fuzzy logic",
+        "Planning in AI",
+        "Natural language processing",
+        "Speech recognition",
+        "Computer vision",
+        "Image recognition",
+        "Object detection",
+        "Chatbots",
+        "Robotics AI",
+        "Turing test",
+        "Ethical AI",
+        "Generative AI",
+        "Large language models",
+        "Prompt engineering"
+      ],
+      "hi": [
+        "आर्टिफिशियल इंटेलिजेंस क्या है",
+        "AI के प्रकार",
+        "सर्च एल्गोरिदम",
+        "A स्टार एल्गोरिदम",
+        "नॉलेज रिप्रेजेंटेशन",
+        "एक्सपर्ट सिस्टम",
+        "फजी लॉजिक",
+        "NLP AI",
+        "कंप्यूटर विजन",
+        "मिनीमैक्स एल्गोरिदम",
+        "जनरेटिव AI"
+      ],
+      "kn": [
+        "ಆರ್ಟಿಫಿಶಿಯಲ್ ಇಂಟೆಲಿಜೆನ್ಸ್ ಎಂದರೇನು",
+        "ಸರ್ಚ್ ಅಲ್ಗೊರಿದಮ್ AI",
+        "ನಾಲೆಡ್ಜ್ ರಿಪ್ರೆಸೆಂಟೇಶನ್",
+        "ಎಕ್ಸ್‌ಪರ್ಟ್ ಸಿಸ್ಟಮ್",
+        "NLP ಎಂದರೇನು",
+        "ಕಂಪ್ಯೂಟರ್ ವಿಷನ್"
+      ]
+    }
+  },
+  {
+    "tag": "data_science",
+    "patterns": {
+      "en": [
+        "What is data science",
+        "Data science process",
+        "Data collection",
+        "Data cleaning",
+        "Data preprocessing",
+        "Exploratory data analysis EDA",
+        "Data visualization",
+        "Statistical analysis",
+        "Descriptive statistics",
+        "Inferential statistics",
+        "Hypothesis testing",
+        "Probability basics",
+        "Distributions normal binomial",
+        "Regression analysis",
+        "Correlation",
+        "Data science tools",
+        "Python for data science",
+        "R programming",
+        "Jupyter notebook",
+        "Pandas library",
+        "NumPy library",
+        "Matplotlib seaborn",
+        "Scikit learn",
+        "TensorFlow",
+        "PyTorch",
+        "Data warehousing",
+        "ETL process",
+        "Business intelligence",
+        "Tableau PowerBI",
+        "Data storytelling",
+        "A/B testing",
+        "Feature engineering",
+        "Model deployment"
+      ],
+      "hi": [
+        "डेटा साइंस क्या है",
+        "EDA क्या है",
+        "डेटा विजुअलाइजेशन",
+        "स्टैटिस्टिकल एनालिसिस",
+        "Pandas NumPy",
+        "Matplotlib",
+        "Scikit learn",
+        "डेटा क्लीनिंग",
+        "हाइपोथेसिस टेस्टिंग",
+        "मॉडल डिप्लॉयमेंट"
+      ],
+      "kn": [
+        "ಡೇಟಾ ಸೈನ್ಸ್ ಎಂದರೇನು",
+        "EDA ಎಂದರೇನು",
+        "ಡೇಟಾ ವಿಷ್ಯುವಲೈಜೇಶನ್",
+        "Pandas NumPy",
+        "ಸ್ಟ್ಯಾಟಿಸ್ಟಿಕ್ಸ್"
+      ]
+    }
+  },
+  {
+    "tag": "cyber_security",
+    "patterns": {
+      "en": [
+        "What is cyber security",
+        "Cyber security basics",
+        "Types of cyber attacks",
+        "Malware",
+        "Virus worm trojan",
+        "Ransomware",
+        "Spyware adware",
+        "Phishing attack",
+        "Social engineering",
+        "Man in the middle attack",
+        "DDoS attack",
+        "SQL injection attack",
+        "Cross site scripting XSS",
+        "Buffer overflow",
+        "Zero day exploit",
+        "Cryptography",
+        "Symmetric encryption",
+        "Asymmetric encryption",
+        "AES DES encryption",
+        "RSA algorithm",
+        "Public key private key",
+        "Digital signature",
+        "Digital certificate",
+        "SSL TLS",
+        "HTTPS",
+        "PKI",
+        "Firewall",
+        "Intrusion detection system IDS",
+        "Intrusion prevention system IPS",
+        "VPN",
+        "Network security",
+        "Ethical hacking",
+        "Penetration testing",
+        "Vulnerability assessment",
+        "OWASP",
+        "Cyber forensics",
+        "Incident response",
+        "Security policies",
+        "Authentication methods",
+        "Multi factor authentication",
+        "Biometric security",
+        "Password security",
+        "CIA triad",
+        "Confidentiality integrity availability",
+        "Cyber laws",
+        "IT Act 2000",
+        "GDPR",
+        "Risk management security"
+      ],
+      "hi": [
+        "साइबर सिक्योरिटी क्या है",
+        "साइबर अटैक के प्रकार",
+        "मालवेयर क्या है",
+        "फिशिंग अटैक",
+        "क्रिप्टोग्राफी",
+        "सिमेट्रिक एन्क्रिप्शन",
+        "RSA एल्गोरिदम",
+        "डिजिटल सिग्नेचर",
+        "फायरवॉल",
+        "एथिकल हैकिंग",
+        "पेनेट्रेशन टेस्टिंग",
+        "CIA ट्रायड",
+        "साइबर लॉ",
+        "VPN क्या है"
+      ],
+      "kn": [
+        "ಸೈಬರ್ ಸೆಕ್ಯೂರಿಟಿ ಎಂದರೇನು",
+        "ಮ್ಯಾಲ್‌ವೇರ್",
+        "ಫಿಶಿಂಗ್ ಅಟ್ಯಾಕ್",
+        "ಕ್ರಿಪ್ಟೋಗ್ರಫಿ",
+        "RSA ಅಲ್ಗೊರಿದಮ್",
+        "ಎಥಿಕಲ್ ಹ್ಯಾಕಿಂಗ್",
+        "CIA ಟ್ರಯಾಡ್"
+      ]
+    }
+  },
+  {
+    "tag": "big_data_analytics",
+    "patterns": {
+      "en": [
+        "What is big data",
+        "5 Vs of big data",
+        "Volume velocity variety veracity value",
+        "Big data tools",
+        "Hadoop ecosystem",
+        "HDFS",
+        "MapReduce",
+        "Apache Spark",
+        "Apache Hive",
+        "Apache Pig",
+        "HBase",
+        "Kafka",
+        "Zookeeper",
+        "YARN",
+        "Data lake",
+        "Data warehouse vs data lake",
+        "NoSQL databases",
+        "MongoDB",
+        "Cassandra",
+        "Redis",
+        "Neo4j",
+        "Batch processing",
+        "Stream processing",
+        "Real time analytics",
+        "Business analytics",
+        "Predictive analytics",
+        "Descriptive analytics",
+        "Prescriptive analytics",
+        "Data pipeline",
+        "ETL big data",
+        "Tableau visualization",
+        "PowerBI analytics",
+        "Sqoop Flume",
+        "Cloud big data",
+        "Databricks",
+        "Data governance",
+        "Data quality"
+      ],
+      "hi": [
+        "बिग डेटा क्या है",
+        "5 V's ऑफ बिग डेटा",
+        "Hadoop क्या है",
+        "MapReduce",
+        "Apache Spark",
+        "HDFS",
+        "NoSQL डेटाबेस",
+        "MongoDB",
+        "Kafka",
+        "डेटा वेयरहाउस",
+        "स्ट्रीम प्रोसेसिंग",
+        "डेटा पाइपलाइन"
+      ],
+      "kn": [
+        "ಬಿಗ್ ಡೇಟಾ ಎಂದರೇನು",
+        "Hadoop ಎಂದರೇನು",
+        "Apache Spark",
+        "NoSQL ಡೇಟಾಬೇಸ್",
+        "MongoDB",
+        "ಡೇಟಾ ವೇರ್‌ಹೌಸ್",
+        "ಸ್ಟ್ರೀಮ್ ಪ್ರೊಸೆಸಿಂಗ್"
+      ]
+    }
+  }
+]
+[
+  {
+    "tag": "python",
+    "patterns": {
+      "en": [
+        "What is Python?",
+        "Define Python",
+        "Explain Python language",
+        "Tell me about Python",
+        "Python programming language"
+      ],
+      "hi": [
+        "पाइथन क्या है?",
+        "पाइथन की परिभाषा बताइए",
+        "पाइथन भाषा समझाइए",
+        "पाइथन के बारे में बताओ",
+        "पाइथन प्रोग्रामिंग भाषा क्या है?"
+      ],
+      "kn": [
+        "ಪೈಥಾನ್ ಎಂದರೇನು?",
+        "ಪೈಥಾನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಪೈಥಾನ್ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "ಪೈಥಾನ್ ಬಗ್ಗೆ ತಿಳಿಸಿ",
+        "ಪೈಥಾನ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Python is a high-level, interpreted programming language known for its simple syntax and readability."
+      ],
+      "hi": [
+        "पाइथन एक उच्च स्तरीय इंटरप्रेटेड प्रोग्रामिंग भाषा है, जो अपनी सरल सिंटैक्स और आसान पढ़ने की क्षमता के लिए जानी जाती है।"
+      ],
+      "kn": [
+        "ಪೈಥಾನ್ ಒಂದು ಉನ್ನತ ಮಟ್ಟದ ಇಂಟರ್ಪ್ರಿಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಅದರ ಸರಳ ಸಿಂಟ್ಯಾಕ್ಸ್ ಮತ್ತು ಓದಲು ಸುಲಭವಾಗಿರುವ ಗುಣಕ್ಕಾಗಿ ಪ್ರಸಿದ್ಧವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "java",
+    "patterns": {
+      "en": [
+        "What is Java?",
+        "Define Java",
+        "Explain Java language",
+        "Java programming"
+      ],
+      "hi": [
+        "जावा क्या है?",
+        "जावा की परिभाषा बताइए",
+        "जावा भाषा समझाइए",
+        "जावा प्रोग्रामिंग क्या है?"
+      ],
+      "kn": [
+        "ಜಾವಾ ಎಂದರೇನು?",
+        "ಜಾವಾ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಜಾವಾ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "ಜಾವಾ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Java is an object-oriented programming language used for developing web, desktop, and mobile applications."
+      ],
+      "hi": [
+        "जावा एक ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग भाषा है, जिसका उपयोग वेब, डेस्कटॉप और मोबाइल एप्लिकेशन विकसित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಜಾವಾ ಒಂದು ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ವೆಬ್, ಡೆಸ್ಕ್‌ಟಾಪ್ ಮತ್ತು ಮೊಬೈಲ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "cpp",
+    "patterns": {
+      "en": [
+        "What is C++?",
+        "Define C++",
+        "Explain C++ language"
+      ],
+      "hi": [
+        "सी प्लस प्लस क्या है?",
+        "C++ की परिभाषा बताइए",
+        "C++ भाषा समझाइए"
+      ],
+      "kn": [
+        "C++ ಎಂದರೇನು?",
+        "C++ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "C++ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "C++ is a powerful object-oriented programming language used for system and application development."
+      ],
+      "hi": [
+        "C++ एक शक्तिशाली ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग भाषा है, जिसका उपयोग सिस्टम और एप्लिकेशन विकास में किया जाता है।"
+      ],
+      "kn": [
+        "C++ ಒಂದು ಶಕ್ತಿಶಾಲಿ ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಸಿಸ್ಟಮ್ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "html",
+    "patterns": {
+      "en": [
+        "What is HTML?",
+        "Define HTML",
+        "Explain HTML"
+      ],
+      "hi": [
+        "HTML क्या है?",
+        "HTML की परिभाषा बताइए",
+        "HTML समझाइए"
+      ],
+      "kn": [
+        "HTML ಎಂದರೇನು?",
+        "HTML ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "HTML ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "HTML stands for HyperText Markup Language and is used to create web pages."
+      ],
+      "hi": [
+        "HTML का पूरा नाम HyperText Markup Language है और इसका उपयोग वेब पेज बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "HTML ಎಂದರೆ HyperText Markup Language ಆಗಿದ್ದು, ವೆಬ್ ಪುಟಗಳನ್ನು ರಚಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "css",
+    "patterns": {
+      "en": [
+        "What is CSS?",
+        "Define CSS",
+        "Explain CSS"
+      ],
+      "hi": [
+        "CSS क्या है?",
+        "CSS की परिभाषा बताइए",
+        "CSS समझाइए"
+      ],
+      "kn": [
+        "CSS ಎಂದರೇನು?",
+        "CSS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "CSS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "CSS stands for Cascading Style Sheets and is used to style HTML web pages."
+      ],
+      "hi": [
+        "CSS का पूरा नाम Cascading Style Sheets है और इसका उपयोग HTML वेब पेज को डिजाइन करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "CSS ಎಂದರೆ Cascading Style Sheets ಆಗಿದ್ದು, HTML ವೆಬ್ ಪುಟಗಳನ್ನು ಅಲಂಕರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "javascript",
+    "patterns": {
+      "en": [
+        "What is JavaScript?",
+        "Define JavaScript",
+        "Explain JavaScript"
+      ],
+      "hi": [
+        "जावास्क्रिप्ट क्या है?",
+        "जावास्क्रिप्ट की परिभाषा बताइए",
+        "जावास्क्रिप्ट समझाइए"
+      ],
+      "kn": [
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಎಂದರೇನು?",
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "JavaScript is a scripting language used to make web pages interactive and dynamic."
+      ],
+      "hi": [
+        "जावास्क्रिप्ट एक स्क्रिप्टिंग भाषा है, जिसका उपयोग वेब पेज को इंटरैक्टिव और डायनामिक बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಒಂದು ಸ್ಕ್ರಿಪ್ಟಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ವೆಬ್ ಪುಟಗಳನ್ನು ಸಂವಹನಾತ್ಮಕ ಮತ್ತು ಡೈನಾಮಿಕ್ ಮಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "dbms",
+    "patterns": {
+      "en": [
+        "What is DBMS?",
+        "Define DBMS",
+        "Explain DBMS"
+      ],
+      "hi": [
+        "DBMS क्या है?",
+        "DBMS की परिभाषा बताइए",
+        "DBMS समझाइए"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೇನು?",
+        "DBMS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "DBMS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "DBMS stands for Database Management System. It is software used to store, manage, and retrieve data efficiently."
+      ],
+      "hi": [
+        "DBMS का पूरा नाम Database Management System है। यह डेटा को संग्रहित, प्रबंधित और पुनर्प्राप्त करने के लिए उपयोग किया जाने वाला सॉफ्टवेयर है।"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೆ Database Management System. ಇದು ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು, ನಿರ್ವಹಿಸಲು ಮತ್ತು ಮರುಪಡೆಯಲು ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದೆ."
+      ]
+    }
+  }
+][
+  {
+    "tag": "python",
+    "patterns": {
+      "en": [
+        "What is Python?",
+        "Define Python",
+        "Explain Python language",
+        "Tell me about Python",
+        "Python programming language"
+      ],
+      "hi": [
+        "पाइथन क्या है?",
+        "पाइथन की परिभाषा बताइए",
+        "पाइथन भाषा समझाइए",
+        "पाइथन के बारे में बताओ",
+        "पाइथन प्रोग्रामिंग भाषा क्या है?"
+      ],
+      "kn": [
+        "ಪೈಥಾನ್ ಎಂದರೇನು?",
+        "ಪೈಥಾನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಪೈಥಾನ್ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "ಪೈಥಾನ್ ಬಗ್ಗೆ ತಿಳಿಸಿ",
+        "ಪೈಥಾನ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Python is a high-level, interpreted programming language known for its simple syntax and readability."
+      ],
+      "hi": [
+        "पाइथन एक उच्च स्तरीय इंटरप्रेटेड प्रोग्रामिंग भाषा है, जो अपनी सरल सिंटैक्स और आसान पढ़ने की क्षमता के लिए जानी जाती है।"
+      ],
+      "kn": [
+        "ಪೈಥಾನ್ ಒಂದು ಉನ್ನತ ಮಟ್ಟದ ಇಂಟರ್ಪ್ರಿಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಅದರ ಸರಳ ಸಿಂಟ್ಯಾಕ್ಸ್ ಮತ್ತು ಓದಲು ಸುಲಭವಾಗಿರುವ ಗುಣಕ್ಕಾಗಿ ಪ್ರಸಿದ್ಧವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "java",
+    "patterns": {
+      "en": [
+        "What is Java?",
+        "Define Java",
+        "Explain Java language",
+        "Java programming"
+      ],
+      "hi": [
+        "जावा क्या है?",
+        "जावा की परिभाषा बताइए",
+        "जावा भाषा समझाइए",
+        "जावा प्रोग्रामिंग क्या है?"
+      ],
+      "kn": [
+        "ಜಾವಾ ಎಂದರೇನು?",
+        "ಜಾವಾ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಜಾವಾ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "ಜಾವಾ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Java is an object-oriented programming language used for developing web, desktop, and mobile applications."
+      ],
+      "hi": [
+        "जावा एक ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग भाषा है, जिसका उपयोग वेब, डेस्कटॉप और मोबाइल एप्लिकेशन विकसित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಜಾವಾ ಒಂದು ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ವೆಬ್, ಡೆಸ್ಕ್‌ಟಾಪ್ ಮತ್ತು ಮೊಬೈಲ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "cpp",
+    "patterns": {
+      "en": [
+        "What is C++?",
+        "Define C++",
+        "Explain C++ language"
+      ],
+      "hi": [
+        "सी प्लस प्लस क्या है?",
+        "C++ की परिभाषा बताइए",
+        "C++ भाषा समझाइए"
+      ],
+      "kn": [
+        "C++ ಎಂದರೇನು?",
+        "C++ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "C++ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "C++ is a powerful object-oriented programming language used for system and application development."
+      ],
+      "hi": [
+        "C++ एक शक्तिशाली ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग भाषा है, जिसका उपयोग सिस्टम और एप्लिकेशन विकास में किया जाता है।"
+      ],
+      "kn": [
+        "C++ ಒಂದು ಶಕ್ತಿಶಾಲಿ ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಸಿಸ್ಟಮ್ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "html",
+    "patterns": {
+      "en": [
+        "What is HTML?",
+        "Define HTML",
+        "Explain HTML"
+      ],
+      "hi": [
+        "HTML क्या है?",
+        "HTML की परिभाषा बताइए",
+        "HTML समझाइए"
+      ],
+      "kn": [
+        "HTML ಎಂದರೇನು?",
+        "HTML ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "HTML ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "HTML stands for HyperText Markup Language and is used to create web pages."
+      ],
+      "hi": [
+        "HTML का पूरा नाम HyperText Markup Language है और इसका उपयोग वेब पेज बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "HTML ಎಂದರೆ HyperText Markup Language ಆಗಿದ್ದು, ವೆಬ್ ಪುಟಗಳನ್ನು ರಚಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "css",
+    "patterns": {
+      "en": [
+        "What is CSS?",
+        "Define CSS",
+        "Explain CSS"
+      ],
+      "hi": [
+        "CSS क्या है?",
+        "CSS की परिभाषा बताइए",
+        "CSS समझाइए"
+      ],
+      "kn": [
+        "CSS ಎಂದರೇನು?",
+        "CSS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "CSS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "CSS stands for Cascading Style Sheets and is used to style HTML web pages."
+      ],
+      "hi": [
+        "CSS का पूरा नाम Cascading Style Sheets है और इसका उपयोग HTML वेब पेज को डिजाइन करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "CSS ಎಂದರೆ Cascading Style Sheets ಆಗಿದ್ದು, HTML ವೆಬ್ ಪುಟಗಳನ್ನು ಅಲಂಕರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "javascript",
+    "patterns": {
+      "en": [
+        "What is JavaScript?",
+        "Define JavaScript",
+        "Explain JavaScript"
+      ],
+      "hi": [
+        "जावास्क्रिप्ट क्या है?",
+        "जावास्क्रिप्ट की परिभाषा बताइए",
+        "जावास्क्रिप्ट समझाइए"
+      ],
+      "kn": [
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಎಂದರೇನು?",
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "JavaScript is a scripting language used to make web pages interactive and dynamic."
+      ],
+      "hi": [
+        "जावास्क्रिप्ट एक स्क्रिप्टिंग भाषा है, जिसका उपयोग वेब पेज को इंटरैक्टिव और डायनामिक बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಒಂದು ಸ್ಕ್ರಿಪ್ಟಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ವೆಬ್ ಪುಟಗಳನ್ನು ಸಂವಹನಾತ್ಮಕ ಮತ್ತು ಡೈನಾಮಿಕ್ ಮಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "dbms",
+    "patterns": {
+      "en": [
+        "What is DBMS?",
+        "Define DBMS",
+        "Explain DBMS"
+      ],
+      "hi": [
+        "DBMS क्या है?",
+        "DBMS की परिभाषा बताइए",
+        "DBMS समझाइए"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೇನು?",
+        "DBMS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "DBMS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "DBMS stands for Database Management System. It is software used to store, manage, and retrieve data efficiently."
+      ],
+      "hi": [
+        "DBMS का पूरा नाम Database Management System है। यह डेटा को संग्रहित, प्रबंधित और पुनर्प्राप्त करने के लिए उपयोग किया जाने वाला सॉफ्टवेयर है।"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೆ Database Management System. ಇದು ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು, ನಿರ್ವಹಿಸಲು ಮತ್ತು ಮರುಪಡೆಯಲು ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದೆ."
+      ]
+    }
+  }
+]
+[
+  {
+    "tag": "python",
+    "patterns": {
+      "en": [
+        "What is Python?",
+        "Define Python",
+        "Explain Python language",
+        "Tell me about Python",
+        "Python programming language"
+      ],
+      "hi": [
+        "पाइथन क्या है?",
+        "पाइथन की परिभाषा बताइए",
+        "पाइथन भाषा समझाइए",
+        "पाइथन के बारे में बताओ",
+        "पाइथन प्रोग्रामिंग भाषा क्या है?"
+      ],
+      "kn": [
+        "ಪೈಥಾನ್ ಎಂದರೇನು?",
+        "ಪೈಥಾನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಪೈಥಾನ್ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "ಪೈಥಾನ್ ಬಗ್ಗೆ ತಿಳಿಸಿ",
+        "ಪೈಥಾನ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Python is a high-level, interpreted programming language known for its simple syntax and readability."
+      ],
+      "hi": [
+        "पाइथन एक उच्च स्तरीय इंटरप्रेटेड प्रोग्रामिंग भाषा है, जो अपनी सरल सिंटैक्स और आसान पढ़ने की क्षमता के लिए जानी जाती है।"
+      ],
+      "kn": [
+        "ಪೈಥಾನ್ ಒಂದು ಉನ್ನತ ಮಟ್ಟದ ಇಂಟರ್ಪ್ರಿಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಅದರ ಸರಳ ಸಿಂಟ್ಯಾಕ್ಸ್ ಮತ್ತು ಓದಲು ಸುಲಭವಾಗಿರುವ ಗುಣಕ್ಕಾಗಿ ಪ್ರಸಿದ್ಧವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "java",
+    "patterns": {
+      "en": [
+        "What is Java?",
+        "Define Java",
+        "Explain Java language",
+        "Java programming"
+      ],
+      "hi": [
+        "जावा क्या है?",
+        "जावा की परिभाषा बताइए",
+        "जावा भाषा समझाइए",
+        "जावा प्रोग्रामिंग क्या है?"
+      ],
+      "kn": [
+        "ಜಾವಾ ಎಂದರೇನು?",
+        "ಜಾವಾ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಜಾವಾ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "ಜಾವಾ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Java is an object-oriented programming language used for developing web, desktop, and mobile applications."
+      ],
+      "hi": [
+        "जावा एक ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग भाषा है, जिसका उपयोग वेब, डेस्कटॉप और मोबाइल एप्लिकेशन विकसित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಜಾವಾ ಒಂದು ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ವೆಬ್, ಡೆಸ್ಕ್‌ಟಾಪ್ ಮತ್ತು ಮೊಬೈಲ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "cpp",
+    "patterns": {
+      "en": [
+        "What is C++?",
+        "Define C++",
+        "Explain C++ language"
+      ],
+      "hi": [
+        "सी प्लस प्लस क्या है?",
+        "C++ की परिभाषा बताइए",
+        "C++ भाषा समझाइए"
+      ],
+      "kn": [
+        "C++ ಎಂದರೇನು?",
+        "C++ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "C++ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "C++ is a powerful object-oriented programming language used for system and application development."
+      ],
+      "hi": [
+        "C++ एक शक्तिशाली ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग भाषा है, जिसका उपयोग सिस्टम और एप्लिकेशन विकास में किया जाता है।"
+      ],
+      "kn": [
+        "C++ ಒಂದು ಶಕ್ತಿಶಾಲಿ ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಸಿಸ್ಟಮ್ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "html",
+    "patterns": {
+      "en": [
+        "What is HTML?",
+        "Define HTML",
+        "Explain HTML"
+      ],
+      "hi": [
+        "HTML क्या है?",
+        "HTML की परिभाषा बताइए",
+        "HTML समझाइए"
+      ],
+      "kn": [
+        "HTML ಎಂದರೇನು?",
+        "HTML ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "HTML ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "HTML stands for HyperText Markup Language and is used to create web pages."
+      ],
+      "hi": [
+        "HTML का पूरा नाम HyperText Markup Language है और इसका उपयोग वेब पेज बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "HTML ಎಂದರೆ HyperText Markup Language ಆಗಿದ್ದು, ವೆಬ್ ಪುಟಗಳನ್ನು ರಚಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "css",
+    "patterns": {
+      "en": [
+        "What is CSS?",
+        "Define CSS",
+        "Explain CSS"
+      ],
+      "hi": [
+        "CSS क्या है?",
+        "CSS की परिभाषा बताइए",
+        "CSS समझाइए"
+      ],
+      "kn": [
+        "CSS ಎಂದರೇನು?",
+        "CSS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "CSS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "CSS stands for Cascading Style Sheets and is used to style HTML web pages."
+      ],
+      "hi": [
+        "CSS का पूरा नाम Cascading Style Sheets है और इसका उपयोग HTML वेब पेज को डिजाइन करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "CSS ಎಂದರೆ Cascading Style Sheets ಆಗಿದ್ದು, HTML ವೆಬ್ ಪುಟಗಳನ್ನು ಅಲಂಕರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "javascript",
+    "patterns": {
+      "en": [
+        "What is JavaScript?",
+        "Define JavaScript",
+        "Explain JavaScript"
+      ],
+      "hi": [
+        "जावास्क्रिप्ट क्या है?",
+        "जावास्क्रिप्ट की परिभाषा बताइए",
+        "जावास्क्रिप्ट समझाइए"
+      ],
+      "kn": [
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಎಂದರೇನು?",
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "JavaScript is a scripting language used to make web pages interactive and dynamic."
+      ],
+      "hi": [
+        "जावास्क्रिप्ट एक स्क्रिप्टिंग भाषा है, जिसका उपयोग वेब पेज को इंटरैक्टिव और डायनामिक बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಒಂದು ಸ್ಕ್ರಿಪ್ಟಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ವೆಬ್ ಪುಟಗಳನ್ನು ಸಂವಹನಾತ್ಮಕ ಮತ್ತು ಡೈನಾಮಿಕ್ ಮಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "dbms",
+    "patterns": {
+      "en": [
+        "What is DBMS?",
+        "Define DBMS",
+        "Explain DBMS"
+      ],
+      "hi": [
+        "DBMS क्या है?",
+        "DBMS की परिभाषा बताइए",
+        "DBMS समझाइए"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೇನು?",
+        "DBMS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "DBMS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "DBMS stands for Database Management System. It is software used to store, manage, and retrieve data efficiently."
+      ],
+      "hi": [
+        "DBMS का पूरा नाम Database Management System है। यह डेटा को संग्रहित, प्रबंधित और पुनर्प्राप्त करने के लिए उपयोग किया जाने वाला सॉफ्टवेयर है।"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೆ Database Management System. ಇದು ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು, ನಿರ್ವಹಿಸಲು ಮತ್ತು ಮರುಪಡೆಯಲು ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದೆ."
+      ]
+    }
+  }
+][
+  {
+    "tag": "c_language",
+    "patterns": {
+      "en": [
+        "What is C language?",
+        "Define C programming",
+        "Explain C language",
+        "Tell me about C"
+      ],
+      "hi": [
+        "सी भाषा क्या है?",
+        "सी प्रोग्रामिंग क्या है?",
+        "सी भाषा समझाइए",
+        "सी के बारे में बताओ"
+      ],
+      "kn": [
+        "C ಭಾಷೆ ಎಂದರೇನು?",
+        "C ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಎಂದರೇನು?",
+        "C ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "C ಬಗ್ಗೆ ತಿಳಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "C is a procedural programming language widely used for system programming and software development."
+      ],
+      "hi": [
+        "C एक प्रक्रियात्मक प्रोग्रामिंग भाषा है, जिसका उपयोग सिस्टम प्रोग्रामिंग और सॉफ्टवेयर विकास में किया जाता है।"
+      ],
+      "kn": [
+        "C ಒಂದು ಪ್ರೊಸೀಜರಲ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಸಿಸ್ಟಮ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "php",
+    "patterns": {
+      "en": [
+        "What is PHP?",
+        "Define PHP",
+        "Explain PHP",
+        "PHP programming language"
+      ],
+      "hi": [
+        "PHP क्या है?",
+        "PHP की परिभाषा बताइए",
+        "PHP समझाइए",
+        "PHP प्रोग्रामिंग भाषा क्या है?"
+      ],
+      "kn": [
+        "PHP ಎಂದರೇನು?",
+        "PHP ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "PHP ಅನ್ನು ವಿವರಿಸಿ",
+        "PHP ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "PHP is a server-side scripting language mainly used for web development."
+      ],
+      "hi": [
+        "PHP एक सर्वर-साइड स्क्रिप्टिंग भाषा है, जिसका उपयोग मुख्य रूप से वेब विकास में किया जाता है।"
+      ],
+      "kn": [
+        "PHP ಒಂದು ಸರ್ವರ್-ಸೈಡ್ ಸ್ಕ್ರಿಪ್ಟಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಮುಖ್ಯವಾಗಿ ವೆಬ್ ಅಭಿವೃದ್ಧಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "sql",
+    "patterns": {
+      "en": [
+        "What is SQL?",
+        "Define SQL",
+        "Explain SQL"
+      ],
+      "hi": [
+        "SQL क्या है?",
+        "SQL की परिभाषा बताइए",
+        "SQL समझाइए"
+      ],
+      "kn": [
+        "SQL ಎಂದರೇನು?",
+        "SQL ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "SQL ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "SQL stands for Structured Query Language and is used to manage databases."
+      ],
+      "hi": [
+        "SQL का पूरा नाम Structured Query Language है और इसका उपयोग डेटाबेस को प्रबंधित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "SQL ಎಂದರೆ Structured Query Language ಆಗಿದ್ದು, ಡೇಟಾಬೇಸ್ ನಿರ್ವಹಣೆಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "mysql",
+    "patterns": {
+      "en": [
+        "What is MySQL?",
+        "Define MySQL",
+        "Explain MySQL"
+      ],
+      "hi": [
+        "MySQL क्या है?",
+        "MySQL की परिभाषा बताइए",
+        "MySQL समझाइए"
+      ],
+      "kn": [
+        "MySQL ಎಂದರೇನು?",
+        "MySQL ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "MySQL ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "MySQL is an open-source relational database management system."
+      ],
+      "hi": [
+        "MySQL एक ओपन-सोर्स रिलेशनल डेटाबेस मैनेजमेंट सिस्टम है।"
+      ],
+      "kn": [
+        "MySQL ಒಂದು ಓಪನ್‌ಸೋರ್ಸ್ ರಿಲೇಷನಲ್ ಡೇಟಾಬೇಸ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಸಿಸ್ಟಮ್ ಆಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "mongodb",
+    "patterns": {
+      "en": [
+        "What is MongoDB?",
+        "Define MongoDB",
+        "Explain MongoDB"
+      ],
+      "hi": [
+        "MongoDB क्या है?",
+        "MongoDB की परिभाषा बताइए",
+        "MongoDB समझाइए"
+      ],
+      "kn": [
+        "MongoDB ಎಂದರೇನು?",
+        "MongoDB ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "MongoDB ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "MongoDB is a NoSQL database used to store large amounts of unstructured data."
+      ],
+      "hi": [
+        "MongoDB एक NoSQL डेटाबेस है, जिसका उपयोग बड़ी मात्रा में असंरचित डेटा को संग्रहित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "MongoDB ಒಂದು NoSQL ಡೇಟಾಬೇಸ್ ಆಗಿದ್ದು, ದೊಡ್ಡ ಪ್ರಮಾಣದ ಅಸಂರಚಿತ ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "react",
+    "patterns": {
+      "en": [
+        "What is React?",
+        "Define React",
+        "Explain React JS"
+      ],
+      "hi": [
+        "React क्या है?",
+        "React की परिभाषा बताइए",
+        "React JS समझाइए"
+      ],
+      "kn": [
+        "React ಎಂದರೇನು?",
+        "React ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "React JS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "React is a JavaScript library used for building user interfaces and single-page applications."
+      ],
+      "hi": [
+        "React एक जावास्क्रिप्ट लाइब्रेरी है, जिसका उपयोग यूजर इंटरफेस और सिंगल पेज एप्लिकेशन बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "React ಒಂದು ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಲೈಬ್ರರಿಯಾಗಿದ್ದು, ಬಳಕೆದಾರ ಇಂಟರ್‌ಫೇಸ್ ಮತ್ತು ಸಿಂಗಲ್ ಪೇಜ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನಿರ್ಮಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "nodejs",
+    "patterns": {
+      "en": [
+        "What is Node.js?",
+        "Define Node.js",
+        "Explain Node.js"
+      ],
+      "hi": [
+        "Node.js क्या है?",
+        "Node.js की परिभाषा बताइए",
+        "Node.js समझाइए"
+      ],
+      "kn": [
+        "Node.js ಎಂದರೇನು?",
+        "Node.js ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Node.js ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Node.js is a JavaScript runtime environment used for building scalable server-side applications."
+      ],
+      "hi": [
+        "Node.js एक जावास्क्रिप्ट रनटाइम वातावरण है, जिसका उपयोग स्केलेबल सर्वर-साइड एप्लिकेशन बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Node.js ಒಂದು ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ರನ್‌ಟೈಮ್ ಪರಿಸರವಾಗಿದ್ದು, ಸ್ಕೇಲಬಲ್ ಸರ್ವರ್-ಸೈಡ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನಿರ್ಮಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "machine_learning",
+    "patterns": {
+      "en": [
+        "What is Machine Learning?",
+        "Define Machine Learning",
+        "Explain ML"
+      ],
+      "hi": [
+        "मशीन लर्निंग क्या है?",
+        "मशीन लर्निंग की परिभाषा बताइए",
+        "ML समझाइए"
+      ],
+      "kn": [
+        "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಎಂದರೇನು?",
+        "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ML ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Machine Learning is a branch of artificial intelligence that enables computers to learn from data."
+      ],
+      "hi": [
+        "मशीन लर्निंग कृत्रिम बुद्धिमत्ता की एक शाखा है, जो कंप्यूटर को डेटा से सीखने में सक्षम बनाती है।"
+      ],
+      "kn": [
+        "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಒಂದು ಶಾಖೆಯಾಗಿದ್ದು, ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗೆ ಡೇಟಾದಿಂದ ಕಲಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "artificial_intelligence",
+    "patterns": {
+      "en": [
+        "What is Artificial Intelligence?",
+        "Define AI",
+        "Explain AI"
+      ],
+      "hi": [
+        "आर्टिफिशियल इंटेलिजेंस क्या है?",
+        "AI की परिभाषा बताइए",
+        "AI समझाइए"
+      ],
+      "kn": [
+        "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಎಂದರೇನು?",
+        "AI ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "AI ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Artificial Intelligence is the simulation of human intelligence by machines."
+      ],
+      "hi": [
+        "आर्टिफिशियल इंटेलिजेंस मशीनों द्वारा मानव बुद्धिमत्ता का अनुकरण है।"
+      ],
+      "kn": [
+        "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಎಂದರೆ ಯಂತ್ರಗಳು ಮಾನವ ಬುದ್ಧಿಮತ್ತೆಯನ್ನು ಅನುಕರಿಸುವ ಪ್ರಕ್ರಿಯೆ."
+      ]
+    }
+  },
+  {
+    "tag": "cloud_computing",
+    "patterns": {
+      "en": [
+        "What is Cloud Computing?",
+        "Define Cloud Computing",
+        "Explain cloud computing"
+      ],
+      "hi": [
+        "क्लाउड कंप्यूटिंग क्या है?",
+        "क्लाउड कंप्यूटिंग की परिभाषा बताइए",
+        "क्लाउड कंप्यूटिंग समझाइए"
+      ],
+      "kn": [
+        "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಎಂದರೇನು?",
+        "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Cloud Computing is the delivery of computing services such as storage and servers over the internet."
+      ],
+      "hi": [
+        "क्लाउड कंप्यूटिंग इंटरनेट के माध्यम से स्टोरेज और सर्वर जैसी कंप्यूटिंग सेवाएँ प्रदान करने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಎಂದರೆ ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಸ್ಟೋರೇಜ್ ಮತ್ತು ಸರ್ವರ್ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವ ವಿಧಾನ."
+      ]
+    }
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "session_id": "session_1778676022",
+  "history": [
+    {
+      "timestamp": "2026-05-13T18:10:28.277169",
+      "user": "hello",
+      "bot": "Hello! How can I help you with your studies today? I can answer questions about programming, data structures, algorithms, web development, and other computer science subjects! [greeting:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-13T18:10:36.863918",
+      "user": "waht is python",
+      "bot": "Python: High-level, interpreted, versatile language. Beginner-friendly syntax. Libraries: NumPy/Pandas (data), Matplotlib (plots), Django/Flask (web), TensorFlow (ML). Syntax: print('Hello'), lists [1,2], dicts {'key': 'value'}, functions def f():. OOP: class MyClass: [python_programming:100%]",
+      "intent": "detected",
+      "confidence": 0.9984991550445557,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-13T18:10:46.638914",
+      "user": "what is ml",
+      "bot": "Machine Learning (ML) is a subset of AI where systems learn from data patterns without being explicitly programmed. Key types: Supervised (labeled data), Unsupervised (patterns), Reinforcement (rewards). Algorithms improve automatically with experience. ML vs AI: ML is AI's learning method. [machine_learning_definition:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-13T18:11:10.666696",
+      "user": "ಪೈಥಾನ್ ಎಂದರೇನು?",
+      "bot": "ಪೈಥಾನ್ ಒಂದು ಉನ್ನತ ಮಟ್ಟದ ಇಂಟರ್ಪ್ರಿಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಅದರ ಸರಳ ಸಿಂಟ್ಯಾಕ್ಸ್ ಮತ್ತು ಓದಲು ಸುಲಭವಾಗಿರುವ ಗುಣಕ್ಕಾಗಿ ಪ್ರಸಿದ್ಧವಾಗಿದೆ. [python:100%]",
+      "intent": "detected",
+      "confidence": 0.9999842643737793,
+      "lang": "kn"
+    },
+    {
+      "timestamp": "2026-05-13T18:11:48.553196",
+      "user": "ಎಂಎಲ್ (Machine Learning) ಎಂದರೇನು?",
+      "bot": "ನಮಸ್ಕಾರ! ಇಂದು ನಿಮ್ಮ ಅಧ್ಯಯನದಲ್ಲಿ ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು? ಪ್ರೋಗ್ರಾಮಿಂಗ್, ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್, ಅಲ್ಗೊರಿದಮ್, ವೆಬ್ ಡೆವಲಪ್ಮೆಂಟ್ ಮತ್ತು ಇತರ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ವಿಷಯಗಳ ಬಗ್ಗೆ ಪ್ರಶ್ನೆಗಳಿಗೆ ನಾನು ಉತ್ತರ ಕೊಡಬಹುದು! [greeting:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "kn"
+    },
+    {
+      "timestamp": "2026-05-13T18:12:43.756492",
+      "user": "एमएल (Machine Learning) क्या है?",
+      "bot": "नमस्ते! मैं आज आपकी पढ़ाई में कैसे मदद कर सकता हूं? मैं प्रोग्रामिंग, डेटा स्ट्रक्चर, एल्गोरिद्म, वेब डेवलपमेंट और अन्य कंप्यूटर साइंस विषयों के बारे में सवालों का जवाब दे सकता हूं! [greeting:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "hi"
+    },
+    {
+      "timestamp": "2026-05-13T18:13:03.334242",
+      "user": "एमएल क्या है?",
+      "bot": "(general) परिभाषा: ऐरे समान प्रकार के डेटा का संग्रह है जो निरंतर मेमोरी में संग्रहीत होता है।\nप्रकार: 1D, 2D, मल्टी-डायमेंशनल।\nअंतर: ऐरे का आकार स्थिर होता है, लिंक्ड लिस्ट गतिशील होती है।\nउपयोग: सर्चिंग और सॉर्टिंग में उपयोग। [array:33%]",
+      "intent": "detected",
+      "confidence": 0.3333333333333333,
+      "lang": "hi"
+    },
+    {
+      "timestamp": "2026-05-13T18:13:50.673786",
+      "user": "DBMS ಎಂದರೇನು?",
+      "bot": "DBMS ಎಂದರೆ ಡೇಟಾಬೇಸ್ ರಚಿಸಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್. ಇದು ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು, ಹಿಂತೆಗೆದುಕೊಳ್ಳಲು, ನವೀಕರಿಸಲು ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. [dbms:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "kn"
+    }
+  ],
+  "context": {},
+  "last_updated": "2026-05-13T18:13:50.673786"
+}

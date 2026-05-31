@@ -1,0 +1,3988 @@
+[
+  {
+    "tag": "greeting",
+    "patterns": {
+      "en": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Hey there",
+        "Hi there",
+        "Hello there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Greetings",
+        "What's up",
+        "How are you",
+        "Howdy",
+        "Welcome",
+        "hii",
+        "yo",
+        "sup",
+        "wassup",
+        "gday",
+        "cheers",
+        "nice to meet you",
+        "how's it going",
+        "what's new"
+      ],
+      "hi": [
+        "नमस्ते",
+        "नमस्कार",
+        "हेलो",
+        "हाय",
+        "आप कैसे हो",
+        "कैसे हो",
+        "आप कैसे हैं",
+        "क्या हाल है",
+        "क्या चल रहा है",
+        "शुभ प्रभात",
+        "शुभ संध्या",
+        "सलाम",
+        "प्रणाम",
+        "नमस्ते जी",
+        "आपका स्वागत है"
+      ],
+      "kn": [
+        "ನಮಸ್ಕಾರ",
+        "ಹೆಲೋ",
+        "ಹಾಯ್",
+        "ನೀವು ಹೇಗಿದ್ದೀರಾ",
+        "ಶುಭೋದಯ",
+        "ಶುಭ ಸಂಜೆ",
+        "ಪ್ರಣಾಮ",
+        "ಸ್ವಾಗತ",
+        "ಹೆಲೋ ದೇರ್",
+        "ಏನು ಸುದ್ದಿ",
+        "ಹೇಗಿದ್ದೀರಾ",
+        "ಏನು ಬರುತ್ತೆ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Hello! How can I help you with your studies today? I can answer questions about programming, data structures, algorithms, web development, and other computer science subjects!"
+      ],
+      "hi": [
+        "नमस्ते! मैं आज आपकी पढ़ाई में कैसे मदद कर सकता हूं? मैं प्रोग्रामिंग, डेटा स्ट्रक्चर, एल्गोरिद्म, वेब डेवलपमेंट और अन्य कंप्यूटर साइंस विषयों के बारे में सवालों का जवाब दे सकता हूं!"
+      ],
+      "kn": [
+        "ನಮಸ್ಕಾರ! ಇಂದು ನಿಮ್ಮ ಅಧ್ಯಯನದಲ್ಲಿ ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು? ಪ್ರೋಗ್ರಾಮಿಂಗ್, ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್, ಅಲ್ಗೊರಿದಮ್, ವೆಬ್ ಡೆವಲಪ್ಮೆಂಟ್ ಮತ್ತು ಇತರ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ವಿಷಯಗಳ ಬಗ್ಗೆ ಪ್ರಶ್ನೆಗಳಿಗೆ ನಾನು ಉತ್ತರ ಕೊಡಬಹುದು!"
+      ]
+    }
+  },
+  {
+    "tag": "array",
+    "patterns": {
+      "en": [
+        "What is array?",
+        "Define array",
+        "Explain array in data structures",
+        "Array definition",
+        "What do you mean by array?",
+        "Tell me about arrays",
+        "Array in DSA",
+        "What is an array in programming?",
+        "Array data structure explanation",
+        "How does array work?",
+        "Array basics",
+        "Introduction to arrays",
+        "Array concept",
+        "What are arrays used for?",
+        "Array storage",
+        "Array memory",
+        "Array indexing",
+        "How to access array elements?",
+        "Array traversal",
+        "1D array",
+        "2D array",
+        "Multi-dimensional array",
+        "Array types",
+        "Types of arrays",
+        "Array vs linked list",
+        "Difference between array and linked list",
+        "Array insertion",
+        "Array deletion",
+        "Array searching",
+        "Array sorting",
+        "Array operations",
+        "Static array",
+        "Dynamic array",
+        "Array advantages",
+        "Array disadvantages",
+        "Array complexity",
+        "Time complexity of array",
+        "Space complexity of array",
+        "Array in C",
+        "Array in Java",
+        "Array in Python",
+        "Jagged array",
+        "Array initialization",
+        "Array declaration",
+        "Array size",
+        "Array bounds",
+        "Array overflow",
+        "Array underflow",
+        "Array manipulation",
+        "Sparse array",
+        "Dense array"
+      ],
+      "hi": [
+        "ऐरे क्या है?",
+        "ऐरे की परिभाषा",
+        "ऐरे समझाइए",
+        "ऐरे क्या होता है",
+        "ऐरे का मतलब क्या है",
+        "ऐरे के बारे में बताइए",
+        "डेटा स्ट्रक्चर में ऐरे",
+        "प्रोग्रामिंग में ऐरे क्या है",
+        "ऐरे कैसे काम करता है",
+        "ऐरे के प्रकार",
+        "1D ऐरे",
+        "2D ऐरे",
+        "मल्टी-डायमेंशनल ऐरे",
+        "ऐरे और लिंक्ड लिस्ट में अंतर",
+        "ऐरे के फायदे",
+        "ऐरे के नुकसान",
+        "ऐरे में सर्चिंग",
+        "ऐरे में सॉर्टिंग",
+        "ऐरे ऑपरेशन",
+        "स्टैटिक ऐरे",
+        "डायनामिक ऐरे",
+        "ऐरे इंडेक्सिंग",
+        "ऐरे मेमोरी",
+        "ऐरे का उपयोग",
+        "ऐरे कैसे बनाते हैं",
+        "ऐरे एलिमेंट कैसे एक्सेस करें",
+        "ऐरे ट्रैवर्सल",
+        "ऐरे डिक्लेरेशन",
+        "ऐरे इनिशियलाइजेशन",
+        "ऐरे में इंसर्शन",
+        "ऐरे में डिलीशन",
+        "ऐरे का टाइम कॉम्प्लेक्सिटी",
+        "ऐरे का स्पेस कॉम्प्लेक्सिटी",
+        "C में ऐरे",
+        "Java में ऐरे",
+        "Python में ऐरे",
+        "ऐरे का साइज",
+        "ऐरे बाउंड्स",
+        "जैगड ऐरे",
+        "स्पार्स ऐरे",
+        "ऐरे की विशेषताएं",
+        "ऐरे का इतिहास",
+        "ऐरे कब उपयोग करें",
+        "ऐरे का उदाहरण",
+        "ऐरे प्रोग्राम",
+        "ऐरे कोड"
+      ],
+      "kn": [
+        "ಅರೇ ಎಂದರೇನು?",
+        "ಅರೇ ವಿವರಣೆ",
+        "ಅರೇ ವಿವರಿಸಿ",
+        "ಅರೇ ಅರ್ಥ",
+        "ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್‌ನಲ್ಲಿ ಅರೇ",
+        "ಅರೇ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?",
+        "ಅರೇ ಪ್ರಕಾರಗಳು",
+        "1D ಅರೇ",
+        "2D ಅರೇ",
+        "ಮಲ್ಟಿ-ಡೈಮೆನ್ಷನಲ್ ಅರೇ",
+        "ಅರೇ ಮತ್ತು ಲಿಂಕ್ಡ್ ಲಿಸ್ಟ್ ವ್ಯತ್ಯಾಸ",
+        "ಅರೇ ಅನುಕೂಲಗಳು",
+        "ಅರೇ ಅನಾನುಕೂಲಗಳು",
+        "ಅರೇ ಸರ್ಚಿಂಗ್",
+        "ಅರೇ ಸೋರ್ಟಿಂಗ್",
+        "ಅರೇ ಆಪರೇಷನ್",
+        "ಸ್ಟ್ಯಾಟಿಕ್ ಅರೇ",
+        "ಡೈನಾಮಿಕ್ ಅರೇ",
+        "ಅರೇ ಇಂಡೆಕ್ಸಿಂಗ್",
+        "ಅರೇ ಮೆಮರಿ",
+        "ಅರೇ ಬಳಕೆ",
+        "ಅರೇ ಡಿಕ್ಲೇರೇಶನ್",
+        "ಅರೇ ಇನಿಶಿಯಲೈಜೇಶನ್",
+        "ಅರೇ ಟ್ರಾವರ್ಸಲ್",
+        "ಅರೇ ಇನ್ಸರ್ಶನ್",
+        "ಅರೇ ಡಿಲೀಶನ್",
+        "ಅರೇ ಟೈಮ್ ಕಾಂಪ್ಲೆಕ್ಸಿಟಿ",
+        "C ನಲ್ಲಿ ಅರೇ",
+        "Java ನಲ್ಲಿ ಅರೇ",
+        "Python ನಲ್ಲಿ ಅರೇ",
+        "ಜ್ಯಾಗ್ಡ್ ಅರೇ",
+        "ಸ್ಪಾರ್ಸ್ ಅರೇ",
+        "ಅರೇ ಉದಾಹರಣೆ",
+        "ಅರೇ ಪ್ರೋಗಾಂ",
+        "ಅರೇ ಸ್ಪೇಸ್ ಕಾಂಪ್ಲೆಕ್ಸಿಟಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Definition: An array is a collection of elements stored at contiguous memory locations.\nTypes: 1D, 2D, Multi-dimensional arrays.\nDifference: Array vs Linked List – array has fixed size, linked list is dynamic.\nUses: Used in searching, sorting, and storing homogeneous data."
+      ],
+      "hi": [
+        "परिभाषा: ऐरे समान प्रकार के डेटा का संग्रह है जो निरंतर मेमोरी में संग्रहीत होता है।\nप्रकार: 1D, 2D, मल्टी-डायमेंशनल।\nअंतर: ऐरे का आकार स्थिर होता है, लिंक्ड लिस्ट गतिशील होती है।\nउपयोग: सर्चिंग और सॉर्टिंग में उपयोग।"
+      ],
+      "kn": [
+        "ವಿವರಣೆ: ಅರೇ ಎಂದರೆ ನಿರಂತರ ಮೆಮರಿಯಲ್ಲಿ ಸಂಗ್ರಹಿಸಲಾದ ಡೇಟಾ ಸಂಗ್ರಹ.\nಪ್ರಕಾರಗಳು: 1D, 2D, ಮಲ್ಟಿ-ಡೈಮೆನ್ಷನಲ್.\nವ್ಯತ್ಯಾಸ: ಅರೇ ಸ್ಥಿರ ಗಾತ್ರ, ಲಿಂಕ್ಡ್ ಲಿಸ್ಟ್ ಡೈನಾಮಿಕ್.\nಬಳಕೆ: ಸರ್ಚಿಂಗ್ ಮತ್ತು ಸೋರ್ಟಿಂಗ್‌ನಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "stack",
+    "patterns": {
+      "en": [
+        "What is stack?",
+        "Explain stack",
+        "Stack data structure",
+        "Define stack",
+        "Stack in DSA",
+        "Stack LIFO",
+        "Stack operations",
+        "Stack push pop",
+        "Push operation in stack",
+        "Pop operation in stack",
+        "Stack peek",
+        "Stack overflow",
+        "Stack underflow",
+        "Stack applications",
+        "Uses of stack",
+        "Stack vs queue",
+        "Difference between stack and queue",
+        "Static stack",
+        "Dynamic stack",
+        "Stack implementation",
+        "Stack using array",
+        "Stack using linked list",
+        "Stack in C",
+        "Stack in Java",
+        "Stack in Python",
+        "Recursion and stack",
+        "Stack in expression evaluation",
+        "Infix to postfix using stack",
+        "Balanced parentheses stack",
+        "Stack memory",
+        "Call stack",
+        "Stack trace",
+        "Stack frame",
+        "Stack pointer",
+        "Stack time complexity",
+        "Stack space complexity",
+        "Stack advantages",
+        "Stack disadvantages",
+        "Stack top element",
+        "Stack empty check",
+        "Stack full check",
+        "Stack size",
+        "Stack traversal",
+        "Stack reverse",
+        "Stack sorting"
+      ],
+      "hi": [
+        "स्टैक क्या है?",
+        "स्टैक समझाइए",
+        "स्टैक की परिभाषा",
+        "स्टैक डेटा स्ट्रक्चर",
+        "LIFO क्या है",
+        "स्टैक ऑपरेशन",
+        "पुश ऑपरेशन",
+        "पॉप ऑपरेशन",
+        "स्टैक ओवरफ्लो",
+        "स्टैक अंडरफ्लो",
+        "स्टैक के उपयोग",
+        "स्टैक और क्यू में अंतर",
+        "स्टैक इम्प्लीमेंटेशन",
+        "ऐरे से स्टैक",
+        "लिंक्ड लिस्ट से स्टैक",
+        "C में स्टैक",
+        "Java में स्टैक",
+        "Python में स्टैक",
+        "रिकर्शन में स्टैक",
+        "एक्सप्रेशन इवैल्यूएशन",
+        "इनफिक्स से पोस्टफिक्स",
+        "बैलेंस्ड पैरेन्थेसिस",
+        "स्टैक मेमोरी",
+        "कॉल स्टैक",
+        "स्टैक टाइम कॉम्प्लेक्सिटी",
+        "स्टैक के फायदे",
+        "स्टैक के नुकसान",
+        "स्टैक का उदाहरण",
+        "स्टैक प्रोग्राम",
+        "स्टैक पीक"
+      ],
+      "kn": [
+        "ಸ್ಟಾಕ್ ಎಂದರೇನು?",
+        "ಸ್ಟಾಕ್ ವಿವರಿಸಿ",
+        "ಸ್ಟಾಕ್ ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್",
+        "LIFO ಎಂದರೇನು",
+        "ಸ್ಟಾಕ್ ಆಪರೇಷನ್",
+        "ಪುಶ್ ಆಪರೇಷನ್",
+        "ಪಾಪ್ ಆಪರೇಷನ್",
+        "ಸ್ಟಾಕ್ ಓವರ್‌ಫ್ಲೋ",
+        "ಸ್ಟಾಕ್ ಅಂಡರ್‌ಫ್ಲೋ",
+        "ಸ್ಟಾಕ್ ಬಳಕೆ",
+        "ಸ್ಟಾಕ್ ಮತ್ತು ಕ್ಯೂ ವ್ಯತ್ಯಾಸ",
+        "ಸ್ಟಾಕ್ ಇಂಪ್ಲಿಮೆಂಟೇಶನ್",
+        "ಅರೇ ಬಳಸಿ ಸ್ಟಾಕ್",
+        "ಲಿಂಕ್ಡ್ ಲಿಸ್ಟ್ ಬಳಸಿ ಸ್ಟಾಕ್",
+        "C ನಲ್ಲಿ ಸ್ಟಾಕ್",
+        "Java ನಲ್ಲಿ ಸ್ಟಾಕ್",
+        "ರಿಕರ್ಷನ್ ಮತ್ತು ಸ್ಟಾಕ್",
+        "ಇನ್‌ಫಿಕ್ಸ್ ಟು ಪೋಸ್ಟ್‌ಫಿಕ್ಸ್",
+        "ಸ್ಟಾಕ್ ಟೈಮ್ ಕಾಂಪ್ಲೆಕ್ಸಿಟಿ",
+        "ಸ್ಟಾಕ್ ಉದಾಹರಣೆ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Definition: Stack is a linear data structure that follows LIFO (Last In First Out).\nTypes: Static and Dynamic stack.\nDifference: Stack vs Queue – stack uses LIFO, queue uses FIFO.\nUses: Used in recursion, expression evaluation, and backtracking."
+      ],
+      "hi": [
+        "परिभाषा: स्टैक एक डेटा संरचना है जो LIFO सिद्धांत पर काम करती है।\nप्रकार: स्थिर और गतिशील स्टैक।\nअंतर: स्टैक LIFO उपयोग करता है, क्यू FIFO।\nउपयोग: रिकर्शन और एक्सप्रेशन इवैल्यूएशन में।"
+      ],
+      "kn": [
+        "ವಿವರಣೆ: ಸ್ಟಾಕ್ ಒಂದು ಲೀನಿಯರ್ ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್, LIFO ನಿಯಮ ಅನುಸರಿಸುತ್ತದೆ.\nಪ್ರಕಾರಗಳು: ಸ್ಟ್ಯಾಟಿಕ್ ಮತ್ತು ಡೈನಾಮಿಕ್.\nವ್ಯತ್ಯಾಸ: ಸ್ಟಾಕ್ LIFO, ಕ್ಯೂ FIFO.\nಬಳಕೆ: ರಿಕರ್ಷನ್ ಮತ್ತು ಎಕ್ಸ್‌ಪ್ರೆಷನ್ ಇವಾಲ್ಯುಯೇಷನ್‌ನಲ್ಲಿ."
+      ]
+    }
+  },
+  {
+    "tag": "machine_learning_definition",
+    "patterns": {
+      "en": [
+        "What is machine learning?",
+        "What is ML?",
+        "Define ML",
+        "Explain machine learning",
+        "Machine learning definition",
+        "What is ml",
+        "ml definition",
+        "Types of ML",
+        "Supervised learning",
+        "Unsupervised learning",
+        "Reinforcement learning",
+        "ML basics",
+        "ML vs AI",
+        "Machine learning algorithms"
+      ],
+      "hi": [
+        "मशीन लर्निंग क्या है?",
+        "ML क्या है?",
+        "मशीन लर्निंग की परिभाषा",
+        "ML समझाइए",
+        "Machine learning definition",
+        "ML types",
+        "Supervised learning",
+        "Unsupervised learning"
+      ],
+      "kn": [
+        "ಮಶೀನ್ ಲರ್ನಿಂಗ್ ಎಂದರೇನು?",
+        "ML ಎಂದರೇನು?",
+        "ಮಶೀನ್ ಲರ್ನಿಂಗ್ ವಿವರಣೆ",
+        "ML ಬೇಸಿಕ್ಸ್",
+        "ಸೂಪರ್‌ವೈಸ್ಡ್ ಲರ್ನಿಂಗ್"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Machine Learning (ML) is a subset of AI where systems learn from data patterns without being explicitly programmed. Key types: Supervised (labeled data), Unsupervised (patterns), Reinforcement (rewards). Algorithms improve automatically with experience. ML vs AI: ML is AI's learning method."
+      ],
+      "hi": [
+        "मशीन लर्निंग (ML) AI का उपसमुच्चय है जहाँ सिस्टम डेटा से सीखते हैं बिना स्पष्ट प्रोग्रामिंग के। प्रकार: Supervised, Unsupervised, Reinforcement। ML vs AI: ML AI का सीखने का तरीका है।"
+      ],
+      "kn": [
+        "ಮಶೀನ್ ಲರ್ನಿಂಗ್ (ML) AI ಉಪಗಣ. ಸಿಸ್ಟಮ್‌ಗಳು ಸ್ಪಷ್ಟ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಇಲ್ಲದೆ ಡೇಟಾ ಮಾದರಿಗಳಿಂದ ಕಲಿಯುತ್ತವೆ. ಪ್ರಕಾರ: Supervised, Unsupervised. ML vs AI: ML AI ಕಲಿಕೆ ವಿಧಾನ."
+      ]
+    }
+  },
+  {
+    "tag": "machine_learning_algorithms",
+    "patterns": {
+      "en": [
+        "ML algorithms",
+        "Linear regression",
+        "Logistic regression",
+        "Decision tree",
+        "Random forest",
+        "SVM",
+        "Support vector machine",
+        "K-means clustering",
+        "KNN algorithm",
+        "Naive Bayes",
+        "Gradient descent",
+        "Bias variance tradeoff",
+        "Overfitting underfitting",
+        "Regularization",
+        "Cross validation",
+        "Feature engineering",
+        "Feature selection",
+        "Dimensionality reduction",
+        "PCA",
+        "ML model evaluation",
+        "Accuracy precision recall F1",
+        "Confusion matrix",
+        "ROC curve AUC",
+        "ML with Python",
+        "Scikit-learn",
+        "ML pipeline",
+        "ML deployment",
+        "Transfer learning",
+        "Ensemble methods",
+        "Bagging boosting",
+        "XGBoost",
+        "Neural network",
+        "Deep learning basics"
+      ],
+      "hi": [
+        "ML algorithms",
+        "लीनियर रिग्रेशन",
+        "लॉजिस्टिक रिग्रेशन",
+        "डिसिजन ट्री",
+        "रैंडम फॉरेस्ट",
+        "SVM क्या है",
+        "K-means clustering",
+        "KNN algorithm",
+        "Naive Bayes classifier",
+        "Gradient descent",
+        "Bias variance tradeoff",
+        "Overfitting",
+        "Underfitting",
+        "Regularization",
+        "Cross validation",
+        "Feature engineering"
+      ],
+      "kn": [
+        "ML ಅಲ್ಗಾರಿದಮ್‌ಗಳು",
+        "ಲೀನಿಯರ್ ರಿಗ್ರೆಶನ್",
+        "ಡಿಸಿಷನ್ ಟ್ರೀ",
+        "ರ್ಯಾಂಡಮ್ ಫಾರೆಸ್ಟ್",
+        "SVM",
+        "K-ಮೀನ್ಸ್ ಕ್ಲಸ್ಟರಿಂಗ್",
+        "KNN",
+        "ನೈವ್ ಬೇಸ್",
+        "ಗ್ರೇಡಿಯೆಂಟ್ ಡಿಸೆಂಟ್"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Common ML algorithms include:\n1. Linear/Logistic Regression - for prediction\n2. Decision Tree/Random Forest - for classification\n3. SVM - for margin-based classification\n4. KNN - instance-based learning\n5. K-Means - for clustering\n6. Naive Bayes - probabilistic classification"
+      ],
+      "hi": [
+        "सामान्य ML एल्गोरिदम में शामिल हैं:\n1. लीनियर/लॉजिस्टिक रिग्रेशन - भविष्यवाणी के लिए\n2. डिसिजन ट्री/रैंडम फॉरेस्ट - वर्गीकरण के लिए\n3. SVM - मार्जिन-आधारित वर्गीकरण\n4. KNN - इंस्टेंस-आधारित लर्निंग\n5. K-Means - क्लस्टरिंग के लिए"
+      ],
+      "kn": [
+        "ಸಾಮಾನ್ಯ ML ಅಲ್ಗಾರಿದಮ್‌ಗಳು:\n1. ಲೀನಿಯರ್ ರಿಗ್ರೆಶನ್ - ಮುನ್ಸಿನ ಊಹೆಗಾಗಿ\n2. ಡಿಸಿಷನ್ ಟ್ರೀ - ವರ್ಗೀಕರಣಕ್ಕಾಗಿ\n3. K-Means - ಕ್ಲಸ್ಟರಿಂಗ್‌ಗಾಗಿ"
+      ]
+    }
+  },
+  {
+    "tag": "python_programming",
+    "patterns": {
+      "en": [
+        "What is Python",
+        "Python basics",
+        "Python features",
+        "Python vs Java",
+        "Python installation",
+        "Python syntax",
+        "Python variables",
+        "Python data types",
+        "Python operators",
+        "Python control flow",
+        "Python if else",
+        "Python loops",
+        "Python for loop",
+        "Python while loop",
+        "Python functions",
+        "Lambda functions",
+        "Python lists",
+        "Python tuples",
+        "Python sets",
+        "Python dictionaries",
+        "Python strings",
+        "String methods in Python",
+        "Python file handling",
+        "Python exceptions",
+        "Try except in Python",
+        "Python OOP",
+        "Python classes",
+        "Python inheritance",
+        "Python modules",
+        "Python packages",
+        "Import in Python",
+        "Python libraries",
+        "NumPy basics",
+        "Pandas basics",
+        "Matplotlib basics",
+        "Python list comprehension",
+        "Python generators",
+        "Python decorators",
+        "Python iterators",
+        "Regular expressions Python",
+        "Python multithreading",
+        "Python database connectivity",
+        "Django basics",
+        "Flask basics"
+      ],
+      "hi": [
+        "Python क्या है",
+        "Python डेटा टाइप",
+        "Python फंक्शन",
+        "Python लिस्ट",
+        "Python डिक्शनरी",
+        "Python OOP",
+        "Python फाइल हैंडलिंग",
+        "Python एक्सेप्शन",
+        "NumPy क्या है",
+        "Pandas क्या है",
+        "Python मॉड्यूल"
+      ],
+      "kn": [
+        "Python ಎಂದರೇನು",
+        "Python ಡೇಟಾ ಟೈಪ್ಸ್",
+        "Python ಫಂಕ್ಷನ್ಸ್",
+        "Python ಲಿಸ್ಟ್",
+        "Python OOP",
+        "NumPy ಮತ್ತು Pandas"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Python: High-level, interpreted, versatile language. Beginner-friendly syntax. Libraries: NumPy/Pandas (data), Matplotlib (plots), Django/Flask (web), TensorFlow (ML). Syntax: print('Hello'), lists [1,2], dicts {'key': 'value'}, functions def f():. OOP: class MyClass:"
+      ],
+      "hi": [
+        "Python सरल syntax वाली बहुमुखी भाषा। लाइब्रेरी: NumPy, Pandas, Django।"
+      ],
+      "kn": [
+        "Python ಸರಳ syntax, ಎಲ್ಲಾ ಕೆಲಸಕ್ಕೆ. NumPy/Pandas/Django."
+      ]
+    }
+  },
+  {
+    "tag": "programming_in_c",
+    "patterns": {
+      "en": [
+        "What is C language?",
+        "Explain C programming",
+        "History of C language",
+        "Features of C",
+        "C vs C++"
+      ],
+      "hi": [
+        "C भाषा क्या है",
+        "C प्रोग्रामिंग समझाइए"
+      ],
+      "kn": [
+        "C ಭಾಷೆ ಎಂದರೇನು",
+        "C ಪ್ರೋಗ್ರಾಮಿಂಗ್ ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "C is a general-purpose, procedural programming language. Created by Dennis Ritchie at Bell Labs (1972)."
+      ],
+      "hi": [
+        "C एक प्रोसीजरल प्रोग्रामिंग भाषा है।"
+      ],
+      "kn": [
+        "C ಪ್ರೊಸೀಜರಲ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ."
+      ]
+    }
+  },
+  {
+    "tag": "dbms",
+    "patterns": {
+      "en": [
+        "What is DBMS?",
+        "Explain DBMS",
+        "Database management system",
+        "DBMS definition"
+      ],
+      "hi": [
+        "DBMS क्या है?",
+        "DBMS समझाइए",
+        "डेटाबेस मैनेजमेंट सिस्टम",
+        "DBMS की परिभाषा"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೇನು?",
+        "DBMS ವಿವರಿಸಿ",
+        "ಡೇಟಾಬೇಸ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಸಿಸ್ಟಮ್",
+        "DBMS ವ್ಯಾಖ್ಯಾನ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "DBMS (Database Management System) is software for creating and managing databases. It helps store, retrieve, update, and secure data."
+      ],
+      "hi": [
+        "DBMS (Database Management System) एक सॉफ्टवेयर है जो डेटाबेस बनाने और प्रबंधित करने में मदद करता है। यह डेटा को स्टोर, रिकवर, अपडेट और सुरक्षित बनाता है।"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೆ ಡೇಟಾಬೇಸ್ ರಚಿಸಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್. ಇದು ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು, ಹಿಂತೆಗೆದುಕೊಳ್ಳಲು, ನವೀಕರಿಸಲು ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "sql",
+    "patterns": {
+      "en": [
+        "What is SQL?",
+        "Explain SQL",
+        "SQL definition",
+        "SQL in database"
+      ],
+      "hi": [
+        "SQL क्या है?",
+        "SQL समझाइए",
+        "SQL की परिभाषा",
+        "डेटाबेस में SQL"
+      ],
+      "kn": [
+        "SQL ಎಂದರೇನು?",
+        "SQL ವಿವರಿಸಿ",
+        "SQL ವ್ಯಾಖ್ಯಾನ",
+        "ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ SQL"
+      ]
+    },
+    "responses": {
+      "en": [
+        "SQL (Structured Query Language) is used to manage and query relational databases. You can use SQL to create tables, insert/update data, and run queries."
+      ],
+      "hi": [
+        "SQL (Structured Query Language) का उपयोग रिलेशनल डेटाबेस को मैनेज करने और क्वेरी करने के लिए होता है। इससे आप टेबल बनाना, डेटा insert/update करना और queries चलाना कर सकते हैं।"
+      ],
+      "kn": [
+        "SQL (Structured Query Language) ಅನ್ನು relational ಡೇಟಾಬೇಸ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಮತ್ತು query ಮಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ. ಇದರಿಂದ ಟೇಬಲ್ ರಚನೆ, ಡೇಟಾ insert/update, ಮತ್ತು queries ನಡೆಸಬಹುದು."
+      ]
+    }
+  },
+  {
+    "tag": "python",
+    "patterns": {
+      "en": [
+        "What is Python?",
+        "Define Python",
+        "Explain Python language",
+        "Tell me about Python",
+        "Python programming language"
+      ],
+      "hi": [
+        "पाइथन क्या है?",
+        "पाइथन की परिभाषा बताइए",
+        "पाइथन भाषा समझाइए",
+        "पाइथन के बारे में बताओ",
+        "पाइथन प्रोग्रामिंग भाषा क्या है?"
+      ],
+      "kn": [
+        "ಪೈಥಾನ್ ಎಂದರೇನು?",
+        "ಪೈಥಾನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಪೈಥಾನ್ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "ಪೈಥಾನ್ ಬಗ್ಗೆ ತಿಳಿಸಿ",
+        "ಪೈಥಾನ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Python is a high-level, interpreted programming language known for its simple syntax and readability."
+      ],
+      "hi": [
+        "पाइथन एक उच्च स्तरीय इंटरप्रेटेड प्रोग्रामिंग भाषा है, जो अपनी सरल सिंटैक्स और आसान पढ़ने की क्षमता के लिए जानी जाती है।"
+      ],
+      "kn": [
+        "ಪೈಥಾನ್ ಒಂದು ಉನ್ನತ ಮಟ್ಟದ ಇಂಟರ್ಪ್ರಿಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಅದರ ಸರಳ ಸಿಂಟ್ಯಾಕ್ಸ್ ಮತ್ತು ಓದಲು ಸುಲಭವಾಗಿರುವ ಗುಣಕ್ಕಾಗಿ ಪ್ರಸಿದ್ಧವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "java",
+    "patterns": {
+      "en": [
+        "What is Java?",
+        "Define Java",
+        "Explain Java language",
+        "Java programming"
+      ],
+      "hi": [
+        "जावा क्या है?",
+        "जावा की परिभाषा बताइए",
+        "जावा भाषा समझाइए",
+        "जावा प्रोग्रामिंग क्या है?"
+      ],
+      "kn": [
+        "ಜಾವಾ ಎಂದರೇನು?",
+        "ಜಾವಾ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಜಾವಾ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "ಜಾವಾ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Java is an object-oriented programming language used for developing web, desktop, and mobile applications."
+      ],
+      "hi": [
+        "जावा एक ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग भाषा है, जिसका उपयोग वेब, डेस्कटॉप और मोबाइल एप्लिकेशन विकसित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಜಾವಾ ಒಂದು ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ವೆಬ್, ಡೆಸ್ಕ್‌ಟಾಪ್ ಮತ್ತು ಮೊಬೈಲ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "cpp",
+    "patterns": {
+      "en": [
+        "What is C++?",
+        "Define C++",
+        "Explain C++ language"
+      ],
+      "hi": [
+        "सी प्लस प्लस क्या है?",
+        "C++ की परिभाषा बताइए",
+        "C++ भाषा समझाइए"
+      ],
+      "kn": [
+        "C++ ಎಂದರೇನು?",
+        "C++ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "C++ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "C++ is a powerful object-oriented programming language used for system and application development."
+      ],
+      "hi": [
+        "C++ एक शक्तिशाली ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग भाषा है, जिसका उपयोग सिस्टम और एप्लिकेशन विकास में किया जाता है।"
+      ],
+      "kn": [
+        "C++ ಒಂದು ಶಕ್ತಿಶಾಲಿ ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಸಿಸ್ಟಮ್ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "html",
+    "patterns": {
+      "en": [
+        "What is HTML?",
+        "Define HTML",
+        "Explain HTML"
+      ],
+      "hi": [
+        "HTML क्या है?",
+        "HTML की परिभाषा बताइए",
+        "HTML समझाइए"
+      ],
+      "kn": [
+        "HTML ಎಂದರೇನು?",
+        "HTML ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "HTML ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "HTML stands for HyperText Markup Language and is used to create web pages."
+      ],
+      "hi": [
+        "HTML का पूरा नाम HyperText Markup Language है और इसका उपयोग वेब पेज बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "HTML ಎಂದರೆ HyperText Markup Language ಆಗಿದ್ದು, ವೆಬ್ ಪುಟಗಳನ್ನು ರಚಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "css",
+    "patterns": {
+      "en": [
+        "What is CSS?",
+        "Define CSS",
+        "Explain CSS"
+      ],
+      "hi": [
+        "CSS क्या है?",
+        "CSS की परिभाषा बताइए",
+        "CSS समझाइए"
+      ],
+      "kn": [
+        "CSS ಎಂದರೇನು?",
+        "CSS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "CSS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "CSS stands for Cascading Style Sheets and is used to style HTML web pages."
+      ],
+      "hi": [
+        "CSS का पूरा नाम Cascading Style Sheets है और इसका उपयोग HTML वेब पेज को डिजाइन करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "CSS ಎಂದರೆ Cascading Style Sheets ಆಗಿದ್ದು, HTML ವೆಬ್ ಪುಟಗಳನ್ನು ಅಲಂಕರಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "javascript",
+    "patterns": {
+      "en": [
+        "What is JavaScript?",
+        "Define JavaScript",
+        "Explain JavaScript"
+      ],
+      "hi": [
+        "जावास्क्रिप्ट क्या है?",
+        "जावास्क्रिप्ट की परिभाषा बताइए",
+        "जावास्क्रिप्ट समझाइए"
+      ],
+      "kn": [
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಎಂದರೇನು?",
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "JavaScript is a scripting language used to make web pages interactive and dynamic."
+      ],
+      "hi": [
+        "जावास्क्रिप्ट एक स्क्रिप्टिंग भाषा है, जिसका उपयोग वेब पेज को इंटरैक्टिव और डायनामिक बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಒಂದು ಸ್ಕ್ರಿಪ್ಟಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ವೆಬ್ ಪುಟಗಳನ್ನು ಸಂವಹನಾತ್ಮಕ ಮತ್ತು ಡೈನಾಮಿಕ್ ಮಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "dbms",
+    "patterns": {
+      "en": [
+        "What is DBMS?",
+        "Define DBMS",
+        "Explain DBMS"
+      ],
+      "hi": [
+        "DBMS क्या है?",
+        "DBMS की परिभाषा बताइए",
+        "DBMS समझाइए"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೇನು?",
+        "DBMS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "DBMS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "DBMS stands for Database Management System. It is software used to store, manage, and retrieve data efficiently."
+      ],
+      "hi": [
+        "DBMS का पूरा नाम Database Management System है। यह डेटा को संग्रहित, प्रबंधित और पुनर्प्राप्त करने के लिए उपयोग किया जाने वाला सॉफ्टवेयर है।"
+      ],
+      "kn": [
+        "DBMS ಎಂದರೆ Database Management System. ಇದು ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು, ನಿರ್ವಹಿಸಲು ಮತ್ತು ಮರುಪಡೆಯಲು ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "c_language",
+    "patterns": {
+      "en": [
+        "What is C language?",
+        "Define C programming",
+        "Explain C language",
+        "Tell me about C"
+      ],
+      "hi": [
+        "सी भाषा क्या है?",
+        "सी प्रोग्रामिंग क्या है?",
+        "सी भाषा समझाइए",
+        "सी के बारे में बताओ"
+      ],
+      "kn": [
+        "C ಭಾಷೆ ಎಂದರೇನು?",
+        "C ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಎಂದರೇನು?",
+        "C ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ",
+        "C ಬಗ್ಗೆ ತಿಳಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "C is a procedural programming language widely used for system programming and software development."
+      ],
+      "hi": [
+        "C एक प्रक्रियात्मक प्रोग्रामिंग भाषा है, जिसका उपयोग सिस्टम प्रोग्रामिंग और सॉफ्टवेयर विकास में किया जाता है।"
+      ],
+      "kn": [
+        "C ಒಂದು ಪ್ರೊಸೀಜರಲ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಸಿಸ್ಟಮ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "php",
+    "patterns": {
+      "en": [
+        "What is PHP?",
+        "Define PHP",
+        "Explain PHP",
+        "PHP programming language"
+      ],
+      "hi": [
+        "PHP क्या है?",
+        "PHP की परिभाषा बताइए",
+        "PHP समझाइए",
+        "PHP प्रोग्रामिंग भाषा क्या है?"
+      ],
+      "kn": [
+        "PHP ಎಂದರೇನು?",
+        "PHP ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "PHP ಅನ್ನು ವಿವರಿಸಿ",
+        "PHP ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆ ಎಂದರೇನು?"
+      ]
+    },
+    "responses": {
+      "en": [
+        "PHP is a server-side scripting language mainly used for web development."
+      ],
+      "hi": [
+        "PHP एक सर्वर-साइड स्क्रिप्टिंग भाषा है, जिसका उपयोग मुख्य रूप से वेब विकास में किया जाता है।"
+      ],
+      "kn": [
+        "PHP ಒಂದು ಸರ್ವರ್-ಸೈಡ್ ಸ್ಕ್ರಿಪ್ಟಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಮುಖ್ಯವಾಗಿ ವೆಬ್ ಅಭಿವೃದ್ಧಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "sql",
+    "patterns": {
+      "en": [
+        "What is SQL?",
+        "Define SQL",
+        "Explain SQL"
+      ],
+      "hi": [
+        "SQL क्या है?",
+        "SQL की परिभाषा बताइए",
+        "SQL समझाइए"
+      ],
+      "kn": [
+        "SQL ಎಂದರೇನು?",
+        "SQL ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "SQL ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "SQL stands for Structured Query Language and is used to manage databases."
+      ],
+      "hi": [
+        "SQL का पूरा नाम Structured Query Language है और इसका उपयोग डेटाबेस को प्रबंधित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "SQL ಎಂದರೆ Structured Query Language ಆಗಿದ್ದು, ಡೇಟಾಬೇಸ್ ನಿರ್ವಹಣೆಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "mysql",
+    "patterns": {
+      "en": [
+        "What is MySQL?",
+        "Define MySQL",
+        "Explain MySQL"
+      ],
+      "hi": [
+        "MySQL क्या है?",
+        "MySQL की परिभाषा बताइए",
+        "MySQL समझाइए"
+      ],
+      "kn": [
+        "MySQL ಎಂದರೇನು?",
+        "MySQL ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "MySQL ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "MySQL is an open-source relational database management system."
+      ],
+      "hi": [
+        "MySQL एक ओपन-सोर्स रिलेशनल डेटाबेस मैनेजमेंट सिस्टम है।"
+      ],
+      "kn": [
+        "MySQL ಒಂದು ಓಪನ್‌ಸೋರ್ಸ್ ರಿಲೇಷನಲ್ ಡೇಟಾಬೇಸ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಸಿಸ್ಟಮ್ ಆಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "mongodb",
+    "patterns": {
+      "en": [
+        "What is MongoDB?",
+        "Define MongoDB",
+        "Explain MongoDB"
+      ],
+      "hi": [
+        "MongoDB क्या है?",
+        "MongoDB की परिभाषा बताइए",
+        "MongoDB समझाइए"
+      ],
+      "kn": [
+        "MongoDB ಎಂದರೇನು?",
+        "MongoDB ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "MongoDB ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "MongoDB is a NoSQL database used to store large amounts of unstructured data."
+      ],
+      "hi": [
+        "MongoDB एक NoSQL डेटाबेस है, जिसका उपयोग बड़ी मात्रा में असंरचित डेटा को संग्रहित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "MongoDB ಒಂದು NoSQL ಡೇಟಾಬೇಸ್ ಆಗಿದ್ದು, ದೊಡ್ಡ ಪ್ರಮಾಣದ ಅಸಂರಚಿತ ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "react",
+    "patterns": {
+      "en": [
+        "What is React?",
+        "Define React",
+        "Explain React JS"
+      ],
+      "hi": [
+        "React क्या है?",
+        "React की परिभाषा बताइए",
+        "React JS समझाइए"
+      ],
+      "kn": [
+        "React ಎಂದರೇನು?",
+        "React ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "React JS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "React is a JavaScript library used for building user interfaces and single-page applications."
+      ],
+      "hi": [
+        "React एक जावास्क्रिप्ट लाइब्रेरी है, जिसका उपयोग यूजर इंटरफेस और सिंगल पेज एप्लिकेशन बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "React ಒಂದು ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ಲೈಬ್ರರಿಯಾಗಿದ್ದು, ಬಳಕೆದಾರ ಇಂಟರ್‌ಫೇಸ್ ಮತ್ತು ಸಿಂಗಲ್ ಪೇಜ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನಿರ್ಮಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "nodejs",
+    "patterns": {
+      "en": [
+        "What is Node.js?",
+        "Define Node.js",
+        "Explain Node.js"
+      ],
+      "hi": [
+        "Node.js क्या है?",
+        "Node.js की परिभाषा बताइए",
+        "Node.js समझाइए"
+      ],
+      "kn": [
+        "Node.js ಎಂದರೇನು?",
+        "Node.js ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Node.js ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Node.js is a JavaScript runtime environment used for building scalable server-side applications."
+      ],
+      "hi": [
+        "Node.js एक जावास्क्रिप्ट रनटाइम वातावरण है, जिसका उपयोग स्केलेबल सर्वर-साइड एप्लिकेशन बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Node.js ಒಂದು ಜಾವಾಸ್ಕ್ರಿಪ್ಟ್ ರನ್‌ಟೈಮ್ ಪರಿಸರವಾಗಿದ್ದು, ಸ್ಕೇಲಬಲ್ ಸರ್ವರ್-ಸೈಡ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನಿರ್ಮಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "machine_learning",
+    "patterns": {
+      "en": [
+        "What is Machine Learning?",
+        "Define Machine Learning",
+        "Explain ML"
+      ],
+      "hi": [
+        "मशीन लर्निंग क्या है?",
+        "मशीन लर्निंग की परिभाषा बताइए",
+        "ML समझाइए"
+      ],
+      "kn": [
+        "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಎಂದರೇನು?",
+        "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ML ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Machine Learning is a branch of artificial intelligence that enables computers to learn from data."
+      ],
+      "hi": [
+        "मशीन लर्निंग कृत्रिम बुद्धिमत्ता की एक शाखा है, जो कंप्यूटर को डेटा से सीखने में सक्षम बनाती है।"
+      ],
+      "kn": [
+        "ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಒಂದು ಶಾಖೆಯಾಗಿದ್ದು, ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗೆ ಡೇಟಾದಿಂದ ಕಲಿಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "artificial_intelligence",
+    "patterns": {
+      "en": [
+        "What is Artificial Intelligence?",
+        "Define AI",
+        "Explain AI"
+      ],
+      "hi": [
+        "आर्टिफिशियल इंटेलिजेंस क्या है?",
+        "AI की परिभाषा बताइए",
+        "AI समझाइए"
+      ],
+      "kn": [
+        "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಎಂದರೇನು?",
+        "AI ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "AI ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Artificial Intelligence is the simulation of human intelligence by machines."
+      ],
+      "hi": [
+        "आर्टिफिशियल इंटेलिजेंस मशीनों द्वारा मानव बुद्धिमत्ता का अनुकरण है।"
+      ],
+      "kn": [
+        "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಎಂದರೆ ಯಂತ್ರಗಳು ಮಾನವ ಬುದ್ಧಿಮತ್ತೆಯನ್ನು ಅನುಕರಿಸುವ ಪ್ರಕ್ರಿಯೆ."
+      ]
+    }
+  },
+  {
+    "tag": "cloud_computing",
+    "patterns": {
+      "en": [
+        "What is Cloud Computing?",
+        "Define Cloud Computing",
+        "Explain cloud computing"
+      ],
+      "hi": [
+        "क्लाउड कंप्यूटिंग क्या है?",
+        "क्लाउड कंप्यूटिंग की परिभाषा बताइए",
+        "क्लाउड कंप्यूटिंग समझाइए"
+      ],
+      "kn": [
+        "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಎಂದರೇನು?",
+        "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Cloud Computing is the delivery of computing services such as storage and servers over the internet."
+      ],
+      "hi": [
+        "क्लाउड कंप्यूटिंग इंटरनेट के माध्यम से स्टोरेज और सर्वर जैसी कंप्यूटिंग सेवाएँ प्रदान करने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಎಂದರೆ ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಸ್ಟೋರೇಜ್ ಮತ್ತು ಸರ್ವರ್ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುವ ವಿಧಾನ."
+      ]
+    }
+  },
+  {
+    "tag": "data_science",
+    "patterns": {
+      "en": [
+        "What is Data Science?",
+        "Define Data Science",
+        "Explain Data Science"
+      ],
+      "hi": [
+        "डेटा साइंस क्या है?",
+        "डेटा साइंस की परिभाषा बताइए",
+        "डेटा साइंस समझाइए"
+      ],
+      "kn": [
+        "ಡೇಟಾ ಸೈನ್ಸ್ ಎಂದರೇನು?",
+        "ಡೇಟಾ ಸೈನ್ಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಡೇಟಾ ಸೈನ್ಸ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Data Science is a field that uses scientific methods and algorithms to extract knowledge from data."
+      ],
+      "hi": [
+        "डेटा साइंस एक ऐसा क्षेत्र है जो डेटा से जानकारी निकालने के लिए वैज्ञानिक विधियों और एल्गोरिद्म का उपयोग करता है।"
+      ],
+      "kn": [
+        "ಡೇಟಾ ಸೈನ್ಸ್ ಡೇಟಾದಿಂದ ಜ್ಞಾನವನ್ನು ಪಡೆಯಲು ವೈಜ್ಞಾನಿಕ ವಿಧಾನಗಳು ಮತ್ತು ಅಲ್ಗಾರಿದಮ್‌ಗಳನ್ನು ಬಳಸುವ ಕ್ಷೇತ್ರವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "cyber_security",
+    "patterns": {
+      "en": [
+        "What is Cyber Security?",
+        "Define Cyber Security",
+        "Explain Cyber Security"
+      ],
+      "hi": [
+        "साइबर सुरक्षा क्या है?",
+        "साइबर सुरक्षा की परिभाषा बताइए",
+        "साइबर सुरक्षा समझाइए"
+      ],
+      "kn": [
+        "ಸೈಬರ್ ಸುರಕ್ಷತೆ ಎಂದರೇನು?",
+        "ಸೈಬರ್ ಸುರಕ್ಷತೆ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಸೈಬರ್ ಸುರಕ್ಷತೆಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Cyber Security is the practice of protecting computers, networks, and data from cyber attacks."
+      ],
+      "hi": [
+        "साइबर सुरक्षा कंप्यूटर, नेटवर्क और डेटा को साइबर हमलों से सुरक्षित रखने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಸೈಬರ್ ಸುರಕ್ಷತೆ ಎಂದರೆ ಕಂಪ್ಯೂಟರ್, ನೆಟ್ವರ್ಕ್ ಮತ್ತು ಡೇಟಾವನ್ನು ಸೈಬರ್ ದಾಳಿಯಿಂದ ರಕ್ಷಿಸುವ ವಿಧಾನ."
+      ]
+    }
+  },
+  {
+    "tag": "operating_system",
+    "patterns": {
+      "en": [
+        "What is Operating System?",
+        "Define Operating System",
+        "Explain OS"
+      ],
+      "hi": [
+        "ऑपरेटिंग सिस्टम क्या है?",
+        "ऑपरेटिंग सिस्टम की परिभाषा बताइए",
+        "OS समझाइए"
+      ],
+      "kn": [
+        "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಎಂದರೇನು?",
+        "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "OS ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "An Operating System is system software that manages computer hardware and software resources."
+      ],
+      "hi": [
+        "ऑपरेटिंग सिस्टम एक सिस्टम सॉफ्टवेयर है, जो कंप्यूटर हार्डवेयर और सॉफ्टवेयर संसाधनों का प्रबंधन करता है।"
+      ],
+      "kn": [
+        "ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಕಂಪ್ಯೂಟರ್ ಹಾರ್ಡ್‌ವೇರ್ ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್ ಸಂಪನ್ಮೂಲಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಸಿಸ್ಟಮ್ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "linux",
+    "patterns": {
+      "en": [
+        "What is Linux?",
+        "Define Linux",
+        "Explain Linux OS"
+      ],
+      "hi": [
+        "लिनक्स क्या है?",
+        "लिनक्स की परिभाषा बताइए",
+        "लिनक्स समझाइए"
+      ],
+      "kn": [
+        "ಲಿನಕ್ಸ್ ಎಂದರೇನು?",
+        "ಲಿನಕ್ಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಲಿನಕ್ಸ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Linux is an open-source operating system widely used in servers and computers."
+      ],
+      "hi": [
+        "लिनक्स एक ओपन-सोर्स ऑपरेटिंग सिस्टम है, जिसका उपयोग सर्वर और कंप्यूटर में किया जाता है।"
+      ],
+      "kn": [
+        "ಲಿನಕ್ಸ್ ಒಂದು ಓಪನ್‌ಸೋರ್ಸ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಆಗಿದ್ದು, ಸರ್ವರ್ ಮತ್ತು ಕಂಪ್ಯೂಟರ್‌ಗಳಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "android",
+    "patterns": {
+      "en": [
+        "What is Android?",
+        "Define Android",
+        "Explain Android OS"
+      ],
+      "hi": [
+        "एंड्रॉइड क्या है?",
+        "एंड्रॉइड की परिभाषा बताइए",
+        "एंड्रॉइड समझाइए"
+      ],
+      "kn": [
+        "ಆಂಡ್ರಾಯ್ಡ್ ಎಂದರೇನು?",
+        "ಆಂಡ್ರಾಯ್ಡ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಆಂಡ್ರಾಯ್ಡ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Android is a mobile operating system developed by Google for smartphones and tablets."
+      ],
+      "hi": [
+        "एंड्रॉइड गूगल द्वारा विकसित एक मोबाइल ऑपरेटिंग सिस्टम है, जिसका उपयोग स्मार्टफोन और टैबलेट में किया जाता है।"
+      ],
+      "kn": [
+        "ಆಂಡ್ರಾಯ್ಡ್ ಗೂಗಲ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಮೊಬೈಲ್ ಆಪರೇಟಿಂಗ್ ಸಿಸ್ಟಮ್ ಆಗಿದ್ದು, ಸ್ಮಾರ್ಟ್‌ಫೋನ್ ಮತ್ತು ಟ್ಯಾಬ್ಲೆಟ್‌ಗಳಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "computer_network",
+    "patterns": {
+      "en": [
+        "What is Computer Network?",
+        "Define Computer Network",
+        "Explain networking"
+      ],
+      "hi": [
+        "कंप्यूटर नेटवर्क क्या है?",
+        "कंप्यूटर नेटवर्क की परिभाषा बताइए",
+        "नेटवर्किंग समझाइए"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ನೆಟ್ವರ್ಕ್ ಎಂದರೇನು?",
+        "ಕಂಪ್ಯೂಟರ್ ನೆಟ್ವರ್ಕ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ನೆಟ್ವರ್ಕಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A computer network is a group of interconnected computers that share resources and information."
+      ],
+      "hi": [
+        "कंप्यूटर नेटवर्क आपस में जुड़े कंप्यूटरों का समूह है, जो संसाधनों और जानकारी को साझा करते हैं।"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ನೆಟ್ವರ್ಕ್ ಎಂದರೆ ಪರಸ್ಪರ ಸಂಪರ್ಕಗೊಂಡಿರುವ ಕಂಪ್ಯೂಟರ್‌ಗಳ ಗುಂಪು, ಇದು ಸಂಪನ್ಮೂಲ ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ಹಂಚಿಕೊಳ್ಳುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "internet_of_things",
+    "patterns": {
+      "en": [
+        "What is IoT?",
+        "Define Internet of Things",
+        "Explain IoT"
+      ],
+      "hi": [
+        "IoT क्या है?",
+        "इंटरनेट ऑफ थिंग्स की परिभाषा बताइए",
+        "IoT समझाइए"
+      ],
+      "kn": [
+        "IoT ಎಂದರೇನು?",
+        "ಇಂಟರ್ನೆಟ್ ಆಫ್ ಥಿಂಗ್ಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "IoT ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "IoT stands for Internet of Things, where devices are connected and communicate through the internet."
+      ],
+      "hi": [
+        "IoT का पूरा नाम Internet of Things है, जिसमें डिवाइस इंटरनेट के माध्यम से आपस में जुड़े रहते हैं।"
+      ],
+      "kn": [
+        "IoT ಎಂದರೆ Internet of Things, ಇದರಲ್ಲಿ ಸಾಧನಗಳು ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಪರಸ್ಪರ ಸಂಪರ್ಕ ಹೊಂದಿರುತ್ತವೆ."
+      ]
+    }
+  },
+  {
+    "tag": "software_engineering",
+    "patterns": {
+      "en": [
+        "What is Software Engineering?",
+        "Define Software Engineering",
+        "Explain Software Engineering"
+      ],
+      "hi": [
+        "सॉफ्टवेयर इंजीनियरिंग क्या है?",
+        "सॉफ्टवेयर इंजीनियरिंग की परिभाषा बताइए",
+        "सॉफ्टवेयर इंजीनियरिंग समझाइए"
+      ],
+      "kn": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ಎಂದರೇನು?",
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Software Engineering is the systematic approach to designing, developing, testing, and maintaining software."
+      ],
+      "hi": [
+        "सॉफ्टवेयर इंजीनियरिंग सॉफ्टवेयर को डिजाइन, विकसित, परीक्षण और बनाए रखने की व्यवस्थित प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ಎಂದರೆ ಸಾಫ್ಟ್‌ವೇರ್ ವಿನ್ಯಾಸ, ಅಭಿವೃದ್ಧಿ, ಪರೀಕ್ಷೆ ಮತ್ತು ನಿರ್ವಹಣೆಯ ವ್ಯವಸ್ಥಿತ ವಿಧಾನ."
+      ]
+    }
+  },
+  {
+    "tag": "compiler",
+    "patterns": {
+      "en": [
+        "What is Compiler?",
+        "Define Compiler",
+        "Explain Compiler"
+      ],
+      "hi": [
+        "कंपाइलर क्या है?",
+        "कंपाइलर की परिभाषा बताइए",
+        "कंपाइलर समझाइए"
+      ],
+      "kn": [
+        "ಕಂಪೈಲರ್ ಎಂದರೇನು?",
+        "ಕಂಪೈಲರ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಕಂಪೈಲರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A compiler is software that converts high-level programming language code into machine code."
+      ],
+      "hi": [
+        "कंपाइलर एक सॉफ्टवेयर है, जो उच्च स्तरीय प्रोग्रामिंग भाषा को मशीन भाषा में बदलता है।"
+      ],
+      "kn": [
+        "ಕಂಪೈಲರ್ ಒಂದು ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದ್ದು, ಉನ್ನತ ಮಟ್ಟದ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯನ್ನು ಯಂತ್ರ ಭಾಷೆಗೆ ಪರಿವರ್ತಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "interpreter",
+    "patterns": {
+      "en": [
+        "What is Interpreter?",
+        "Define Interpreter",
+        "Explain Interpreter"
+      ],
+      "hi": [
+        "इंटरप्रेटर क्या है?",
+        "इंटरप्रेटर की परिभाषा बताइए",
+        "इंटरप्रेटर समझाइए"
+      ],
+      "kn": [
+        "ಇಂಟರ್ಪ್ರಿಟರ್ ಎಂದರೇನು?",
+        "ಇಂಟರ್ಪ್ರಿಟರ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಇಂಟರ್ಪ್ರಿಟರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "An interpreter is a program that executes source code line by line."
+      ],
+      "hi": [
+        "इंटरप्रेटर एक प्रोग्राम है, जो सोर्स कोड को लाइन दर लाइन निष्पादित करता है।"
+      ],
+      "kn": [
+        "ಇಂಟರ್ಪ್ರಿಟರ್ ಒಂದು ಪ್ರೋಗ್ರಾಂ ಆಗಿದ್ದು, ಮೂಲ ಕೋಡ್ ಅನ್ನು ಸಾಲು ಸಾಲಾಗಿ ಕಾರ್ಯಗತಗೊಳಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "ruby",
+    "patterns": {
+      "en": [
+        "What is Ruby?",
+        "Define Ruby",
+        "Explain Ruby programming"
+      ],
+      "hi": [
+        "रूबी क्या है?",
+        "रूबी की परिभाषा बताइए",
+        "रूबी प्रोग्रामिंग समझाइए"
+      ],
+      "kn": [
+        "ರೂಬಿ ಎಂದರೇನು?",
+        "ರೂಬಿ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ರೂಬಿ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Ruby is a dynamic and object-oriented programming language known for its simplicity."
+      ],
+      "hi": [
+        "रूबी एक डायनामिक और ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग भाषा है, जो अपनी सरलता के लिए प्रसिद्ध है।"
+      ],
+      "kn": [
+        "ರೂಬಿ ಒಂದು ಡೈನಾಮಿಕ್ ಮತ್ತು ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಅದರ ಸರಳತೆಗೆ ಪ್ರಸಿದ್ಧವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "swift",
+    "patterns": {
+      "en": [
+        "What is Swift?",
+        "Define Swift",
+        "Explain Swift programming"
+      ],
+      "hi": [
+        "स्विफ्ट क्या है?",
+        "स्विफ्ट की परिभाषा बताइए",
+        "स्विफ्ट प्रोग्रामिंग समझाइए"
+      ],
+      "kn": [
+        "ಸ್ವಿಫ್ಟ್ ಎಂದರೇನು?",
+        "ಸ್ವಿಫ್ಟ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಸ್ವಿಫ್ಟ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Swift is a programming language developed by Apple for iOS and macOS application development."
+      ],
+      "hi": [
+        "स्विफ्ट एप्पल द्वारा विकसित एक प्रोग्रामिंग भाषा है, जिसका उपयोग iOS और macOS एप्लिकेशन बनाने में किया जाता है।"
+      ],
+      "kn": [
+        "ಸ್ವಿಫ್ಟ್ ಆಪಲ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, iOS ಮತ್ತು macOS ಅಪ್ಲಿಕೇಶನ್ ಅಭಿವೃದ್ಧಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "kotlin",
+    "patterns": {
+      "en": [
+        "What is Kotlin?",
+        "Define Kotlin",
+        "Explain Kotlin"
+      ],
+      "hi": [
+        "कोटलिन क्या है?",
+        "कोटलिन की परिभाषा बताइए",
+        "कोटलिन समझाइए"
+      ],
+      "kn": [
+        "ಕೋಟ್ಲಿನ್ ಎಂದರೇನು?",
+        "ಕೋಟ್ಲಿನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಕೋಟ್ಲಿನ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Kotlin is a modern programming language mainly used for Android application development."
+      ],
+      "hi": [
+        "कोटलिन एक आधुनिक प्रोग्रामिंग भाषा है, जिसका उपयोग मुख्य रूप से एंड्रॉइड एप्लिकेशन विकास में किया जाता है।"
+      ],
+      "kn": [
+        "ಕೋಟ್ಲಿನ್ ಒಂದು ಆಧುನಿಕ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಮುಖ್ಯವಾಗಿ ಆಂಡ್ರಾಯ್ಡ್ ಅಪ್ಲಿಕೇಶನ್ ಅಭಿವೃದ್ಧಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "go_language",
+    "patterns": {
+      "en": [
+        "What is Go language?",
+        "Define Golang",
+        "Explain Go programming"
+      ],
+      "hi": [
+        "गो भाषा क्या है?",
+        "गोलैंग की परिभाषा बताइए",
+        "गो प्रोग्रामिंग समझाइए"
+      ],
+      "kn": [
+        "Go ಭಾಷೆ ಎಂದರೇನು?",
+        "Golang ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Go ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Go is an open-source programming language developed by Google for efficient software development."
+      ],
+      "hi": [
+        "गो गूगल द्वारा विकसित एक ओपन-सोर्स प्रोग्रामिंग भाषा है, जिसका उपयोग कुशल सॉफ्टवेयर विकास में किया जाता है।"
+      ],
+      "kn": [
+        "Go ಗೂಗಲ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಓಪನ್‌ಸೋರ್ಸ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಪರಿಣಾಮಕಾರಿ ಸಾಫ್ಟ್‌ವೇರ್ ಅಭಿವೃದ್ಧಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "rust",
+    "patterns": {
+      "en": [
+        "What is Rust?",
+        "Define Rust",
+        "Explain Rust language"
+      ],
+      "hi": [
+        "रस्ट क्या है?",
+        "रस्ट की परिभाषा बताइए",
+        "रस्ट भाषा समझाइए"
+      ],
+      "kn": [
+        "ರಸ್ಟ್ ಎಂದರೇನು?",
+        "ರಸ್ಟ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ರಸ್ಟ್ ಭಾಷೆಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Rust is a systems programming language focused on performance, speed, and memory safety."
+      ],
+      "hi": [
+        "रस्ट एक सिस्टम प्रोग्रामिंग भाषा है, जो प्रदर्शन, गति और मेमोरी सुरक्षा पर केंद्रित है।"
+      ],
+      "kn": [
+        "ರಸ್ಟ್ ಒಂದು ಸಿಸ್ಟಮ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಭಾಷೆಯಾಗಿದ್ದು, ಕಾರ್ಯಕ್ಷಮತೆ, ವೇಗ ಮತ್ತು ಮೆಮೊರಿ ಸುರಕ್ಷತೆಯ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "blockchain",
+    "patterns": {
+      "en": [
+        "What is Blockchain?",
+        "Define Blockchain",
+        "Explain Blockchain technology"
+      ],
+      "hi": [
+        "ब्लॉकचेन क्या है?",
+        "ब्लॉकचेन की परिभाषा बताइए",
+        "ब्लॉकचेन तकनीक समझाइए"
+      ],
+      "kn": [
+        "ಬ್ಲಾಕ್‌ಚೇನ್ ಎಂದರೇನು?",
+        "ಬ್ಲಾಕ್‌ಚೇನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಬ್ಲಾಕ್‌ಚೇನ್ ತಂತ್ರಜ್ಞಾನವನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Blockchain is a distributed digital ledger technology used to securely store transaction records."
+      ],
+      "hi": [
+        "ब्लॉकचेन एक वितरित डिजिटल लेजर तकनीक है, जिसका उपयोग सुरक्षित रूप से लेनदेन रिकॉर्ड संग्रहित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಬ್ಲಾಕ್‌ಚೇನ್ ಒಂದು ವಿತರಿತ ಡಿಜಿಟಲ್ ಲೆಡ್ಜರ್ ತಂತ್ರಜ್ಞಾನವಾಗಿದ್ದು, ವ್ಯವಹಾರ ದಾಖಲೆಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಸಂಗ್ರಹಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "deep_learning",
+    "patterns": {
+      "en": [
+        "What is Deep Learning?",
+        "Define Deep Learning",
+        "Explain Deep Learning"
+      ],
+      "hi": [
+        "डीप लर्निंग क्या है?",
+        "डीप लर्निंग की परिभाषा बताइए",
+        "डीप लर्निंग समझाइए"
+      ],
+      "kn": [
+        "ಡೀಪ್ ಲರ್ನಿಂಗ್ ಎಂದರೇನು?",
+        "ಡೀಪ್ ಲರ್ನಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಡೀಪ್ ಲರ್ನಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Deep Learning is a subset of machine learning that uses neural networks to process data."
+      ],
+      "hi": [
+        "डीप लर्निंग मशीन लर्निंग का एक भाग है, जो डेटा प्रोसेसिंग के लिए न्यूरल नेटवर्क का उपयोग करता है।"
+      ],
+      "kn": [
+        "ಡೀಪ್ ಲರ್ನಿಂಗ್ ಮೆಷಿನ್ ಲರ್ನಿಂಗ್‌ನ ಒಂದು ಉಪಶಾಖೆಯಾಗಿದ್ದು, ಡೇಟಾ ಪ್ರೊಸೆಸಿಂಗ್‌ಗಾಗಿ ನ್ಯೂರಲ್ ನೆಟ್‌ವರ್ಕ್‌ಗಳನ್ನು ಬಳಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "data_structure",
+    "patterns": {
+      "en": [
+        "What is Data Structure?",
+        "Define Data Structure",
+        "Explain Data Structure"
+      ],
+      "hi": [
+        "डेटा स्ट्रक्चर क्या है?",
+        "डेटा स्ट्रक्चर की परिभाषा बताइए",
+        "डेटा स्ट्रक्चर समझाइए"
+      ],
+      "kn": [
+        "ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್ ಎಂದರೇನು?",
+        "ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A data structure is a way of organizing and storing data efficiently."
+      ],
+      "hi": [
+        "डेटा स्ट्रक्चर डेटा को व्यवस्थित और कुशलतापूर्वक संग्रहित करने का तरीका है।"
+      ],
+      "kn": [
+        "ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್ ಎಂದರೆ ಡೇಟಾವನ್ನು ಕ್ರಮಬದ್ಧವಾಗಿ ಮತ್ತು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಸಂಗ್ರಹಿಸುವ ವಿಧಾನ."
+      ]
+    }
+  },
+  {
+    "tag": "algorithm",
+    "patterns": {
+      "en": [
+        "What is Algorithm?",
+        "Define Algorithm",
+        "Explain Algorithm"
+      ],
+      "hi": [
+        "एल्गोरिद्म क्या है?",
+        "एल्गोरिद्म की परिभाषा बताइए",
+        "एल्गोरिद्म समझाइए"
+      ],
+      "kn": [
+        "ಅಲ್ಗಾರಿದಮ್ ಎಂದರೇನು?",
+        "ಅಲ್ಗಾರಿದಮ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಅಲ್ಗಾರಿದಮ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "An algorithm is a step-by-step procedure used to solve a problem."
+      ],
+      "hi": [
+        "एल्गोरिद्म किसी समस्या को हल करने के लिए उपयोग की जाने वाली चरण-दर-चरण प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಅಲ್ಗಾರಿದಮ್ ಒಂದು ಸಮಸ್ಯೆಯನ್ನು ಪರಿಹರಿಸಲು ಬಳಸುವ ಹಂತ ಹಂತದ ವಿಧಾನವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "oop",
+    "patterns": {
+      "en": [
+        "What is OOP?",
+        "Define Object Oriented Programming",
+        "Explain OOP"
+      ],
+      "hi": [
+        "OOP क्या है?",
+        "ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग की परिभाषा बताइए",
+        "OOP समझाइए"
+      ],
+      "kn": [
+        "OOP ಎಂದರೇನು?",
+        "ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "OOP ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Object Oriented Programming is a programming paradigm based on objects and classes."
+      ],
+      "hi": [
+        "ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग एक प्रोग्रामिंग पद्धति है, जो ऑब्जेक्ट और क्लास पर आधारित होती है।"
+      ],
+      "kn": [
+        "ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಒಂದು ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಪರಿಕಲ್ಪನೆಯಾಗಿದ್ದು, ಇದು ಆಬ್ಜೆಕ್ಟ್ ಮತ್ತು ಕ್ಲಾಸ್‌ಗಳ ಮೇಲೆ ಆಧಾರಿತವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "api",
+    "patterns": {
+      "en": [
+        "What is API?",
+        "Define API",
+        "Explain API"
+      ],
+      "hi": [
+        "API क्या है?",
+        "API की परिभाषा बताइए",
+        "API समझाइए"
+      ],
+      "kn": [
+        "API ಎಂದರೇನು?",
+        "API ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "API ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "API stands for Application Programming Interface and allows software applications to communicate with each other."
+      ],
+      "hi": [
+        "API का पूरा नाम Application Programming Interface है, जो विभिन्न सॉफ्टवेयर एप्लिकेशन को आपस में संवाद करने की सुविधा देता है।"
+      ],
+      "kn": [
+        "API ಎಂದರೆ Application Programming Interface ಆಗಿದ್ದು, ವಿಭಿನ್ನ ಸಾಫ್ಟ್‌ವೇರ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳು ಪರಸ್ಪರ ಸಂವಹನ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "web_development",
+    "patterns": {
+      "en": [
+        "What is Web Development?",
+        "Define Web Development",
+        "Explain web development"
+      ],
+      "hi": [
+        "वेब डेवलपमेंट क्या है?",
+        "वेब डेवलपमेंट की परिभाषा बताइए",
+        "वेब डेवलपमेंट समझाइए"
+      ],
+      "kn": [
+        "ವೆಬ್ ಡೆವಲಪ್ಮೆಂಟ್ ಎಂದರೇನು?",
+        "ವೆಬ್ ಡೆವಲಪ್ಮೆಂಟ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ವೆಬ್ ಡೆವಲಪ್ಮೆಂಟ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Web Development is the process of creating and maintaining websites and web applications."
+      ],
+      "hi": [
+        "वेब डेवलपमेंट वेबसाइट और वेब एप्लिकेशन बनाने और बनाए रखने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "ವೆಬ್ ಡೆವಲಪ್ಮೆಂಟ್ ಎಂದರೆ ವೆಬ್‌ಸೈಟ್ ಮತ್ತು ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ನಿರ್ಮಿಸುವ ಮತ್ತು ನಿರ್ವಹಿಸುವ ಪ್ರಕ್ರಿಯೆ."
+      ]
+    }
+  },
+  {
+    "tag": "frontend",
+    "patterns": {
+      "en": [
+        "What is Frontend Development?",
+        "Define Frontend",
+        "Explain frontend"
+      ],
+      "hi": [
+        "फ्रंटएंड डेवलपमेंट क्या है?",
+        "फ्रंटएंड की परिभाषा बताइए",
+        "फ्रंटएंड समझाइए"
+      ],
+      "kn": [
+        "ಫ್ರಂಟ್‌ಎಂಡ್ ಡೆವಲಪ್ಮೆಂಟ್ ಎಂದರೇನು?",
+        "ಫ್ರಂಟ್‌ಎಂಡ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಫ್ರಂಟ್‌ಎಂಡ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Frontend development focuses on the visual and interactive part of websites."
+      ],
+      "hi": [
+        "फ्रंटएंड डेवलपमेंट वेबसाइट के दृश्य और इंटरैक्टिव भाग पर केंद्रित होता है।"
+      ],
+      "kn": [
+        "ಫ್ರಂಟ್‌ಎಂಡ್ ಡೆವಲಪ್ಮೆಂಟ್ ವೆಬ್‌ಸೈಟ್‌ನ ದೃಶ್ಯ ಮತ್ತು ಸಂವಹನಾತ್ಮಕ ಭಾಗದ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "backend",
+    "patterns": {
+      "en": [
+        "What is Backend Development?",
+        "Define Backend",
+        "Explain backend"
+      ],
+      "hi": [
+        "बैकएंड डेवलपमेंट क्या है?",
+        "बैकएंड की परिभाषा बताइए",
+        "बैकएंड समझाइए"
+      ],
+      "kn": [
+        "ಬ್ಯಾಕ್‌ಎಂಡ್ ಡೆವಲಪ್ಮೆಂಟ್ ಎಂದರೇನು?",
+        "ಬ್ಯಾಕ್‌ಎಂಡ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಬ್ಯಾಕ್‌ಎಂಡ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Backend development handles server-side logic, databases, and application functionality."
+      ],
+      "hi": [
+        "बैकएंड डेवलपमेंट सर्वर-साइड लॉजिक, डेटाबेस और एप्लिकेशन कार्यक्षमता को संभालता है।"
+      ],
+      "kn": [
+        "ಬ್ಯಾಕ್‌ಎಂಡ್ ಡೆವಲಪ್ಮೆಂಟ್ ಸರ್ವರ್-ಸೈಡ್ ಲಾಜಿಕ್, ಡೇಟಾಬೇಸ್ ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ನಿರ್ವಹಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "full_stack",
+    "patterns": {
+      "en": [
+        "What is Full Stack Development?",
+        "Define Full Stack",
+        "Explain Full Stack"
+      ],
+      "hi": [
+        "फुल स्टैक डेवलपमेंट क्या है?",
+        "फुल स्टैक की परिभाषा बताइए",
+        "फुल स्टैक समझाइए"
+      ],
+      "kn": [
+        "ಫುಲ್ ಸ್ಟಾಕ್ ಡೆವಲಪ್ಮೆಂಟ್ ಎಂದರೇನು?",
+        "ಫುಲ್ ಸ್ಟಾಕ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಫುಲ್ ಸ್ಟಾಕ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Full Stack Development involves both frontend and backend development of web applications."
+      ],
+      "hi": [
+        "फुल स्टैक डेवलपमेंट में वेब एप्लिकेशन का फ्रंटएंड और बैकएंड दोनों शामिल होते हैं।"
+      ],
+      "kn": [
+        "ಫುಲ್ ಸ್ಟಾಕ್ ಡೆವಲಪ್ಮೆಂಟ್‌ನಲ್ಲಿ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್‌ನ ಫ್ರಂಟ್‌ಎಂಡ್ ಮತ್ತು ಬ್ಯಾಕ್‌ಎಂಡ್ ಎರಡೂ ಒಳಗೊಂಡಿರುತ್ತವೆ."
+      ]
+    }
+  },
+  {
+    "tag": "computer_virus",
+    "patterns": {
+      "en": [
+        "What is Computer Virus?",
+        "Define Computer Virus",
+        "Explain virus"
+      ],
+      "hi": [
+        "कंप्यूटर वायरस क्या है?",
+        "कंप्यूटर वायरस की परिभाषा बताइए",
+        "वायरस समझाइए"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ವೈರಸ್ ಎಂದರೇನು?",
+        "ಕಂಪ್ಯೂಟರ್ ವೈರಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ವೈರಸ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A computer virus is a malicious program that can damage or disrupt computer systems."
+      ],
+      "hi": [
+        "कंप्यूटर वायरस एक हानिकारक प्रोग्राम है, जो कंप्यूटर सिस्टम को नुकसान पहुँचा सकता है।"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ವೈರಸ್ ಒಂದು ಹಾನಿಕಾರಕ ಪ್ರೋಗ್ರಾಂ ಆಗಿದ್ದು, ಇದು ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಗೆ ಹಾನಿ ಉಂಟುಮಾಡಬಹುದು."
+      ]
+    }
+  },
+  {
+    "tag": "firewall",
+    "patterns": {
+      "en": [
+        "What is Firewall?",
+        "Define Firewall",
+        "Explain Firewall"
+      ],
+      "hi": [
+        "फायरवॉल क्या है?",
+        "फायरवॉल की परिभाषा बताइए",
+        "फायरवॉल समझाइए"
+      ],
+      "kn": [
+        "ಫೈರ್‌ವಾಲ್ ಎಂದರೇನು?",
+        "ಫೈರ್‌ವಾಲ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಫೈರ್‌ವಾಲ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A firewall is a security system that monitors and controls incoming and outgoing network traffic."
+      ],
+      "hi": [
+        "फायरवॉल एक सुरक्षा प्रणाली है, जो नेटवर्क ट्रैफिक की निगरानी और नियंत्रण करती है।"
+      ],
+      "kn": [
+        "ಫೈರ್‌ವಾಲ್ ಒಂದು ಭದ್ರತಾ ವ್ಯವಸ್ಥೆಯಾಗಿದ್ದು, ಇದು ನೆಟ್ವರ್ಕ್ ಟ್ರಾಫಿಕ್ ಅನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮತ್ತು ನಿಯಂತ್ರಣ ಮಾಡುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "virtual_reality",
+    "patterns": {
+      "en": [
+        "What is Virtual Reality?",
+        "Define VR",
+        "Explain Virtual Reality"
+      ],
+      "hi": [
+        "वर्चुअल रियलिटी क्या है?",
+        "VR की परिभाषा बताइए",
+        "वर्चुअल रियलिटी समझाइए"
+      ],
+      "kn": [
+        "ವರ್ಚುವಲ್ ರಿಯಾಲಿಟಿ ಎಂದರೇನು?",
+        "VR ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ವರ್ಚುವಲ್ ರಿಯಾಲಿಟಿಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Virtual Reality is a computer-generated environment that simulates real-world experiences."
+      ],
+      "hi": [
+        "वर्चुअल रियलिटी एक कंप्यूटर द्वारा निर्मित वातावरण है, जो वास्तविक दुनिया जैसा अनुभव प्रदान करता है।"
+      ],
+      "kn": [
+        "ವರ್ಚುವಲ್ ರಿಯಾಲಿಟಿ ಕಂಪ್ಯೂಟರ್ ಸೃಷ್ಟಿಸಿದ ಪರಿಸರವಾಗಿದ್ದು, ನೈಜ ಜಗತ್ತಿನ ಅನುಭವವನ್ನು ಅನುಕರಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "augmented_reality",
+    "patterns": {
+      "en": [
+        "What is Augmented Reality?",
+        "Define AR",
+        "Explain AR"
+      ],
+      "hi": [
+        "ऑगमेंटेड रियलिटी क्या है?",
+        "AR की परिभाषा बताइए",
+        "AR समझाइए"
+      ],
+      "kn": [
+        "ಆಗ್ಮೆಂಟೆಡ್ ರಿಯಾಲಿಟಿ ಎಂದರೇನು?",
+        "AR ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "AR ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Augmented Reality combines digital elements with the real-world environment."
+      ],
+      "hi": [
+        "ऑगमेंटेड रियलिटी वास्तविक दुनिया में डिजिटल तत्वों को जोड़ने की तकनीक है।"
+      ],
+      "kn": [
+        "ಆಗ್ಮೆಂಟೆಡ್ ರಿಯಾಲಿಟಿ ನೈಜ ಜಗತ್ತಿನೊಂದಿಗೆ ಡಿಜಿಟಲ್ ಅಂಶಗಳನ್ನು ಸಂಯೋಜಿಸುವ ತಂತ್ರಜ್ಞಾನವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "robotics",
+    "patterns": {
+      "en": [
+        "What is Robotics?",
+        "Define Robotics",
+        "Explain Robotics"
+      ],
+      "hi": [
+        "रोबोटिक्स क्या है?",
+        "रोबोटिक्स की परिभाषा बताइए",
+        "रोबोटिक्स समझाइए"
+      ],
+      "kn": [
+        "ರೋಬೋಟಿಕ್ಸ್ ಎಂದರೇನು?",
+        "ರೋಬೋಟಿಕ್ಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ರೋಬೋಟಿಕ್ಸ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Robotics is a branch of technology that deals with the design and operation of robots."
+      ],
+      "hi": [
+        "रोबोटिक्स तकनीक की वह शाखा है, जो रोबोट के डिजाइन और संचालन से संबंधित है।"
+      ],
+      "kn": [
+        "ರೋಬೋಟಿಕ್ಸ್ ತಂತ್ರಜ್ಞಾನದ ಒಂದು ಶಾಖೆಯಾಗಿದ್ದು, ರೋಬೋಟ್‌ಗಳ ವಿನ್ಯಾಸ ಮತ್ತು ಕಾರ್ಯಾಚರಣೆಯೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "devops",
+    "patterns": {
+      "en": [
+        "What is DevOps?",
+        "Define DevOps",
+        "Explain DevOps"
+      ],
+      "hi": [
+        "DevOps क्या है?",
+        "DevOps की परिभाषा बताइए",
+        "DevOps समझाइए"
+      ],
+      "kn": [
+        "DevOps ಎಂದರೇನು?",
+        "DevOps ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "DevOps ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "DevOps is a software development approach that combines development and IT operations."
+      ],
+      "hi": [
+        "DevOps एक सॉफ्टवेयर विकास पद्धति है, जो डेवलपमेंट और आईटी ऑपरेशन को जोड़ती है।"
+      ],
+      "kn": [
+        "DevOps ಸಾಫ್ಟ್‌ವೇರ್ ಅಭಿವೃದ್ಧಿ ವಿಧಾನವಾಗಿದ್ದು, ಡೆವಲಪ್ಮೆಂಟ್ ಮತ್ತು ಐಟಿ ಆಪರೇಶನ್‌ಗಳನ್ನು ಒಟ್ಟುಗೂಡಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "docker",
+    "patterns": {
+      "en": [
+        "What is Docker?",
+        "Define Docker",
+        "Explain Docker"
+      ],
+      "hi": [
+        "Docker क्या है?",
+        "Docker की परिभाषा बताइए",
+        "Docker समझाइए"
+      ],
+      "kn": [
+        "Docker ಎಂದರೇನು?",
+        "Docker ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Docker ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Docker is a platform used to develop, ship, and run applications inside containers."
+      ],
+      "hi": [
+        "Docker एक प्लेटफ़ॉर्म है, जिसका उपयोग कंटेनर के अंदर एप्लिकेशन विकसित और चलाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Docker ಒಂದು ವೇದಿಕೆಯಾಗಿದೆ, ಇದನ್ನು ಕಂಟೈನರ್‌ಗಳ ಒಳಗೆ ಅಪ್ಲಿಕೇಶನ್ ಅಭಿವೃದ್ಧಿ ಮತ್ತು ನಿರ್ವಹಣೆಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "kubernetes",
+    "patterns": {
+      "en": [
+        "What is Kubernetes?",
+        "Define Kubernetes",
+        "Explain Kubernetes"
+      ],
+      "hi": [
+        "Kubernetes क्या है?",
+        "Kubernetes की परिभाषा बताइए",
+        "Kubernetes समझाइए"
+      ],
+      "kn": [
+        "Kubernetes ಎಂದರೇನು?",
+        "Kubernetes ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Kubernetes ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Kubernetes is an open-source platform used to automate deployment and management of containerized applications."
+      ],
+      "hi": [
+        "Kubernetes एक ओपन-सोर्स प्लेटफ़ॉर्म है, जिसका उपयोग कंटेनर आधारित एप्लिकेशन के प्रबंधन और डिप्लॉयमेंट के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Kubernetes ಒಂದು ಓಪನ್‌ಸೋರ್ಸ್ ವೇದಿಕೆಯಾಗಿದೆ, ಇದು ಕಂಟೈನರ್ ಅಪ್ಲಿಕೇಶನ್‌ಗಳ ನಿಯೋಜನೆ ಮತ್ತು ನಿರ್ವಹಣೆಯನ್ನು ಸ್ವಯಂಚಾಲಿತಗೊಳಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "tensorflow",
+    "patterns": {
+      "en": [
+        "What is TensorFlow?",
+        "Define TensorFlow",
+        "Explain TensorFlow"
+      ],
+      "hi": [
+        "TensorFlow क्या है?",
+        "TensorFlow की परिभाषा बताइए",
+        "TensorFlow समझाइए"
+      ],
+      "kn": [
+        "TensorFlow ಎಂದರೇನು?",
+        "TensorFlow ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "TensorFlow ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "TensorFlow is an open-source machine learning framework developed by Google."
+      ],
+      "hi": [
+        "TensorFlow गूगल द्वारा विकसित एक ओपन-सोर्स मशीन लर्निंग फ्रेमवर्क है।"
+      ],
+      "kn": [
+        "TensorFlow ಗೂಗಲ್ ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಓಪನ್‌ಸೋರ್ಸ್ ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಫ್ರೇಮ್‌ವರ್ಕ್ ಆಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "numpy",
+    "patterns": {
+      "en": [
+        "What is NumPy?",
+        "Define NumPy",
+        "Explain NumPy"
+      ],
+      "hi": [
+        "NumPy क्या है?",
+        "NumPy की परिभाषा बताइए",
+        "NumPy समझाइए"
+      ],
+      "kn": [
+        "NumPy ಎಂದರೇನು?",
+        "NumPy ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "NumPy ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "NumPy is a Python library used for numerical computing and array operations."
+      ],
+      "hi": [
+        "NumPy एक पायथन लाइब्रेरी है, जिसका उपयोग संख्यात्मक गणना और ऐरे संचालन के लिए किया जाता है।"
+      ],
+      "kn": [
+        "NumPy ಪೈಥಾನ್ ಲೈಬ್ರರಿಯಾಗಿದ್ದು, ಸಂಖ್ಯಾತ್ಮಕ ಗಣನೆ ಮತ್ತು ಅರೆ ಕಾರ್ಯಾಚರಣೆಗಳಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "pandas",
+    "patterns": {
+      "en": [
+        "What is Pandas?",
+        "Define Pandas",
+        "Explain Pandas library"
+      ],
+      "hi": [
+        "Pandas क्या है?",
+        "Pandas की परिभाषा बताइए",
+        "Pandas लाइब्रेरी समझाइए"
+      ],
+      "kn": [
+        "Pandas ಎಂದರೇನು?",
+        "Pandas ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Pandas ಲೈಬ್ರರಿಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Pandas is a Python library used for data analysis and data manipulation."
+      ],
+      "hi": [
+        "Pandas एक पायथन लाइब्रेरी है, जिसका उपयोग डेटा विश्लेषण और डेटा प्रबंधन के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Pandas ಪೈಥಾನ್ ಲೈಬ್ರರಿಯಾಗಿದ್ದು, ಡೇಟಾ ವಿಶ್ಲೇಷಣೆ ಮತ್ತು ಡೇಟಾ ನಿರ್ವಹಣೆಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "django",
+    "patterns": {
+      "en": [
+        "What is Django?",
+        "Define Django",
+        "Explain Django framework"
+      ],
+      "hi": [
+        "Django क्या है?",
+        "Django की परिभाषा बताइए",
+        "Django फ्रेमवर्क समझाइए"
+      ],
+      "kn": [
+        "Django ಎಂದರೇನು?",
+        "Django ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Django ಫ್ರೇಮ್‌ವರ್ಕ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Django is a high-level Python web framework used for rapid web development."
+      ],
+      "hi": [
+        "Django एक उच्च स्तरीय पायथन वेब फ्रेमवर्क है, जिसका उपयोग तेज वेब विकास के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Django ಒಂದು ಉನ್ನತ ಮಟ್ಟದ ಪೈಥಾನ್ ವೆಬ್ ಫ್ರೇಮ್‌ವರ್ಕ್ ಆಗಿದ್ದು, ವೇಗವಾದ ವೆಬ್ ಅಭಿವೃದ್ಧಿಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "flask",
+    "patterns": {
+      "en": [
+        "What is Flask?",
+        "Define Flask",
+        "Explain Flask framework"
+      ],
+      "hi": [
+        "Flask क्या है?",
+        "Flask की परिभाषा बताइए",
+        "Flask फ्रेमवर्क समझाइए"
+      ],
+      "kn": [
+        "Flask ಎಂದರೇನು?",
+        "Flask ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Flask ಫ್ರೇಮ್‌ವರ್ಕ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Flask is a lightweight Python web framework used to build web applications."
+      ],
+      "hi": [
+        "Flask एक हल्का पायथन वेब फ्रेमवर्क है, जिसका उपयोग वेब एप्लिकेशन बनाने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Flask ಒಂದು ತೂಕ ಕಡಿಮೆ ಪೈಥಾನ್ ವೆಬ್ ಫ್ರೇಮ್‌ವರ್ಕ್ ಆಗಿದ್ದು, ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್ ನಿರ್ಮಾಣಕ್ಕೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "git",
+    "patterns": {
+      "en": [
+        "What is Git?",
+        "Define Git",
+        "Explain Git"
+      ],
+      "hi": [
+        "Git क्या है?",
+        "Git की परिभाषा बताइए",
+        "Git समझाइए"
+      ],
+      "kn": [
+        "Git ಎಂದರೇನು?",
+        "Git ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Git ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Git is a distributed version control system used to track changes in source code."
+      ],
+      "hi": [
+        "Git एक वितरित वर्शन कंट्रोल सिस्टम है, जिसका उपयोग सोर्स कोड में बदलाव ट्रैक करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Git ಒಂದು ವಿತರಿತ ವರ್ಜನ್ ಕಂಟ್ರೋಲ್ ಸಿಸ್ಟಮ್ ಆಗಿದ್ದು, ಸೋರ್ಸ್ ಕೋಡ್ ಬದಲಾವಣೆಗಳನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "github",
+    "patterns": {
+      "en": [
+        "What is GitHub?",
+        "Define GitHub",
+        "Explain GitHub"
+      ],
+      "hi": [
+        "GitHub क्या है?",
+        "GitHub की परिभाषा बताइए",
+        "GitHub समझाइए"
+      ],
+      "kn": [
+        "GitHub ಎಂದರೇನು?",
+        "GitHub ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "GitHub ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "GitHub is a cloud-based platform used for hosting and managing Git repositories."
+      ],
+      "hi": [
+        "GitHub एक क्लाउड आधारित प्लेटफ़ॉर्म है, जिसका उपयोग Git रिपॉजिटरी होस्ट और प्रबंधित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "GitHub ಒಂದು ಕ್ಲೌಡ್ ಆಧಾರಿತ ವೇದಿಕೆಯಾಗಿದೆ, ಇದು Git ರೆಪೊಸಿಟರಿಗಳನ್ನು ಹೋಸ್ಟ್ ಮತ್ತು ನಿರ್ವಹಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "aws",
+    "patterns": {
+      "en": [
+        "What is AWS?",
+        "Define AWS",
+        "Explain Amazon Web Services"
+      ],
+      "hi": [
+        "AWS क्या है?",
+        "AWS की परिभाषा बताइए",
+        "Amazon Web Services समझाइए"
+      ],
+      "kn": [
+        "AWS ಎಂದರೇನು?",
+        "AWS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Amazon Web Services ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "AWS is a cloud computing platform provided by Amazon offering various online services."
+      ],
+      "hi": [
+        "AWS अमेज़न द्वारा प्रदान किया गया एक क्लाउड कंप्यूटिंग प्लेटफ़ॉर्म है, जो विभिन्न ऑनलाइन सेवाएँ प्रदान करता है।"
+      ],
+      "kn": [
+        "AWS ಅಮೆಜಾನ್ ಒದಗಿಸುವ ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ವೇದಿಕೆಯಾಗಿದೆ, ಇದು ವಿವಿಧ ಆನ್‌ಲೈನ್ ಸೇವೆಗಳನ್ನು ಒದಗಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "azure",
+    "patterns": {
+      "en": [
+        "What is Microsoft Azure?",
+        "Define Azure",
+        "Explain Azure cloud"
+      ],
+      "hi": [
+        "Azure क्या है?",
+        "Azure की परिभाषा बताइए",
+        "Azure क्लाउड समझाइए"
+      ],
+      "kn": [
+        "Azure ಎಂದರೇನು?",
+        "Azure ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Azure ಕ್ಲೌಡ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Microsoft Azure is a cloud computing service used for building and managing applications."
+      ],
+      "hi": [
+        "Microsoft Azure एक क्लाउड कंप्यूटिंग सेवा है, जिसका उपयोग एप्लिकेशन बनाने और प्रबंधित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Microsoft Azure ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಸೇವೆಯಾಗಿದ್ದು, ಅಪ್ಲಿಕೇಶನ್ ನಿರ್ಮಾಣ ಮತ್ತು ನಿರ್ವಹಣೆಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "google_cloud",
+    "patterns": {
+      "en": [
+        "What is Google Cloud?",
+        "Define Google Cloud Platform",
+        "Explain GCP"
+      ],
+      "hi": [
+        "Google Cloud क्या है?",
+        "GCP की परिभाषा बताइए",
+        "Google Cloud Platform समझाइए"
+      ],
+      "kn": [
+        "Google Cloud ಎಂದರೇನು?",
+        "GCP ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Google Cloud Platform ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Google Cloud Platform is a suite of cloud computing services provided by Google."
+      ],
+      "hi": [
+        "Google Cloud Platform गूगल द्वारा प्रदान की गई क्लाउड कंप्यूटिंग सेवाओं का समूह है।"
+      ],
+      "kn": [
+        "Google Cloud Platform ಗೂಗಲ್ ಒದಗಿಸುವ ಕ್ಲೌಡ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಸೇವೆಗಳ ಸಮೂಹವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "seo",
+    "patterns": {
+      "en": [
+        "What is SEO?",
+        "Define SEO",
+        "Explain Search Engine Optimization"
+      ],
+      "hi": [
+        "SEO क्या है?",
+        "SEO की परिभाषा बताइए",
+        "Search Engine Optimization समझाइए"
+      ],
+      "kn": [
+        "SEO ಎಂದರೇನು?",
+        "SEO ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Search Engine Optimization ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "SEO is the process of improving website visibility on search engines."
+      ],
+      "hi": [
+        "SEO वेबसाइट की दृश्यता को सर्च इंजन में बेहतर बनाने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "SEO ವೆಬ್‌ಸೈಟ್ ದೃಶ್ಯಮಾನತೆಯನ್ನು ಸರ್ಚ್ ಎಂಜಿನ್‌ಗಳಲ್ಲಿ ಹೆಚ್ಚಿಸುವ ಪ್ರಕ್ರಿಯೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "digital_marketing",
+    "patterns": {
+      "en": [
+        "What is Digital Marketing?",
+        "Define Digital Marketing",
+        "Explain online marketing"
+      ],
+      "hi": [
+        "डिजिटल मार्केटिंग क्या है?",
+        "डिजिटल मार्केटिंग की परिभाषा बताइए",
+        "ऑनलाइन मार्केटिंग समझाइए"
+      ],
+      "kn": [
+        "ಡಿಜಿಟಲ್ ಮಾರ್ಕೆಟಿಂಗ್ ಎಂದರೇನು?",
+        "ಡಿಜಿಟಲ್ ಮಾರ್ಕೆಟಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಆನ್‌ಲೈನ್ ಮಾರ್ಕೆಟಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Digital Marketing is the promotion of products and services using digital technologies and the internet."
+      ],
+      "hi": [
+        "डिजिटल मार्केटिंग इंटरनेट और डिजिटल तकनीकों के माध्यम से उत्पादों और सेवाओं का प्रचार है।"
+      ],
+      "kn": [
+        "ಡಿಜಿಟಲ್ ಮಾರ್ಕೆಟಿಂಗ್ ಇಂಟರ್ನೆಟ್ ಮತ್ತು ಡಿಜಿಟಲ್ ತಂತ್ರಜ್ಞಾನಗಳ ಮೂಲಕ ಉತ್ಪನ್ನ ಮತ್ತು ಸೇವೆಗಳ ಪ್ರಚಾರವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "ethical_hacking",
+    "patterns": {
+      "en": [
+        "What is Ethical Hacking?",
+        "Define Ethical Hacking",
+        "Explain ethical hacking"
+      ],
+      "hi": [
+        "एथिकल हैकिंग क्या है?",
+        "एथिकल हैकिंग की परिभाषा बताइए",
+        "एथिकल हैकिंग समझाइए"
+      ],
+      "kn": [
+        "ಎಥಿಕಲ್ ಹ್ಯಾಕಿಂಗ್ ಎಂದರೇನು?",
+        "ಎಥಿಕಲ್ ಹ್ಯಾಕಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಎಥಿಕಲ್ ಹ್ಯಾಕಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Ethical Hacking is the authorized practice of testing computer systems for security vulnerabilities."
+      ],
+      "hi": [
+        "एथिकल हैकिंग कंप्यूटर सिस्टम की सुरक्षा कमजोरियों की जाँच करने की अधिकृत प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಎಥಿಕಲ್ ಹ್ಯಾಕಿಂಗ್ ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಗಳ ಭದ್ರತಾ ದುರ್ಬಲತೆಗಳನ್ನು ಪರಿಶೀಲಿಸುವ ಅಧಿಕೃತ ವಿಧಾನವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "ui_ux",
+    "patterns": {
+      "en": [
+        "What is UI UX Design?",
+        "Define UI UX",
+        "Explain UI and UX"
+      ],
+      "hi": [
+        "UI UX डिज़ाइन क्या है?",
+        "UI UX की परिभाषा बताइए",
+        "UI और UX समझाइए"
+      ],
+      "kn": [
+        "UI UX ಡಿಸೈನ್ ಎಂದರೇನು?",
+        "UI UX ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "UI ಮತ್ತು UX ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "UI UX Design focuses on creating visually attractive and user-friendly digital experiences."
+      ],
+      "hi": [
+        "UI UX डिज़ाइन आकर्षक और उपयोगकर्ता के अनुकूल डिजिटल अनुभव बनाने पर केंद्रित होता है।"
+      ],
+      "kn": [
+        "UI UX ಡಿಸೈನ್ ಆಕರ್ಷಕ ಮತ್ತು ಬಳಕೆದಾರ ಸ್ನೇಹಿ ಡಿಜಿಟಲ್ ಅನುಭವಗಳನ್ನು ನಿರ್ಮಿಸಲು ಕೇಂದ್ರೀಕರಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "big_data",
+    "patterns": {
+      "en": [
+        "What is Big Data?",
+        "Define Big Data",
+        "Explain Big Data"
+      ],
+      "hi": [
+        "बिग डेटा क्या है?",
+        "बिग डेटा की परिभाषा बताइए",
+        "बिग डेटा समझाइए"
+      ],
+      "kn": [
+        "ಬಿಗ್ ಡೇಟಾ ಎಂದರೇನು?",
+        "ಬಿಗ್ ಡೇಟಾ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಬಿಗ್ ಡೇಟಾವನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Big Data refers to extremely large datasets that can be analyzed computationally."
+      ],
+      "hi": [
+        "बिग डेटा अत्यधिक बड़े डेटा सेट को संदर्भित करता है, जिसका विश्लेषण कंप्यूटर द्वारा किया जाता है।"
+      ],
+      "kn": [
+        "ಬಿಗ್ ಡೇಟಾ ಅತಿದೊಡ್ಡ ಡೇಟಾ ಸೆಟ್‌ಗಳನ್ನು ಸೂಚಿಸುತ್ತದೆ, ಅವನ್ನು ಕಂಪ್ಯೂಟರ್ ಮೂಲಕ ವಿಶ್ಲೇಷಿಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "hadoop",
+    "patterns": {
+      "en": [
+        "What is Hadoop?",
+        "Define Hadoop",
+        "Explain Hadoop"
+      ],
+      "hi": [
+        "Hadoop क्या है?",
+        "Hadoop की परिभाषा बताइए",
+        "Hadoop समझाइए"
+      ],
+      "kn": [
+        "Hadoop ಎಂದರೇನು?",
+        "Hadoop ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Hadoop ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Hadoop is an open-source framework used for storing and processing large datasets."
+      ],
+      "hi": [
+        "Hadoop एक ओपन-सोर्स फ्रेमवर्क है, जिसका उपयोग बड़े डेटा सेट को संग्रहित और प्रोसेस करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Hadoop ಒಂದು ಓಪನ್‌ಸೋರ್ಸ್ ಫ್ರೇಮ್‌ವರ್ಕ್ ಆಗಿದ್ದು, ದೊಡ್ಡ ಡೇಟಾ ಸೆಟ್‌ಗಳನ್ನು ಸಂಗ್ರಹಿಸಲು ಮತ್ತು ಪ್ರಕ್ರಿಯೆಗೊಳಿಸಲು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "apache_spark",
+    "patterns": {
+      "en": [
+        "What is Apache Spark?",
+        "Define Spark",
+        "Explain Apache Spark"
+      ],
+      "hi": [
+        "Apache Spark क्या है?",
+        "Spark की परिभाषा बताइए",
+        "Apache Spark समझाइए"
+      ],
+      "kn": [
+        "Apache Spark ಎಂದರೇನು?",
+        "Spark ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Apache Spark ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Apache Spark is a fast data processing engine used for big data analytics."
+      ],
+      "hi": [
+        "Apache Spark एक तेज डेटा प्रोसेसिंग इंजन है, जिसका उपयोग बिग डेटा एनालिटिक्स में किया जाता है।"
+      ],
+      "kn": [
+        "Apache Spark ವೇಗವಾದ ಡೇಟಾ ಪ್ರೊಸೆಸಿಂಗ್ ಎಂಜಿನ್ ಆಗಿದ್ದು, ಬಿಗ್ ಡೇಟಾ ವಿಶ್ಲೇಷಣೆಗೆ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "chatbot",
+    "patterns": {
+      "en": [
+        "What is Chatbot?",
+        "Define Chatbot",
+        "Explain chatbot"
+      ],
+      "hi": [
+        "चैटबॉट क्या है?",
+        "चैटबॉट की परिभाषा बताइए",
+        "चैटबॉट समझाइए"
+      ],
+      "kn": [
+        "ಚಾಟ್‌ಬಾಟ್ ಎಂದರೇನು?",
+        "ಚಾಟ್‌ಬಾಟ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಚಾಟ್‌ಬಾಟ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A chatbot is a software application that can communicate with users using text or voice."
+      ],
+      "hi": [
+        "चैटबॉट एक सॉफ्टवेयर एप्लिकेशन है, जो टेक्स्ट या आवाज़ के माध्यम से उपयोगकर्ताओं से संवाद कर सकता है।"
+      ],
+      "kn": [
+        "ಚಾಟ್‌ಬಾಟ್ ಒಂದು ಸಾಫ್ಟ್‌ವೇರ್ ಅಪ್ಲಿಕೇಶನ್ ಆಗಿದ್ದು, ಇದು ಪಠ್ಯ ಅಥವಾ ಧ್ವನಿಯ ಮೂಲಕ ಬಳಕೆದಾರರೊಂದಿಗೆ ಸಂವಹನ ಮಾಡುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "nlp",
+    "patterns": {
+      "en": [
+        "What is NLP?",
+        "Define Natural Language Processing",
+        "Explain NLP"
+      ],
+      "hi": [
+        "NLP क्या है?",
+        "Natural Language Processing की परिभाषा बताइए",
+        "NLP समझाइए"
+      ],
+      "kn": [
+        "NLP ಎಂದರೇನು?",
+        "Natural Language Processing ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "NLP ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Natural Language Processing is a branch of AI that helps computers understand human language."
+      ],
+      "hi": [
+        "Natural Language Processing कृत्रिम बुद्धिमत्ता की एक शाखा है, जो कंप्यूटर को मानव भाषा समझने में मदद करती है।"
+      ],
+      "kn": [
+        "Natural Language Processing ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆಯ ಒಂದು ಶಾಖೆಯಾಗಿದ್ದು, ಕಂಪ್ಯೂಟರ್‌ಗಳಿಗೆ ಮಾನವ ಭಾಷೆಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "computer_graphics",
+    "patterns": {
+      "en": [
+        "What is Computer Graphics?",
+        "Define Computer Graphics",
+        "Explain computer graphics"
+      ],
+      "hi": [
+        "कंप्यूटर ग्राफिक्स क्या है?",
+        "कंप्यूटर ग्राफिक्स की परिभाषा बताइए",
+        "कंप्यूटर ग्राफिक्स समझाइए"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ಗ್ರಾಫಿಕ್ಸ್ ಎಂದರೇನು?",
+        "ಕಂಪ್ಯೂಟರ್ ಗ್ರಾಫಿಕ್ಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಕಂಪ್ಯೂಟರ್ ಗ್ರಾಫಿಕ್ಸ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Computer Graphics is the creation and manipulation of visual content using computers."
+      ],
+      "hi": [
+        "कंप्यूटर ग्राफिक्स कंप्यूटर के माध्यम से दृश्य सामग्री बनाने और संशोधित करने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ಗ್ರಾಫಿಕ್ಸ್ ಕಂಪ್ಯೂಟರ್ ಬಳಸಿ ದೃಶ್ಯ ವಿಷಯವನ್ನು ಸೃಷ್ಟಿಸುವ ಮತ್ತು ಪರಿವರ್ತಿಸುವ ಪ್ರಕ್ರಿಯೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "data_mining",
+    "patterns": {
+      "en": [
+        "What is Data Mining?",
+        "Define Data Mining",
+        "Explain Data Mining"
+      ],
+      "hi": [
+        "डेटा माइनिंग क्या है?",
+        "डेटा माइनिंग की परिभाषा बताइए",
+        "डेटा माइनिंग समझाइए"
+      ],
+      "kn": [
+        "ಡೇಟಾ ಮೈನಿಂಗ್ ಎಂದರೇನು?",
+        "ಡೇಟಾ ಮೈನಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಡೇಟಾ ಮೈನಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Data Mining is the process of discovering patterns and useful information from large datasets."
+      ],
+      "hi": [
+        "डेटा माइनिंग बड़े डेटा सेट से उपयोगी जानकारी और पैटर्न खोजने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಡೇಟಾ ಮೈನಿಂಗ್ ದೊಡ್ಡ ಡೇಟಾ ಸೆಟ್‌ಗಳಿಂದ ಉಪಯುಕ್ತ ಮಾಹಿತಿಯನ್ನು ಮತ್ತು ಮಾದರಿಗಳನ್ನು ಕಂಡುಹಿಡಿಯುವ ಪ್ರಕ್ರಿಯೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "data_warehouse",
+    "patterns": {
+      "en": [
+        "What is Data Warehouse?",
+        "Define Data Warehouse",
+        "Explain Data Warehouse"
+      ],
+      "hi": [
+        "डेटा वेयरहाउस क्या है?",
+        "डेटा वेयरहाउस की परिभाषा बताइए",
+        "डेटा वेयरहाउस समझाइए"
+      ],
+      "kn": [
+        "ಡೇಟಾ ವೇರ್‌ಹೌಸ್ ಎಂದರೇನು?",
+        "ಡೇಟಾ ವೇರ್‌ಹೌಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಡೇಟಾ ವೇರ್‌ಹೌಸ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A data warehouse is a centralized repository used for storing integrated data from multiple sources."
+      ],
+      "hi": [
+        "डेटा वेयरहाउस एक केंद्रीकृत संग्रह है, जिसका उपयोग विभिन्न स्रोतों से डेटा संग्रहीत करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ಡೇಟಾ ವೇರ್‌ಹೌಸ್ ವಿವಿಧ ಮೂಲಗಳಿಂದ ಸಂಗ್ರಹಿಸಲಾದ ಡೇಟಾವನ್ನು ಉಳಿಸುವ ಕೇಂದ್ರಿತ ಸಂಗ್ರಹಣೆಯಾಗಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "computer_architecture",
+    "patterns": {
+      "en": [
+        "What is Computer Architecture?",
+        "Define Computer Architecture",
+        "Explain computer architecture"
+      ],
+      "hi": [
+        "कंप्यूटर आर्किटेक्चर क्या है?",
+        "कंप्यूटर आर्किटेक्चर की परिभाषा बताइए",
+        "कंप्यूटर आर्किटेक्चर समझाइए"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಎಂದರೇನು?",
+        "ಕಂಪ್ಯೂಟರ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಕಂಪ್ಯೂಟರ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Computer Architecture is the design and organization of computer system components."
+      ],
+      "hi": [
+        "कंप्यूटर आर्किटेक्चर कंप्यूटर सिस्टम के घटकों की संरचना और संगठन है।"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ಆರ್ಕಿಟೆಕ್ಚರ್ ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಯ ಘಟಕಗಳ ವಿನ್ಯಾಸ ಮತ್ತು ಸಂಘಟನೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "microprocessor",
+    "patterns": {
+      "en": [
+        "What is Microprocessor?",
+        "Define Microprocessor",
+        "Explain Microprocessor"
+      ],
+      "hi": [
+        "माइक्रोप्रोसेसर क्या है?",
+        "माइक्रोप्रोसेसर की परिभाषा बताइए",
+        "माइक्रोप्रोसेसर समझाइए"
+      ],
+      "kn": [
+        "ಮೈಕ್ರೋಪ್ರೊಸೆಸರ್ ಎಂದರೇನು?",
+        "ಮೈಕ್ರೋಪ್ರೊಸೆಸರ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಮೈಕ್ರೋಪ್ರೊಸೆಸರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A microprocessor is an integrated circuit that performs the functions of a CPU."
+      ],
+      "hi": [
+        "माइक्रोप्रोसेसर एक इंटीग्रेटेड सर्किट है, जो CPU के कार्य करता है।"
+      ],
+      "kn": [
+        "ಮೈಕ್ರೋಪ್ರೊಸೆಸರ್ CPU ಕಾರ್ಯಗಳನ್ನು ನಿರ್ವಹಿಸುವ ಇಂಟಿಗ್ರೇಟೆಡ್ ಸರ್ಕ್ಯೂಟ್ ಆಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "embedded_system",
+    "patterns": {
+      "en": [
+        "What is Embedded System?",
+        "Define Embedded System",
+        "Explain Embedded System"
+      ],
+      "hi": [
+        "एम्बेडेड सिस्टम क्या है?",
+        "एम्बेडेड सिस्टम की परिभाषा बताइए",
+        "एम्बेडेड सिस्टम समझाइए"
+      ],
+      "kn": [
+        "ಎಂಬೆಡೆಡ್ ಸಿಸ್ಟಮ್ ಎಂದರೇನು?",
+        "ಎಂಬೆಡೆಡ್ ಸಿಸ್ಟಮ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಎಂಬೆಡೆಡ್ ಸಿಸ್ಟಮ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "An embedded system is a specialized computer system designed for specific tasks."
+      ],
+      "hi": [
+        "एम्बेडेड सिस्टम एक विशेष कंप्यूटर प्रणाली है, जिसे विशेष कार्यों के लिए डिज़ाइन किया जाता है।"
+      ],
+      "kn": [
+        "ಎಂಬೆಡೆಡ್ ಸಿಸ್ಟಮ್ ನಿರ್ದಿಷ್ಟ ಕಾರ್ಯಗಳಿಗೆ ವಿನ್ಯಾಸಗೊಳಿಸಲಾದ ವಿಶೇಷ ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "quantum_computing",
+    "patterns": {
+      "en": [
+        "What is Quantum Computing?",
+        "Define Quantum Computing",
+        "Explain Quantum Computing"
+      ],
+      "hi": [
+        "क्वांटम कंप्यूटिंग क्या है?",
+        "क्वांटम कंप्यूटिंग की परिभाषा बताइए",
+        "क्वांटम कंप्यूटिंग समझाइए"
+      ],
+      "kn": [
+        "ಕ್ವಾಂಟಮ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಎಂದರೇನು?",
+        "ಕ್ವಾಂಟಮ್ ಕಂಪ್ಯೂಟಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಕ್ವಾಂಟಮ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Quantum Computing uses quantum mechanics principles to perform complex computations."
+      ],
+      "hi": [
+        "क्वांटम कंप्यूटिंग जटिल गणनाओं के लिए क्वांटम यांत्रिकी के सिद्धांतों का उपयोग करती है।"
+      ],
+      "kn": [
+        "ಕ್ವಾಂಟಮ್ ಕಂಪ್ಯೂಟಿಂಗ್ ಸಂಕೀರ್ಣ ಗಣನೆಗಳಿಗೆ ಕ್ವಾಂಟಮ್ ಮೆಕಾನಿಕ್ಸ್ ತತ್ವಗಳನ್ನು ಬಳಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "bioinformatics",
+    "patterns": {
+      "en": [
+        "What is Bioinformatics?",
+        "Define Bioinformatics",
+        "Explain Bioinformatics"
+      ],
+      "hi": [
+        "बायोइन्फॉर्मेटिक्स क्या है?",
+        "बायोइन्फॉर्मेटिक्स की परिभाषा बताइए",
+        "बायोइन्फॉर्मेटिक्स समझाइए"
+      ],
+      "kn": [
+        "ಬಯೋಇನ್ಫಾರ್ಮ್ಯಾಟಿಕ್ಸ್ ಎಂದರೇನು?",
+        "ಬಯೋಇನ್ಫಾರ್ಮ್ಯಾಟಿಕ್ಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಬಯೋಇನ್ಫಾರ್ಮ್ಯಾಟಿಕ್ಸ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Bioinformatics is the application of computer technology to biological data analysis."
+      ],
+      "hi": [
+        "बायोइन्फॉर्मेटिक्स जैविक डेटा विश्लेषण में कंप्यूटर तकनीक का उपयोग है।"
+      ],
+      "kn": [
+        "ಬಯೋಇನ್ಫಾರ್ಮ್ಯಾಟಿಕ್ಸ್ ಜೈವಿಕ ಡೇಟಾ ವಿಶ್ಲೇಷಣೆಗೆ ಕಂಪ್ಯೂಟರ್ ತಂತ್ರಜ್ಞಾನವನ್ನು ಬಳಸುವ ಕ್ಷೇತ್ರವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "software_testing",
+    "patterns": {
+      "en": [
+        "What is Software Testing?",
+        "Define Software Testing",
+        "Explain software testing"
+      ],
+      "hi": [
+        "सॉफ्टवेयर टेस्टिंग क्या है?",
+        "सॉफ्टवेयर टेस्टिंग की परिभाषा बताइए",
+        "सॉफ्टवेयर टेस्टिंग समझाइए"
+      ],
+      "kn": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಟೆಸ್ಟಿಂಗ್ ಎಂದರೇನು?",
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಟೆಸ್ಟಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಟೆಸ್ಟಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Software testing is the process of checking software for errors and ensuring it works correctly."
+      ],
+      "hi": [
+        "सॉफ्टवेयर टेस्टिंग सॉफ्टवेयर में त्रुटियों की जाँच करने और उसके सही कार्य करने को सुनिश्चित करने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಟೆಸ್ಟಿಂಗ್ ಸಾಫ್ಟ್‌ವೇರ್ ದೋಷಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಸರಿಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವುದನ್ನು ಖಚಿತಪಡಿಸುವ ಪ್ರಕ್ರಿಯೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "manual_testing",
+    "patterns": {
+      "en": [
+        "What is Manual Testing?",
+        "Define Manual Testing",
+        "Explain manual testing"
+      ],
+      "hi": [
+        "मैनुअल टेस्टिंग क्या है?",
+        "मैनुअल टेस्टिंग की परिभाषा बताइए",
+        "मैनुअल टेस्टिंग समझाइए"
+      ],
+      "kn": [
+        "ಮ್ಯಾನುಯಲ್ ಟೆಸ್ಟಿಂಗ್ ಎಂದರೇನು?",
+        "ಮ್ಯಾನುಯಲ್ ಟೆಸ್ಟಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಮ್ಯಾನುಯಲ್ ಟೆಸ್ಟಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Manual testing is a type of software testing where test cases are executed manually without automation tools."
+      ],
+      "hi": [
+        "मैनुअल टेस्टिंग एक प्रकार की सॉफ्टवेयर टेस्टिंग है, जिसमें टेस्ट केस बिना ऑटोमेशन टूल के मैन्युअली चलाए जाते हैं।"
+      ],
+      "kn": [
+        "ಮ್ಯಾನುಯಲ್ ಟೆಸ್ಟಿಂಗ್ ಒಂದು ಸಾಫ್ಟ್‌ವೇರ್ ಪರೀಕ್ಷಾ ವಿಧಾನವಾಗಿದ್ದು, ಟೆಸ್ಟ್ ಕೇಸ್‌ಗಳನ್ನು ಆಟೊಮೇಶನ್ ಟೂಲ್ ಇಲ್ಲದೆ ಕೈಯಾರೆ ನಿರ್ವಹಿಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "automation_testing",
+    "patterns": {
+      "en": [
+        "What is Automation Testing?",
+        "Define Automation Testing",
+        "Explain automation testing"
+      ],
+      "hi": [
+        "ऑटोमेशन टेस्टिंग क्या है?",
+        "ऑटोमेशन टेस्टिंग की परिभाषा बताइए",
+        "ऑटोमेशन टेस्टिंग समझाइए"
+      ],
+      "kn": [
+        "ಆಟೊಮೇಶನ್ ಟೆಸ್ಟಿಂಗ್ ಎಂದರೇನು?",
+        "ಆಟೊಮೇಶನ್ ಟೆಸ್ಟಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಆಟೊಮೇಶನ್ ಟೆಸ್ಟಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Automation testing uses software tools to automatically execute test cases."
+      ],
+      "hi": [
+        "ऑटोमेशन टेस्टिंग में टेस्ट केस को स्वचालित रूप से चलाने के लिए सॉफ्टवेयर टूल का उपयोग किया जाता है।"
+      ],
+      "kn": [
+        "ಆಟೊಮೇಶನ್ ಟೆಸ್ಟಿಂಗ್‌ನಲ್ಲಿ ಟೆಸ್ಟ್ ಕೇಸ್‌ಗಳನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ನಿರ್ವಹಿಸಲು ಸಾಫ್ಟ್‌ವೇರ್ ಉಪಕರಣಗಳನ್ನು ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "selenium",
+    "patterns": {
+      "en": [
+        "What is Selenium?",
+        "Define Selenium",
+        "Explain Selenium"
+      ],
+      "hi": [
+        "Selenium क्या है?",
+        "Selenium की परिभाषा बताइए",
+        "Selenium समझाइए"
+      ],
+      "kn": [
+        "Selenium ಎಂದರೇನು?",
+        "Selenium ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Selenium ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Selenium is an automation testing tool used for testing web applications."
+      ],
+      "hi": [
+        "Selenium एक ऑटोमेशन टेस्टिंग टूल है, जिसका उपयोग वेब एप्लिकेशन टेस्टिंग के लिए किया जाता है।"
+      ],
+      "kn": [
+        "Selenium ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್ ಪರೀಕ್ಷೆಗೆ ಬಳಸುವ ಆಟೊಮೇಶನ್ ಟೆಸ್ಟಿಂಗ್ ಸಾಧನವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "computer_memory",
+    "patterns": {
+      "en": [
+        "What is Computer Memory?",
+        "Define Computer Memory",
+        "Explain memory"
+      ],
+      "hi": [
+        "कंप्यूटर मेमोरी क्या है?",
+        "कंप्यूटर मेमोरी की परिभाषा बताइए",
+        "मेमोरी समझाइए"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ಮೆಮೊರಿ ಎಂದರೇನು?",
+        "ಕಂಪ್ಯೂಟರ್ ಮೆಮೊರಿ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಮೆಮೊರಿಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Computer memory is the storage space where data and instructions are stored."
+      ],
+      "hi": [
+        "कंप्यूटर मेमोरी वह संग्रहण स्थान है, जहाँ डेटा और निर्देश संग्रहीत किए जाते हैं।"
+      ],
+      "kn": [
+        "ಕಂಪ್ಯೂಟರ್ ಮೆಮೊರಿ ಡೇಟಾ ಮತ್ತು ಸೂಚನೆಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ ಸಂಗ್ರಹಣಾ ಸ್ಥಳವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "ram",
+    "patterns": {
+      "en": [
+        "What is RAM?",
+        "Define RAM",
+        "Explain RAM"
+      ],
+      "hi": [
+        "RAM क्या है?",
+        "RAM की परिभाषा बताइए",
+        "RAM समझाइए"
+      ],
+      "kn": [
+        "RAM ಎಂದರೇನು?",
+        "RAM ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "RAM ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "RAM is temporary memory used by a computer to store data currently in use."
+      ],
+      "hi": [
+        "RAM अस्थायी मेमोरी है, जिसका उपयोग कंप्यूटर वर्तमान में उपयोग किए जा रहे डेटा को संग्रहित करने के लिए करता है।"
+      ],
+      "kn": [
+        "RAM ಕಂಪ್ಯೂಟರ್ ಪ್ರಸ್ತುತ ಬಳಸುತ್ತಿರುವ ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸುವ ತಾತ್ಕಾಲಿಕ ಮೆಮೊರಿಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "rom",
+    "patterns": {
+      "en": [
+        "What is ROM?",
+        "Define ROM",
+        "Explain ROM"
+      ],
+      "hi": [
+        "ROM क्या है?",
+        "ROM की परिभाषा बताइए",
+        "ROM समझाइए"
+      ],
+      "kn": [
+        "ROM ಎಂದರೇನು?",
+        "ROM ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ROM ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "ROM is permanent memory that stores important instructions for the computer."
+      ],
+      "hi": [
+        "ROM स्थायी मेमोरी है, जो कंप्यूटर के महत्वपूर्ण निर्देशों को संग्रहित करती है।"
+      ],
+      "kn": [
+        "ROM ಕಂಪ್ಯೂಟರ್‌ನ ಪ್ರಮುಖ ಸೂಚನೆಗಳನ್ನು ಸಂಗ್ರಹಿಸುವ ಶಾಶ್ವತ ಮೆಮೊರಿಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "cache_memory",
+    "patterns": {
+      "en": [
+        "What is Cache Memory?",
+        "Define Cache Memory",
+        "Explain cache memory"
+      ],
+      "hi": [
+        "कैश मेमोरी क्या है?",
+        "कैश मेमोरी की परिभाषा बताइए",
+        "कैश मेमोरी समझाइए"
+      ],
+      "kn": [
+        "ಕ್ಯಾಶ್ ಮೆಮೊರಿ ಎಂದರೇನು?",
+        "ಕ್ಯಾಶ್ ಮೆಮೊರಿ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಕ್ಯಾಶ್ ಮೆಮೊರಿಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Cache memory is a small high-speed memory used to improve computer performance."
+      ],
+      "hi": [
+        "कैश मेमोरी एक छोटी और तेज़ मेमोरी है, जो कंप्यूटर के प्रदर्शन को बेहतर बनाती है।"
+      ],
+      "kn": [
+        "ಕ್ಯಾಶ್ ಮೆಮೊರಿ ಕಂಪ್ಯೂಟರ್ ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಹೆಚ್ಚಿಸುವ ಸಣ್ಣ ವೇಗವಾದ ಮೆಮೊರಿಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "virtual_machine",
+    "patterns": {
+      "en": [
+        "What is Virtual Machine?",
+        "Define Virtual Machine",
+        "Explain VM"
+      ],
+      "hi": [
+        "वर्चुअल मशीन क्या है?",
+        "वर्चुअल मशीन की परिभाषा बताइए",
+        "VM समझाइए"
+      ],
+      "kn": [
+        "ವರ್ಚುವಲ್ ಮೆಷಿನ್ ಎಂದರೇನು?",
+        "ವರ್ಚುವಲ್ ಮೆಷಿನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "VM ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A virtual machine is a software-based computer system that runs like a physical computer."
+      ],
+      "hi": [
+        "वर्चुअल मशीन एक सॉफ्टवेयर आधारित कंप्यूटर प्रणाली है, जो वास्तविक कंप्यूटर की तरह कार्य करती है।"
+      ],
+      "kn": [
+        "ವರ್ಚುವಲ್ ಮೆಷಿನ್ ಸಾಫ್ಟ್‌ವೇರ್ ಆಧಾರಿತ ಕಂಪ್ಯೂಟರ್ ವ್ಯವಸ್ಥೆಯಾಗಿದ್ದು, ಇದು ನೈಜ ಕಂಪ್ಯೂಟರ್‌ನಂತೆ ಕಾರ್ಯನಿರ್ವಹಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "vpn",
+    "patterns": {
+      "en": [
+        "What is VPN?",
+        "Define VPN",
+        "Explain Virtual Private Network"
+      ],
+      "hi": [
+        "VPN क्या है?",
+        "VPN की परिभाषा बताइए",
+        "Virtual Private Network समझाइए"
+      ],
+      "kn": [
+        "VPN ಎಂದರೇನು?",
+        "VPN ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Virtual Private Network ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "VPN is a secure network connection used to protect internet privacy and data."
+      ],
+      "hi": [
+        "VPN एक सुरक्षित नेटवर्क कनेक्शन है, जिसका उपयोग इंटरनेट गोपनीयता और डेटा सुरक्षा के लिए किया जाता है।"
+      ],
+      "kn": [
+        "VPN ಇಂಟರ್ನೆಟ್ ಗೌಪ್ಯತೆ ಮತ್ತು ಡೇಟಾ ರಕ್ಷಣೆಗೆ ಬಳಸುವ ಸುರಕ್ಷಿತ ನೆಟ್ವರ್ಕ್ ಸಂಪರ್ಕವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "erp",
+    "patterns": {
+      "en": [
+        "What is ERP?",
+        "Define ERP",
+        "Explain Enterprise Resource Planning"
+      ],
+      "hi": [
+        "ERP क्या है?",
+        "ERP की परिभाषा बताइए",
+        "Enterprise Resource Planning समझाइए"
+      ],
+      "kn": [
+        "ERP ಎಂದರೇನು?",
+        "ERP ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Enterprise Resource Planning ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "ERP is software used to manage and integrate important business processes."
+      ],
+      "hi": [
+        "ERP एक सॉफ्टवेयर है, जिसका उपयोग व्यवसाय की महत्वपूर्ण प्रक्रियाओं को प्रबंधित और एकीकृत करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "ERP ಪ್ರಮುಖ ವ್ಯವಹಾರ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಮತ್ತು ಏಕೀಕರಿಸಲು ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "crm",
+    "patterns": {
+      "en": [
+        "What is CRM?",
+        "Define CRM",
+        "Explain Customer Relationship Management"
+      ],
+      "hi": [
+        "CRM क्या है?",
+        "CRM की परिभाषा बताइए",
+        "Customer Relationship Management समझाइए"
+      ],
+      "kn": [
+        "CRM ಎಂದರೇನು?",
+        "CRM ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Customer Relationship Management ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "CRM is a system used to manage customer interactions and relationships."
+      ],
+      "hi": [
+        "CRM एक प्रणाली है, जिसका उपयोग ग्राहकों के साथ संबंध और संवाद प्रबंधित करने के लिए किया जाता है।"
+      ],
+      "kn": [
+        "CRM ಗ್ರಾಹಕರೊಂದಿಗೆ ಸಂಬಂಧ ಮತ್ತು ಸಂವಹನವನ್ನು ನಿರ್ವಹಿಸಲು ಬಳಸುವ ವ್ಯವಸ್ಥೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "ecommerce",
+    "patterns": {
+      "en": [
+        "What is E-commerce?",
+        "Define E-commerce",
+        "Explain online shopping system"
+      ],
+      "hi": [
+        "ई-कॉमर्स क्या है?",
+        "ई-कॉमर्स की परिभाषा बताइए",
+        "ऑनलाइन शॉपिंग सिस्टम समझाइए"
+      ],
+      "kn": [
+        "ಇ-ಕಾಮರ್ಸ್ ಎಂದರೇನು?",
+        "ಇ-ಕಾಮರ್ಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಆನ್‌ಲೈನ್ ಶಾಪಿಂಗ್ ವ್ಯವಸ್ಥೆಯನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "E-commerce is the buying and selling of products and services through the internet."
+      ],
+      "hi": [
+        "ई-कॉमर्स इंटरनेट के माध्यम से उत्पादों और सेवाओं की खरीद और बिक्री है।"
+      ],
+      "kn": [
+        "ಇ-ಕಾಮರ್ಸ್ ಇಂಟರ್ನೆಟ್ ಮೂಲಕ ಉತ್ಪನ್ನ ಮತ್ತು ಸೇವೆಗಳ ಖರೀದಿ ಮತ್ತು ಮಾರಾಟವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "responsive_web_design",
+    "patterns": {
+      "en": [
+        "What is Responsive Web Design?",
+        "Define Responsive Design",
+        "Explain responsive website"
+      ],
+      "hi": [
+        "रिस्पॉन्सिव वेब डिज़ाइन क्या है?",
+        "रिस्पॉन्सिव डिज़ाइन की परिभाषा बताइए",
+        "रिस्पॉन्सिव वेबसाइट समझाइए"
+      ],
+      "kn": [
+        "ರೆಸ್ಪಾನ್ಸಿವ್ ವೆಬ್ ಡಿಸೈನ್ ಎಂದರೇನು?",
+        "ರೆಸ್ಪಾನ್ಸಿವ್ ಡಿಸೈನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ರೆಸ್ಪಾನ್ಸಿವ್ ವೆಬ್‌ಸೈಟ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Responsive Web Design is a design approach that makes websites work properly on all devices."
+      ],
+      "hi": [
+        "रिस्पॉन्सिव वेब डिज़ाइन ऐसी डिज़ाइन तकनीक है, जिससे वेबसाइट सभी डिवाइस पर सही दिखाई देती है।"
+      ],
+      "kn": [
+        "ರೆಸ್ಪಾನ್ಸಿವ್ ವೆಬ್ ಡಿಸೈನ್ ಎಲ್ಲಾ ಸಾಧನಗಳಲ್ಲಿ ಸರಿಯಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ವೆಬ್‌ಸೈಟ್ ವಿನ್ಯಾಸ ವಿಧಾನವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "progressive_web_app",
+    "patterns": {
+      "en": [
+        "What is Progressive Web App?",
+        "Define PWA",
+        "Explain Progressive Web Application"
+      ],
+      "hi": [
+        "PWA क्या है?",
+        "PWA की परिभाषा बताइए",
+        "Progressive Web App समझाइए"
+      ],
+      "kn": [
+        "PWA ಎಂದರೇನು?",
+        "PWA ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "Progressive Web App ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A Progressive Web App is a web application that provides an app-like experience."
+      ],
+      "hi": [
+        "Progressive Web App एक वेब एप्लिकेशन है, जो मोबाइल ऐप जैसा अनुभव प्रदान करता है।"
+      ],
+      "kn": [
+        "Progressive Web App ಮೊಬೈಲ್ ಅಪ್ಲಿಕೇಶನ್‌ನಂತಹ ಅನುಭವ ನೀಡುವ ವೆಬ್ ಅಪ್ಲಿಕೇಶನ್ ಆಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "software_maintenance",
+    "patterns": {
+      "en": [
+        "What is Software Maintenance?",
+        "Define Software Maintenance",
+        "Explain software maintenance"
+      ],
+      "hi": [
+        "सॉफ्टवेयर मेंटेनेंस क्या है?",
+        "सॉफ्टवेयर मेंटेनेंस की परिभाषा बताइए",
+        "सॉफ्टवेयर मेंटेनेंस समझाइए"
+      ],
+      "kn": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಮೆಂಟಿನನ್ಸ್ ಎಂದರೇನು?",
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಮೆಂಟಿನನ್ಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಮೆಂಟಿನನ್ಸ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Software maintenance is the process of updating and improving software after deployment."
+      ],
+      "hi": [
+        "सॉफ्टवेयर मेंटेनेंस सॉफ्टवेयर को तैनात करने के बाद उसे अपडेट और सुधारने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಮೆಂಟಿನನ್ಸ್ ನಿಯೋಜನೆಯ ನಂತರ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ನವೀಕರಿಸುವ ಮತ್ತು ಸುಧಾರಿಸುವ ಪ್ರಕ್ರಿಯೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "open_source_software",
+    "patterns": {
+      "en": [
+        "What is Open Source Software?",
+        "Define OSS",
+        "Explain open source software"
+      ],
+      "hi": [
+        "ओपन सोर्स सॉफ्टवेयर क्या है?",
+        "OSS की परिभाषा बताइए",
+        "ओपन सोर्स सॉफ्टवेयर समझाइए"
+      ],
+      "kn": [
+        "ಓಪನ್ ಸೋರ್ಸ್ ಸಾಫ್ಟ್‌ವೇರ್ ಎಂದರೇನು?",
+        "OSS ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಓಪನ್ ಸೋರ್ಸ್ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Open source software is software whose source code is freely available to the public."
+      ],
+      "hi": [
+        "ओपन सोर्स सॉफ्टवेयर वह सॉफ्टवेयर है, जिसका सोर्स कोड सार्वजनिक रूप से उपलब्ध होता है।"
+      ],
+      "kn": [
+        "ಓಪನ್ ಸೋರ್ಸ್ ಸಾಫ್ಟ್‌ವೇರ್ ಸಾರ್ವಜನಿಕರಿಗೆ ಉಚಿತವಾಗಿ ಲಭ್ಯವಿರುವ ಮೂಲ ಕೋಡ್ ಹೊಂದಿರುವ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "proprietary_software",
+    "patterns": {
+      "en": [
+        "What is Proprietary Software?",
+        "Define Proprietary Software",
+        "Explain proprietary software"
+      ],
+      "hi": [
+        "प्रोप्राइटरी सॉफ्टवेयर क्या है?",
+        "प्रोप्राइटरी सॉफ्टवेयर की परिभाषा बताइए",
+        "प्रोप्राइटरी सॉफ्टवेयर समझाइए"
+      ],
+      "kn": [
+        "ಪ್ರೊಪ್ರೈಟರಿ ಸಾಫ್ಟ್‌ವೇರ್ ಎಂದರೇನು?",
+        "ಪ್ರೊಪ್ರೈಟರಿ ಸಾಫ್ಟ್‌ವೇರ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಪ್ರೊಪ್ರೈಟರಿ ಸಾಫ್ಟ್‌ವೇರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Proprietary software is software owned by an individual or company with restricted usage rights."
+      ],
+      "hi": [
+        "प्रोप्राइटरी सॉफ्टवेयर ऐसा सॉफ्टवेयर है, जिसका स्वामित्व किसी व्यक्ति या कंपनी के पास होता है और उसके उपयोग पर प्रतिबंध होते हैं।"
+      ],
+      "kn": [
+        "ಪ್ರೊಪ್ರೈಟರಿ ಸಾಫ್ಟ್‌ವೇರ್ ಒಂದು ವ್ಯಕ್ತಿ ಅಥವಾ ಕಂಪನಿಯ ಸ್ವಾಮ್ಯದ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದ್ದು, ಇದರ ಬಳಕೆಗೆ ನಿರ್ಬಂಧಗಳಿರುತ್ತವೆ."
+      ]
+    }
+  },
+  {
+    "tag": "multimedia",
+    "patterns": {
+      "en": [
+        "What is Multimedia?",
+        "Define Multimedia",
+        "Explain multimedia"
+      ],
+      "hi": [
+        "मल्टीमीडिया क्या है?",
+        "मल्टीमीडिया की परिभाषा बताइए",
+        "मल्टीमीडिया समझाइए"
+      ],
+      "kn": [
+        "ಮಲ್ಟಿಮೀಡಿಯಾ ಎಂದರೇನು?",
+        "ಮಲ್ಟಿಮೀಡಿಯಾ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಮಲ್ಟಿಮೀಡಿಯಾವನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Multimedia is the integration of text, audio, video, graphics, and animation."
+      ],
+      "hi": [
+        "मल्टीमीडिया टेक्स्ट, ऑडियो, वीडियो, ग्राफिक्स और एनीमेशन का संयोजन है।"
+      ],
+      "kn": [
+        "ಮಲ್ಟಿಮೀಡಿಯಾ ಪಠ್ಯ, ಧ್ವನಿ, ವೀಡಿಯೋ, ಗ್ರಾಫಿಕ್ಸ್ ಮತ್ತು ಅನಿಮೇಶನ್‌ಗಳ ಸಂಯೋಜನೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "animation",
+    "patterns": {
+      "en": [
+        "What is Animation?",
+        "Define Animation",
+        "Explain animation"
+      ],
+      "hi": [
+        "एनीमेशन क्या है?",
+        "एनीमेशन की परिभाषा बताइए",
+        "एनीमेशन समझाइए"
+      ],
+      "kn": [
+        "ಅನಿಮೇಶನ್ ಎಂದರೇನು?",
+        "ಅನಿಮೇಶನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಅನಿಮೇಶನ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Animation is the technique of creating moving images using drawings or computer graphics."
+      ],
+      "hi": [
+        "एनीमेशन चित्रों या कंप्यूटर ग्राफिक्स के माध्यम से चलती हुई छवियाँ बनाने की तकनीक है।"
+      ],
+      "kn": [
+        "ಅನಿಮೇಶನ್ ಚಿತ್ರಗಳು ಅಥವಾ ಕಂಪ್ಯೂಟರ್ ಗ್ರಾಫಿಕ್ಸ್ ಬಳಸಿ ಚಲಿಸುವ ದೃಶ್ಯಗಳನ್ನು ಸೃಷ್ಟಿಸುವ ತಂತ್ರವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "compiler",
+    "patterns": {
+      "en": [
+        "What is Compiler?",
+        "Define Compiler",
+        "Explain compiler"
+      ],
+      "hi": [
+        "कंपाइलर क्या है?",
+        "कंपाइलर की परिभाषा बताइए",
+        "कंपाइलर समझाइए"
+      ],
+      "kn": [
+        "ಕಂಪೈಲರ್ ಎಂದರೇನು?",
+        "ಕಂಪೈಲರ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಕಂಪೈಲರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "A compiler is a program that converts high-level language into machine language."
+      ],
+      "hi": [
+        "कंपाइलर एक प्रोग्राम है, जो उच्च स्तरीय भाषा को मशीन भाषा में परिवर्तित करता है।"
+      ],
+      "kn": [
+        "ಕಂಪೈಲರ್ ಒಂದು ಪ್ರೋಗ್ರಾಂ ಆಗಿದ್ದು, ಇದು ಹೈ ಲೆವೆಲ್ ಭಾಷೆಯನ್ನು ಯಂತ್ರ ಭಾಷೆಗೆ ಪರಿವರ್ತಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "interpreter",
+    "patterns": {
+      "en": [
+        "What is Interpreter?",
+        "Define Interpreter",
+        "Explain interpreter"
+      ],
+      "hi": [
+        "इंटरप्रेटर क्या है?",
+        "इंटरप्रेटर की परिभाषा बताइए",
+        "इंटरप्रेटर समझाइए"
+      ],
+      "kn": [
+        "ಇಂಟರ್‌ಪ್ರಿಟರ್ ಎಂದರೇನು?",
+        "ಇಂಟರ್‌ಪ್ರಿಟರ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಇಂಟರ್‌ಪ್ರಿಟರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "An interpreter translates and executes source code line by line."
+      ],
+      "hi": [
+        "इंटरप्रेटर सोर्स कोड को लाइन दर लाइन अनुवाद और निष्पादित करता है।"
+      ],
+      "kn": [
+        "ಇಂಟರ್‌ಪ್ರಿಟರ್ ಸೋರ್ಸ್ ಕೋಡ್ ಅನ್ನು ಸಾಲು ಸಾಲಾಗಿ ಅನುವಾದಿಸಿ ಕಾರ್ಯಗತಗೊಳಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "assembler",
+    "patterns": {
+      "en": [
+        "What is Assembler?",
+        "Define Assembler",
+        "Explain assembler"
+      ],
+      "hi": [
+        "असेंबलर क्या है?",
+        "असेंबलर की परिभाषा बताइए",
+        "असेंबलर समझाइए"
+      ],
+      "kn": [
+        "ಅಸೆಂಬ್ಲರ್ ಎಂದರೇನು?",
+        "ಅಸೆಂಬ್ಲರ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಅಸೆಂಬ್ಲರ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "An assembler converts assembly language into machine code."
+      ],
+      "hi": [
+        "असेंबलर असेंबली भाषा को मशीन कोड में परिवर्तित करता है।"
+      ],
+      "kn": [
+        "ಅಸೆಂಬ್ಲರ್ ಅಸೆಂಬ್ಲಿ ಭಾಷೆಯನ್ನು ಯಂತ್ರ ಕೋಡಿಗೆ ಪರಿವರ್ತಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "oop",
+    "patterns": {
+      "en": [
+        "What is OOP?",
+        "Define Object Oriented Programming",
+        "Explain OOP"
+      ],
+      "hi": [
+        "OOP क्या है?",
+        "Object Oriented Programming की परिभाषा बताइए",
+        "OOP समझाइए"
+      ],
+      "kn": [
+        "OOP ಎಂದರೇನು?",
+        "Object Oriented Programming ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "OOP ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Object Oriented Programming is a programming paradigm based on objects and classes."
+      ],
+      "hi": [
+        "ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग एक प्रोग्रामिंग पद्धति है, जो ऑब्जेक्ट और क्लास पर आधारित होती है।"
+      ],
+      "kn": [
+        "ಆಬ್ಜೆಕ್ಟ್ ಓರಿಯೆಂಟೆಡ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಆಬ್ಜೆಕ್ಟ್ ಮತ್ತು ಕ್ಲಾಸ್ ಆಧಾರಿತ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ವಿಧಾನವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "inheritance",
+    "patterns": {
+      "en": [
+        "What is Inheritance?",
+        "Define Inheritance in OOP",
+        "Explain inheritance"
+      ],
+      "hi": [
+        "इनहेरिटेंस क्या है?",
+        "OOP में इनहेरिटेंस की परिभाषा बताइए",
+        "इनहेरिटेंस समझाइए"
+      ],
+      "kn": [
+        "ಇನ್ಹೆರಿಟೆನ್ಸ್ ಎಂದರೇನು?",
+        "OOP ನಲ್ಲಿ ಇನ್ಹೆರಿಟೆನ್ಸ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಇನ್ಹೆರಿಟೆನ್ಸ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Inheritance allows one class to acquire properties and methods of another class."
+      ],
+      "hi": [
+        "इनहेरिटेंस एक क्लास को दूसरी क्लास के गुण और विधियाँ प्राप्त करने की सुविधा देता है।"
+      ],
+      "kn": [
+        "ಇನ್ಹೆರಿಟೆನ್ಸ್ ಒಂದು ಕ್ಲಾಸ್‌ಗೆ ಮತ್ತೊಂದು ಕ್ಲಾಸ್‌ನ ಗುಣಲಕ್ಷಣಗಳು ಮತ್ತು ವಿಧಾನಗಳನ್ನು ಪಡೆಯಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "polymorphism",
+    "patterns": {
+      "en": [
+        "What is Polymorphism?",
+        "Define Polymorphism",
+        "Explain polymorphism"
+      ],
+      "hi": [
+        "पॉलीमॉर्फिज्म क्या है?",
+        "पॉलीमॉर्फिज्म की परिभाषा बताइए",
+        "पॉलीमॉर्फिज्म समझाइए"
+      ],
+      "kn": [
+        "ಪಾಲಿಮಾರ್ಫಿಸಮ್ ಎಂದರೇನು?",
+        "ಪಾಲಿಮಾರ್ಫಿಸಮ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಪಾಲಿಮಾರ್ಫಿಸಮ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Polymorphism allows methods to perform different tasks based on the object."
+      ],
+      "hi": [
+        "पॉलीमॉर्फिज्म एक ही विधि को विभिन्न कार्य करने की क्षमता प्रदान करता है।"
+      ],
+      "kn": [
+        "ಪಾಲಿಮಾರ್ಫಿಸಮ್ ಒಂದೇ ವಿಧಾನವನ್ನು ವಿಭಿನ್ನ ಕಾರ್ಯಗಳಿಗೆ ಬಳಸುವ ಸಾಮರ್ಥ್ಯವನ್ನು ಒದಗಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "encapsulation",
+    "patterns": {
+      "en": [
+        "What is Encapsulation?",
+        "Define Encapsulation",
+        "Explain encapsulation"
+      ],
+      "hi": [
+        "एनकैप्सुलेशन क्या है?",
+        "एनकैप्सुलेशन की परिभाषा बताइए",
+        "एनकैप्सुलेशन समझाइए"
+      ],
+      "kn": [
+        "ಎನ್ಕ್ಯಾಪ್ಸುಲೇಷನ್ ಎಂದರೇನು?",
+        "ಎನ್ಕ್ಯಾಪ್ಸುಲೇಷನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಎನ್ಕ್ಯಾಪ್ಸುಲೇಷನ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Encapsulation is the process of binding data and methods together into a single unit."
+      ],
+      "hi": [
+        "एनकैप्सुलेशन डेटा और विधियों को एक इकाई में बाँधने की प्रक्रिया है।"
+      ],
+      "kn": [
+        "ಎನ್ಕ್ಯಾಪ್ಸುಲೇಷನ್ ಡೇಟಾ ಮತ್ತು ವಿಧಾನಗಳನ್ನು ಒಂದೇ ಘಟಕದಲ್ಲಿ ಸಂಯೋಜಿಸುವ ಪ್ರಕ್ರಿಯೆಯಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "abstraction",
+    "patterns": {
+      "en": [
+        "What is Abstraction?",
+        "Define Abstraction",
+        "Explain abstraction"
+      ],
+      "hi": [
+        "एब्स्ट्रैक्शन क्या है?",
+        "एब्स्ट्रैक्शन की परिभाषा बताइए",
+        "एब्स्ट्रैक्शन समझाइए"
+      ],
+      "kn": [
+        "ಅಬ್ಸ್ಟ್ರಾಕ್ಷನ್ ಎಂದರೇನು?",
+        "ಅಬ್ಸ್ಟ್ರಾಕ್ಷನ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಅಬ್ಸ್ಟ್ರಾಕ್ಷನ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Abstraction hides internal implementation details and shows only necessary features."
+      ],
+      "hi": [
+        "एब्स्ट्रैक्शन आंतरिक कार्यान्वयन विवरण को छिपाकर केवल आवश्यक विशेषताएँ दिखाता है।"
+      ],
+      "kn": [
+        "ಅಬ್ಸ್ಟ್ರಾಕ್ಷನ್ ಒಳಾಂಗಣ ಅನುಷ್ಠಾನ ವಿವರಗಳನ್ನು ಮರೆಮಾಡಿ ಅಗತ್ಯ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಮಾತ್ರ ತೋರಿಸುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "software_engineering",
+    "patterns": {
+      "en": [
+        "What is Software Engineering?",
+        "Define Software Engineering",
+        "Explain software engineering"
+      ],
+      "hi": [
+        "सॉफ्टवेयर इंजीनियरिंग क्या है?",
+        "सॉफ्टवेयर इंजीनियरिंग की परिभाषा बताइए",
+        "सॉफ्टवेयर इंजीनियरिंग समझाइए"
+      ],
+      "kn": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ಎಂದರೇನು?",
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ಅನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Software engineering is the application of engineering principles to software development."
+      ],
+      "hi": [
+        "सॉफ्टवेयर इंजीनियरिंग सॉफ्टवेयर विकास में इंजीनियरिंग सिद्धांतों का उपयोग है।"
+      ],
+      "kn": [
+        "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರಿಂಗ್ ಸಾಫ್ಟ್‌ವೇರ್ ಅಭಿವೃದ್ಧಿಗೆ ಎಂಜಿನಿಯರಿಂಗ್ ತತ್ವಗಳನ್ನು ಅನ್ವಯಿಸುವ ಕ್ಷೇತ್ರವಾಗಿದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "agile_model",
+    "patterns": {
+      "en": [
+        "What is Agile Model?",
+        "Define Agile Model",
+        "Explain agile methodology"
+      ],
+      "hi": [
+        "एजाइल मॉडल क्या है?",
+        "एजाइल मॉडल की परिभाषा बताइए",
+        "एजाइल मेथडोलॉजी समझाइए"
+      ],
+      "kn": [
+        "ಅಜೈಲ್ ಮಾದರಿ ಎಂದರೇನು?",
+        "ಅಜೈಲ್ ಮಾದರಿ ವ್ಯಾಖ್ಯಾನ ಹೇಳಿ",
+        "ಅಜೈಲ್ ವಿಧಾನವನ್ನು ವಿವರಿಸಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Agile model is a software development approach focused on flexibility and customer feedback."
+      ],
+      "hi": [
+        "एजाइल मॉडल एक सॉफ्टवेयर विकास पद्धति है, जो लचीलापन और ग्राहक प्रतिक्रिया पर आधारित है।"
+      ],
+      "kn": [
+        "ಅಜೈಲ್ ಮಾದರಿ ಲವಚಿಕತೆ ಮತ್ತು ಗ್ರಾಹಕರ ಪ್ರತಿಕ್ರಿಯೆ ಆಧಾರಿತ ಸಾಫ್ಟ್‌ವೇರ್ ಅಭಿವೃದ್ಧಿ ವಿಧಾನವಾಗಿದೆ."
+      ]
+    }
+  }
+]

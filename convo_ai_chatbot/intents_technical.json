@@ -1,0 +1,177 @@
+[
+  {
+    "tag": "cyber_security",
+    "patterns": {
+      "en": [
+        "What is cyber security",
+        "Cyber security basics",
+        "Types of cyber attacks",
+        "Malware",
+        "Virus worm trojan",
+        "Ransomware",
+        "Spyware adware",
+        "Phishing attack",
+        "Social engineering",
+        "Man in the middle attack",
+        "DDoS attack",
+        "SQL injection attack",
+        "Cross site scripting XSS",
+        "Buffer overflow",
+        "Zero day exploit",
+        "Cryptography",
+        "Symmetric encryption",
+        "Asymmetric encryption",
+        "AES DES encryption",
+        "RSA algorithm",
+        "Public key private key",
+        "Digital signature",
+        "Digital certificate",
+        "SSL TLS",
+        "HTTPS",
+        "PKI",
+        "Firewall",
+        "Intrusion detection system IDS",
+        "Intrusion prevention system IPS",
+        "VPN",
+        "Network security",
+        "Ethical hacking",
+        "Penetration testing",
+        "Vulnerability assessment",
+        "OWASP",
+        "Cyber forensics",
+        "Incident response",
+        "Security policies",
+        "Authentication methods",
+        "Multi factor authentication",
+        "Biometric security",
+        "Password security",
+        "CIA triad",
+        "Confidentiality integrity availability",
+        "Cyber laws",
+        "IT Act 2000",
+        "GDPR",
+        "Risk management security"
+      ],
+      "hi": [
+        "साइबर सिक्योरिटी क्या है",
+        "साइबर अटैक के प्रकार",
+        "मालवेयर क्या है",
+        "फिशिंग अटैक",
+        "क्रिप्टोग्राफी",
+        "सिमेट्रिक एन्क्रिप्शन",
+        "RSA एल्गोरिदम",
+        "डिजिटल सिग्नेचर",
+        "फायरवॉल",
+        "एथिकल हैकिंग",
+        "पेनेट्रेशन टेस्टिंग",
+        "CIA ट्रायड",
+        "साइबर लॉ",
+        "VPN क्या है"
+      ],
+      "kn": [
+        "ಸೈಬರ್ ಸೆಕ್ಯೂರಿಟಿ ಎಂದರೇನು",
+        "ಮ್ಯಾಲ್‌ವೇರ್",
+        "ಫಿಶಿಂಗ್ ಅಟ್ಯಾಕ್",
+        "ಕ್ರಿಪ್ಟೋಗ್ರಫಿ",
+        "RSA ಅಲ್ಗೊರಿದಮ್",
+        "ಎಥಿಕಲ್ ಹ್ಯಾಕಿಂಗ್",
+        "CIA ಟ್ರಯಾಡ್"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Cyber Security protects systems, networks, and data from cyber attacks. Key concepts: CIA Triad (Confidentiality, Integrity, Availability), Encryption (Symmetric AES, Asymmetric RSA), Firewalls, IDS/IPS, VPNs.",
+        "Common attacks: Malware (Virus, Trojan, Ransomware), Phishing, DDoS, SQL Injection, XSS. Defense: Multi-factor authentication, regular updates, least privilege principle, incident response plans."
+      ],
+      "hi": [
+        "साइबर सिक्योरिटी सिस्टम्स, नेटवर्क्स और डेटा को साइबर अटैक से बचाती है। CIA ट्रायड: गोपनीयता, अखंडता, उपलब्धता। एन्क्रिप्शन: AES, RSA। फायरवॉल, VPN, MFA का उपयोग करें।",
+        "आम अटैक: मालवेयर, फिशिंग, DDoS, SQL injection। बचाव: नियमित अपडेट, मजबूत पासवर्ड, MFA, बैकअप।"
+      ],
+      "kn": [
+        "ಸೈಬರ್ ಸೆಕ್ಯೂರಿಟಿ ಸಿಸ್ಟಮ್‌ಗಳು, ನೆಟ್‌ವರ್ಕ್‌ಗಳು ಮತ್ತು ಡೇಟಾ ಸೈಬರ್ ದಾಳಿಗಳಿಂದ ರಕ್ಷಿಸುತ್ತದೆ. CIA ಟ್ರಯಾಡ್: ಕಾಯ್ದಿರಿಕೆ, ಸಮಗ್ರತೆ, ಲಭ್ಯತೆ. RSA, AES ಎನ್‌ಕ್ರಿಪ್ಷನ್, VPN, ಫೈರ್‌ವಾಲ್.",
+        "ಸಾಮಾನ್ಯ ದಾಳಿಗಳು: ಮ್ಯಾಲ್‌ವೇರ್, ಫಿಶಿಂಗ್, DDoS. ರಕ್ಷಣೆ: MFA, ಅಪ್‌ಡೇಟ್‌ಗಳು, ಬ್ಯಾಕಪ್."
+      ]
+    }
+  },
+  {
+    "tag": "big_data_analytics",
+    "patterns": {
+      "en": [
+        "What is big data",
+        "5 Vs of big data",
+        "Volume velocity variety veracity value",
+        "Big data tools",
+        "Hadoop ecosystem",
+        "HDFS",
+        "MapReduce",
+        "Apache Spark",
+        "Apache Hive",
+        "Apache Pig",
+        "HBase",
+        "Kafka",
+        "Zookeeper",
+        "YARN",
+        "Data lake",
+        "Data warehouse vs data lake",
+        "NoSQL databases",
+        "MongoDB",
+        "Cassandra",
+        "Redis",
+        "Neo4j",
+        "Batch processing",
+        "Stream processing",
+        "Real time analytics",
+        "Business analytics",
+        "Predictive analytics",
+        "Descriptive analytics",
+        "Prescriptive analytics",
+        "Data pipeline",
+        "ETL big data",
+        "Tableau visualization",
+        "PowerBI analytics",
+        "Sqoop Flume",
+        "Cloud big data",
+        "Databricks",
+        "Data governance",
+        "Data quality"
+      ],
+      "hi": [
+        "बिग डेटा क्या है",
+        "5 V's ऑफ बिग डेटा",
+        "Hadoop क्या है",
+        "MapReduce",
+        "Apache Spark",
+        "HDFS",
+        "NoSQL डेटाबेस",
+        "MongoDB",
+        "Kafka",
+        "डेटा वेयरहाउस",
+        "स्ट्रीम प्रोसेसिंग",
+        "डेटा पाइपलाइन"
+      ],
+      "kn": [
+        "ಬಿಗ್ ಡೇಟಾ ಎಂದರೇನು",
+        "Hadoop ಎಂದರೇನು",
+        "Apache Spark",
+        "NoSQL ಡೇಟಾಬೇಸ್",
+        "MongoDB",
+        "ಡೇಟಾ ವೇರ್‌ಹೌಸ್",
+        "ಸ್ಟ್ರೀಮ್ ಪ್ರೊಸೆಸಿಂಗ್"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Big Data refers to extremely large datasets with 5Vs: Volume (size), Velocity (speed), Variety (types), Veracity (quality), Value (utility). Tools: Hadoop (HDFS, MapReduce), Spark, NoSQL (MongoDB, Cassandra), Kafka streaming.",
+        "Data Lake stores raw data at scale; Data Warehouse stores processed data for BI. ETL pipelines extract, transform, load data for analytics. Spark processes both batch/streaming data 100x faster than Hadoop."
+      ],
+      "hi": [
+        "बिग डेटा बहुत बड़े डेटासेट्स को कहते हैं 5V: Volume (आकार), Velocity (गति), Variety (प्रकार), Veracity (गुणवत्ता), Value (उपयोगिता)। Tools: Hadoop, Spark, NoSQL (MongoDB), Kafka.",
+        "डेटा लेक raw data store करता है; डेटा वेयरहाउस processed data BI के लिए। ETL pipelines data को extract, transform, load करते हैं।"
+      ],
+      "kn": [
+        "ಬಿಗ್ ಡೇಟಾ ತುಂಬಾ ದೊಡ್ಡ ಡೇಟಾಸೆಟ್‌ಗಳು 5V: Volume (ಗಾತ್ರ), Velocity (ವೇಗ), Variety (ಪ್ರಕಾರ), Veracity (ಗುಣಮಟ್ಟ), Value (ಉಪಯೋಗ). Tools: Hadoop, Spark, MongoDB, Kafka.",
+        "ಡೇಟಾ ಲೇಕ್ raw ಡೇಟಾ ಸ್ಟೋರ್ ಮಾಡುತ್ತದೆ; ಡೇಟಾ ವೇರ್‌ಹೌಸ್ processed BIಗೆ. ETL ಪೈಪ್‌ಲೈನ್ ಡೇಟಾ extract, transform, load ಮಾಡುತ್ತದೆ."
+      ]
+    }
+  }
+]

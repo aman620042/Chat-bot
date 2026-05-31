@@ -1,0 +1,23 @@
+{
+  "session_id": "session_1778672158",
+  "history": [
+    {
+      "timestamp": "2026-05-13T17:06:11.731318",
+      "user": "hello",
+      "bot": "I'm learning! Ask about programming, ML, web development, college life, or other technical subjects. [greeting:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-13T17:06:20.689485",
+      "user": "what is python",
+      "bot": "I'm learning! Ask about programming, ML, web development, college life, or other technical subjects. [python_programming:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    }
+  ],
+  "context": {},
+  "last_updated": "2026-05-13T17:06:20.689485"
+}

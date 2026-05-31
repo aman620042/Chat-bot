@@ -1,0 +1,25 @@
+{
+  "session_id": "session_1776763499",
+  "history": [
+    {
+      "timestamp": "2026-04-21T14:55:28.647890",
+      "user": "give me reply in kanada",
+      "bot": "(general) I'm learning! Ask about programming, ML, web dev, or college life. [fallback:0%]",
+      "intent": "detected",
+      "confidence": 0.0,
+      "lang": "sl"
+    },
+    {
+      "timestamp": "2026-04-21T14:56:07.484911",
+      "user": "who is prime minister of india",
+      "bot": "(general) Yes, I'm an AI chatbot called Convo AI! I'm here to help answer your questions. [identity:17%]",
+      "intent": "detected",
+      "confidence": 0.16666666666666666,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-04-21T14:56:25.472241",
+      "user": "what is python",
+      "bot": "Java, JavaScript, and C++ are also popular programming languages, but Python is often recommended for beginners! [programming:72%]",
+      "intent": "detected",
+      "confidence": 

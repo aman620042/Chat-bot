@@ -1,0 +1,17 @@
+{
+  "session_id": "session_1777572126",
+  "history": [
+    {
+      "timestamp": "2026-04-30T23:53:24.158647",
+      "user": "hello",
+      "bot": "Hello! How can I help you with your studies today? I can answer questions about programming, data structures, algorithms, web development, and other computer science subjects! [greeting:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-04-30T23:53:49.693051",
+      "user": "what is ml",
+      "bot": "ML is AI that learns from data without explicit programming.\nTypes: Supervised, Unsupervised, Reinforcement Learning.\nAlgorithms: Linear Regression, Decision Tree, SVM, KNN, K-Means.\nUses: Predictions, pattern recognition, recommendations. [machine_learning:98%]",
+      "intent": "detected",
+      "confidence": 

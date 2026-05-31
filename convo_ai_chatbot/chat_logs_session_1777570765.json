@@ -1,0 +1,25 @@
+{
+  "session_id": "session_1777570765",
+  "history": [
+    {
+      "timestamp": "2026-04-30T23:09:31.901052",
+      "user": "hello",
+      "bot": "(general) 📌 English:\nI'm learning! Ask about programming, ML, web development, college life, or other technical subjects.\n\n📌 Hindi:\nMain seekh raha hoon! Programming, ML, web dev, college life ya anya technical vishayon ke baare mein poochiye.\n\n📌 Kannada (ಕನ್ನಡ):\nNaanu shikshisutteeni! Programming, ML, web dev, college life athava bere technical vishayagala bagge keḷi. [fallback:0%]",
+      "intent": "detected",
+      "confidence": 0.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-04-30T23:09:38.496212",
+      "user": "hii",
+      "bot": "(general) 📌 English:\nI'm learning! Ask about programming, ML, web development, college life, or other technical subjects.\n\n📌 Hindi:\nMain seekh raha hoon! Programming, ML, web dev, college life ya anya technical vishayon ke baare mein poochiye.\n\n📌 Kannada (ಕನ್ನಡ):\nNaanu shikshisutteeni! Programming, ML, web dev, college life athava bere technical vishayagala bagge keḷi. [fallback:0%]",
+      "intent": "detected",
+      "confidence": 0.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-04-30T23:09:45.086290",
+      "user": "what is python",
+      "bot": "Python is a high-level, interpreted, general-purpose programming language.\nFeatures: Simple syntax, Dynamic typing, Rich libraries.\nLibraries: NumPy, Pandas, Django, Flask, TensorFlow.\nUses: Web dev, Data Science, AI/ML, Automation. [python:100%]",
+      "intent": "detected",
+      "confidence": 

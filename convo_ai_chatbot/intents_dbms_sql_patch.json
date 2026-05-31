@@ -1,0 +1,29 @@
+[
+  {
+    "tag": "dbms",
+    "patterns": {
+      "en": ["What is DBMS?", "Explain DBMS", "Database management system", "DBMS definition"],
+      "hi": ["DBMS क्या है?", "DBMS समझाइए", "डेटाबेस मैनेजमेंट सिस्टम", "DBMS की परिभाषा"],
+      "kn": ["DBMS ಎಂದರೇನು?", "DBMS ವಿವರಿಸಿ", "ಡೇಟಾಬೇಸ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಸಿಸ್ಟಮ್", "DBMS ವ್ಯಾಖ್ಯಾನ"]
+    },
+    "responses": {
+      "en": ["DBMS (Database Management System) is software for creating and managing databases. It helps store, retrieve, update, and secure data."] ,
+      "hi": ["DBMS (Database Management System) एक सॉफ्टवेयर है जो डेटाबेस बनाने और प्रबंधित करने में मदद करता है। यह डेटा को स्टोर, रिकवर, अपडेट और सुरक्षित बनाता है।"],
+      "kn": ["DBMS ಎಂದರೆ ಡೇಟಾಬೇಸ್ ರಚಿಸಲು ಮತ್ತು ನಿರ್ವಹಿಸಲು ಬಳಸುವ ಸಾಫ್ಟ್‌ವೇರ್. ಇದು ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು, ಹಿಂತೆಗೆದುಕೊಳ್ಳಲು, ನವೀಕರಿಸಲು ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ."]
+    }
+  },
+  {
+    "tag": "sql",
+    "patterns": {
+      "en": ["What is SQL?", "Explain SQL", "SQL definition", "SQL in database"],
+      "hi": ["SQL क्या है?", "SQL समझाइए", "SQL की परिभाषा", "डेटाबेस में SQL"],
+      "kn": ["SQL ಎಂದರೇನು?", "SQL ವಿವರಿಸಿ", "SQL ವ್ಯಾಖ್ಯಾನ", "ಡೇಟಾಬೇಸ್‌ನಲ್ಲಿ SQL"]
+    },
+    "responses": {
+      "en": ["SQL (Structured Query Language) is used to manage and query relational databases. You can use SQL to create tables, insert/update data, and run queries."],
+      "hi": ["SQL (Structured Query Language) का उपयोग रिलेशनल डेटाबेस को मैनेज करने और क्वेरी करने के लिए होता है। इससे आप टेबल बनाना, डेटा insert/update करना और queries चलाना कर सकते हैं।"],
+      "kn": ["SQL (Structured Query Language) ಅನ್ನು relational ಡೇಟಾಬೇಸ್‌ಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಮತ್ತು query ಮಾಡಲು ಬಳಸಲಾಗುತ್ತದೆ. ಇದರಿಂದ ಟೇಬಲ್ ರಚನೆ, ಡೇಟಾ insert/update, ಮತ್ತು queries ನಡೆಸಬಹುದು."]
+    }
+  }
+]
+

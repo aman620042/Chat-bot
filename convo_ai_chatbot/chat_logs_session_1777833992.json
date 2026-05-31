@@ -1,0 +1,17 @@
+{
+  "session_id": "session_1777833992",
+  "history": [
+    {
+      "timestamp": "2026-05-04T00:27:29.000057",
+      "user": "hello",
+      "bot": "Hello! How can I help you with your studies today? I can answer questions about programming, data structures, algorithms, web development, and other computer science subjects! [greeting:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-04T00:27:38.984672",
+      "user": "what is ml?",
+      "bot": "Sorry, I don't have a response for that yet. | Try: array, array [machine_learning:98%]",
+      "intent": "detected",
+      "confidence": 

@@ -1,0 +1,9 @@
+{
+  "session_id": "session_1777372821",
+  "history": [
+    {
+      "timestamp": "2026-04-28T17:21:57.934231",
+      "user": "hello",
+      "bot": "Welcome! How may I assist?\n\nNamaste! Aap kaise ho?\n\nನಮಸ್ಕಾರ! ನೀವು ಹೇಗಿದ್ದೀರಿ? [greeting:100%]",
+      "intent": "detected",
+      "confidence": 

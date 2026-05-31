@@ -1,0 +1,12 @@
+{
+    "python.defaultInterpreterPath": "C:/Users/Dell/OneDrive/Desktop/chatbot/.venv/Scripts/python.exe",
+    "python.analysis.autoSearchPaths": true,
+    "python.analysis.autoImportCompletions": true,
+    "python.analysis.extraPaths": [
+        "C:/Users/Dell/OneDrive/Desktop/chatbot/.venv/Lib/site-packages"
+    ],
+    "python.linting.enabled": true,
+    "files.watcherExclude": {
+        "**/.venv/**": true
+    }
+}

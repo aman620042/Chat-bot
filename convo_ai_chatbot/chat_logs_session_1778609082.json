@@ -1,0 +1,47 @@
+{
+  "session_id": "session_1778609082",
+  "history": [
+    {
+      "timestamp": "2026-05-12T23:34:47.585643",
+      "user": "hello",
+      "bot": "💌 English:\nHello! How can I help you with your studies today? I can answer questions about programming, data structures, algorithms, web development, and other computer science subjects!\n\n💌 Hindi:\nनमस्ते! मैं आज आपकी पढ़ाई में कैसे मदद कर सकता हूं? मैं प्रोग्रामिंग, डेटा स्ट्रक्चर, एल्गोरिद्म, वेब डेवलपमेंट और अन्य कंप्यूटर साइंस विषयों के बारे में सवालों का जवाब दे सकता हूं!\n\n💌 Kannada (ಕನ್ನಡ):\nನಮಸ್ಕಾರ! ಇಂದು ನಿಮ್ಮ ಅಧ್ಯಯನದಲ್ಲಿ ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು? ಪ್ರೋಗ್ರಾಮಿಂಗ್, ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್, ಅಲ್ಗೊರಿದಮ್, ವೆಬ್ ಡೆವಲಪ್ಮೆಂಟ್ ಮತ್ತು ಇತರ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ವಿಷಯಗಳ ಬಗ್ಗೆ ಪ್ರಶ್ನೆಗಳಿಗೆ ನಾನು ಉತ್ತರ ಕೊಡಬಹುದು! [greeting:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-12T23:34:58.610554",
+      "user": "what is ml",
+      "bot": "💌 English:\nMachine Learning (ML) is a subset of AI where systems learn from data patterns without being explicitly programmed. Key types: Supervised (labeled data), Unsupervised (patterns), Reinforcement (rewards). Algorithms improve automatically with experience. ML vs AI: ML is AI's learning method.\n\n💌 Hindi:\nमशीन लर्निंग (ML) AI का उपसमुच्चय है जहाँ सिस्टम डेटा से सीखते हैं बिना स्पष्ट प्रोग्रामिंग के। प्रकार: Supervised, Unsupervised, Reinforcement। ML vs AI: ML AI का सीखने का तरीका है।\n\n💌 Kannada (ಕನ್ನಡ):\nಮಶೀನ್ ಲರ್ನಿಂಗ್ (ML) AI ಉಪಗಣ. ಸಿಸ್ಟಮ್‌ಗಳು ಸ್ಪಷ್ಟ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಇಲ್ಲದೆ ಡೇಟಾ ಮಾದರಿಗಳಿಂದ ಕಲಿಯುತ್ತವೆ. ಪ್ರಕಾರ: Supervised, Unsupervised. ML vs AI: ML AI ಕಲಿಕೆ ವಿಧಾನ. [machine_learning_definition:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-12T23:35:14.516508",
+      "user": "what is dbms",
+      "bot": "💌 English:\nI'm learning! Ask about programming, ML, web development, college life, or other technical subjects.\n\n💌 Hindi:\nMain seekh raha hoon! Programming, ML, web dev, college life ya anya technical vishayon ke baare mein poochiye.\n\n💌 Kannada (ಕನ್ನಡ):\nNaanu shikshisutteeni! Programming, ML, web dev, college life athava bere technical vishayagala bagge keḷi. [dbms:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-12T23:35:29.030639",
+      "user": "what is sql",
+      "bot": "💌 English:\nCommon ML algorithms include:\n1. Linear/Logistic Regression - for prediction\n2. Decision Tree/Random Forest - for classification\n3. SVM - for margin-based classification\n4. KNN - instance-based learning\n5. K-Means - for clustering\n6. Naive Bayes - probabilistic classification\n\n💌 Hindi:\nसामान्य ML एल्गोरिदम में शामिल हैं:\n1. लीनियर/लॉजिस्टिक रिग्रेशन - भविष्यवाणी के लिए\n2. डिसिजन ट्री/रैंडम फॉरेस्ट - वर्गीकरण के लिए\n3. SVM - मार्जिन-आधारित वर्गीकरण\n4. KNN - इंस्टेंस-आधारित लर्निंग\n5. K-Means - क्लस्टरिंग के लिए\n\n💌 Kannada (ಕನ್ನಡ):\nಸಾಮಾನ್ಯ ML ಅಲ್ಗಾರಿದಮ್‌ಗಳು:\n1. ಲೀನಿಯರ್ ರಿಗ್ರೆಶನ್ - ಮುನ್ಸಿನ ಊಹೆಗಾಗಿ\n2. ಡಿಸಿಷನ್ ಟ್ರೀ - ವರ್ಗೀಕರಣಕ್ಕಾಗಿ\n3. K-Means - ಕ್ಲಸ್ಟರಿಂಗ್‌ಗಾಗಿ [machine_learning_algorithms:57%]",
+      "intent": "detected",
+      "confidence": 0.5732035636901855,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-12T23:35:49.139204",
+      "user": "what is html",
+      "bot": "💌 English:\nMachine Learning (ML) is a subset of AI where systems learn from data patterns without being explicitly programmed. Key types: Supervised (labeled data), Unsupervised (patterns), Reinforcement (rewards). Algorithms improve automatically with experience. ML vs AI: ML is AI's learning method.\n\n💌 Hindi:\nमशीन लर्निंग (ML) AI का उपसमुच्चय है जहाँ सिस्टम डेटा से सीखते हैं बिना स्पष्ट प्रोग्रामिंग के। प्रकार: Supervised, Unsupervised, Reinforcement। ML vs AI: ML AI का सीखने का तरीका है।\n\n💌 Kannada (ಕನ್ನಡ):\nಮಶೀನ್ ಲರ್ನಿಂಗ್ (ML) AI ಉಪಗಣ. ಸಿಸ್ಟಮ್‌ಗಳು ಸ್ಪಷ್ಟ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಇಲ್ಲದೆ ಡೇಟಾ ಮಾದರಿಗಳಿಂದ ಕಲಿಯುತ್ತವೆ. ಪ್ರಕಾರ: Supervised, Unsupervised. ML vs AI: ML AI ಕಲಿಕೆ ವಿಧಾನ. [machine_learning_definition:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    }
+  ],
+  "context": {},
+  "last_updated": "2026-05-12T23:35:49.139204"
+}

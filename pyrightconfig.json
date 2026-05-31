@@ -1,0 +1,20 @@
+{
+    "venvPath": "C:/Users/Dell/OneDrive/Desktop/chatbot",
+    "venv": ".venv",
+    "pythonVersion": "3.11",
+    "executionEnvironments": [
+        {
+            "root": "."
+        }
+    ],
+    "ignore": [
+        "**/node_modules",
+        "**/__pycache__",
+        "**/.*"
+    ],
+    "typeCheckingMode": "basic",
+    "reportMissingTypeStubs": false,
+    "reportUnknownMemberType": false,
+    "reportUnknownVariableType": false,
+    "reportUnknownParameterType": false
+}

@@ -1,0 +1,9 @@
+{
+  "session_id": "session_1775157304",
+  "history": [
+    {
+      "timestamp": "2026-04-03T00:45:17.072434",
+      "user": "hello",
+      "bot": "Sorry, still learning that.  | Try: greeting, greeting [greeting:99%]",
+      "intent": "detected",
+      "confidence": 

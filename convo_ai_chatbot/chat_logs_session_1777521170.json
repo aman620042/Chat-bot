@@ -1,0 +1,17 @@
+{
+  "session_id": "session_1777521170",
+  "history": [
+    {
+      "timestamp": "2026-04-30T10:08:31.418595",
+      "user": "ಪೈಥಾನ್ ಏನು?",
+      "bot": "ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಎಂದರೆ ಸಾಫ್ಟ್‌ವೇರ್ ಅಪ್ಲಿಕೇಷನ್‌ಗಳನ್ನು ರಚಿಸಲು ಕೋಡ್ ಬರೆಯುವ ಪ್ರಕ್ರಿಯೆ. ಪೈಥಾನ್ ಅತ್ಯಂತ ಸಲಕರೆ ಭಾಷೆಗಳಲ್ಲಿ ಒಂದು! [programming:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "kn"
+    },
+    {
+      "timestamp": "2026-04-30T10:09:43.671113",
+      "user": "what is python.",
+      "bot": "Java, JavaScript, and C++ are also popular programming languages, but Python is often recommended for beginners! [programming:72%]",
+      "intent": "detected",
+      "confidence": 

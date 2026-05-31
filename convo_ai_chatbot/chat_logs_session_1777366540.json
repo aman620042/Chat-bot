@@ -1,0 +1,23 @@
+{
+  "session_id": "session_1777366540",
+  "history": [
+    {
+      "timestamp": "2026-04-28T14:26:06.886199",
+      "user": "Operating system enu",
+      "bot": "The OS handles process management by creating, scheduling, and terminating processes. It also manages memory, ensuring each process has space and protecting data. [operating_systems:150%]",
+      "intent": "detected",
+      "confidence": 1.5,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-04-28T14:26:29.285823",
+      "user": "Operating system sanara",
+      "bot": "The OS handles process management by creating, scheduling, and terminating processes. It also manages memory, ensuring each process has space and protecting data. [operating_systems:150%]",
+      "intent": "detected",
+      "confidence": 1.5,
+      "lang": "en"
+    }
+  ],
+  "context": {},
+  "last_updated": "2026-04-28T14:26:29.285823"
+}

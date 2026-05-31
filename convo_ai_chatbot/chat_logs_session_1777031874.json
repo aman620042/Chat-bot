@@ -1,0 +1,17 @@
+{
+  "session_id": "session_1777031874",
+  "history": [
+    {
+      "timestamp": "2026-04-24T17:28:09.496526",
+      "user": "hell",
+      "bot": "(general) I'm learning! Ask about programming, ML, web dev, or college life. [fallback:0%]",
+      "intent": "detected",
+      "confidence": 0.0,
+      "lang": "nl"
+    },
+    {
+      "timestamp": "2026-04-24T17:28:14.516702",
+      "user": "hello",
+      "bot": "Hi there! What can I do for you? [greeting:100%]",
+      "intent": "detected",
+      "confidence": 

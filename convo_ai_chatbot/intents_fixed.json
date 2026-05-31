@@ -1,0 +1,1136 @@
+[
+  {
+    "tag": "greeting",
+    "patterns": {
+      "en": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Hey there",
+        "Hi there",
+        "Hello there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Greetings",
+        "What's up",
+        "How are you",
+        "Howdy",
+        "Welcome",
+        "hii",
+        "yo",
+        "sup",
+        "wassup",
+        "gday",
+        "cheers",
+        "nice to meet you",
+        "how's it going",
+        "what's new"
+      ],
+      "hi": [
+        "नमस्ते",
+        "नमस्कार",
+        "हेलो",
+        "हाय",
+        "आप कैसे हो",
+        "कैसे हो",
+        "आप कैसे हैं",
+        "क्या हाल है",
+        "क्या चल रहा है",
+        "शुभ प्रभात",
+        "शुभ संध्या",
+        "सलाम",
+        "प्रणाम",
+        "नमस्ते जी",
+        "आपका स्वागत है"
+      ],
+      "kn": [
+        "ನಮಸ್ಕಾರ",
+        "ಹೆಲೋ",
+        "ಹಾಯ್",
+        "ನೀವು ಹೇಗಿದ್ದೀರಾ",
+        "ಶುಭೋದಯ",
+        "ಶುಭ ಸಂಜೆ",
+        "ಪ್ರಣಾಮ",
+        "ಸ್ವಾಗತ",
+        "ಹೆಲೋ ದೇರ್",
+        "ಏನು ಸುದ್ದಿ",
+        "ಹೇಗಿದ್ದೀರಾ",
+        "ಏನು ಬರುತ್ತೆ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Hello! How can I help you with your studies today? I can answer questions about programming, data structures, algorithms, web development, and other computer science subjects!"
+      ],
+      "hi": [
+        "नमस्ते! मैं आज आपकी पढ़ाई में कैसे मदद कर सकता हूं? मैं प्रोग्रामिंग, डेटा स्ट्रक्चर, एल्गोरिद्म, वेब डेवलपमेंट और अन्य कंप्यूटर साइंस विषयों के बारे में सवालों का जवाब दे सकता हूं!"
+      ],
+      "kn": [
+        "ನಮಸ್ಕಾರ! ಇಂದು ನಿಮ್ಮ ಅಧ್ಯಯನದಲ್ಲಿ ನಾನು ಹೇಗೆ ಸಹಾಯ ಮಾಡಬಹುದು? ಪ್ರೋಗ್ರಾಮಿಂಗ್, ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್, ಅಲ್ಗೊರಿದಮ್, ವೆಬ್ ಡೆವಲಪ್ಮೆಂಟ್ ಮತ್ತು ಇತರ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ವಿಷಯಗಳ ಬಗ್ಗೆ ಪ್ರಶ್ನೆಗಳಿಗೆ ನಾನು ಉತ್ತರ ಕೊಡಬಹುದು!"
+      ]
+    }
+  },
+  {
+    "tag": "array",
+    "patterns": {
+      "en": [
+        "What is array?",
+        "Define array",
+        "Explain array in data structures",
+        "Array definition",
+        "What do you mean by array?",
+        "Tell me about arrays",
+        "Array in DSA",
+        "What is an array in programming?",
+        "Array data structure explanation",
+        "How does array work?",
+        "Array basics",
+        "Introduction to arrays",
+        "Array concept",
+        "What are arrays used for?",
+        "Array storage",
+        "Array memory",
+        "Array indexing",
+        "How to access array elements?",
+        "Array traversal",
+        "1D array",
+        "2D array",
+        "Multi-dimensional array",
+        "Array types",
+        "Types of arrays",
+        "Array vs linked list",
+        "Difference between array and linked list",
+        "Array insertion",
+        "Array deletion",
+        "Array searching",
+        "Array sorting",
+        "Array operations",
+        "Static array",
+        "Dynamic array",
+        "Array advantages",
+        "Array disadvantages",
+        "Array complexity",
+        "Time complexity of array",
+        "Space complexity of array",
+        "Array in C",
+        "Array in Java",
+        "Array in Python",
+        "Jagged array",
+        "Array initialization",
+        "Array declaration",
+        "Array size",
+        "Array bounds",
+        "Array overflow",
+        "Array underflow",
+        "Array manipulation",
+        "Sparse array",
+        "Dense array"
+      ],
+      "hi": [
+        "ऐरे क्या है?",
+        "ऐरे की परिभाषा",
+        "ऐरे समझाइए",
+        "ऐरे क्या होता है",
+        "ऐरे का मतलब क्या है",
+        "ऐरे के बारे में बताइए",
+        "डेटा स्ट्रक्चर में ऐरे",
+        "प्रोग्रामिंग में ऐरे क्या है",
+        "ऐरे कैसे काम करता है",
+        "ऐरे के प्रकार",
+        "1D ऐरे",
+        "2D ऐरे",
+        "मल्टी-डायमेंशनल ऐरे",
+        "ऐरे और लिंक्ड लिस्ट में अंतर",
+        "ऐरे के फायदे",
+        "ऐरे के नुकसान",
+        "ऐरे में सर्चिंग",
+        "ऐरे में सॉर्टिंग",
+        "ऐरे ऑपरेशन",
+        "स्टैटिक ऐरे",
+        "डायनामिक ऐरे",
+        "ऐरे इंडेक्सिंग",
+        "ऐरे मेमोरी",
+        "ऐरे का उपयोग",
+        "ऐरे कैसे बनाते हैं",
+        "ऐरे एलिमेंट कैसे एक्सेस करें",
+        "ऐरे ट्रैवर्सल",
+        "ऐरे डिक्लेरेशन",
+        "ऐरे इनिशियलाइजेशन",
+        "ऐरे में इंसर्शन",
+        "ऐरे में डिलीशन",
+        "ऐरे का टाइम कॉम्प्लेक्सिटी",
+        "ऐरे का स्पेस कॉम्प्लेक्सिटी",
+        "C में ऐरे",
+        "Java में ऐरे",
+        "Python में ऐरे",
+        "ऐरे का साइज",
+        "ऐरे बाउंड्स",
+        "जैगड ऐरे",
+        "स्पार्स ऐरे",
+        "ऐरे की विशेषताएं",
+        "ऐरे का इतिहास",
+        "ऐरे कब उपयोग करें",
+        "ऐरे का उदाहरण",
+        "ऐरे प्रोग्राम",
+        "ऐरे कोड"
+      ],
+      "kn": [
+        "ಅರೇ ಎಂದರೇನು?",
+        "ಅರೇ ವಿವರಣೆ",
+        "ಅರೇ ವಿವರಿಸಿ",
+        "ಅರೇ ಅರ್ಥ",
+        "ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್‌ನಲ್ಲಿ ಅರೇ",
+        "ಅರೇ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ?",
+        "ಅರೇ ಪ್ರಕಾರಗಳು",
+        "1D ಅರೇ",
+        "2D ಅರೇ",
+        "ಮಲ್ಟಿ-ಡೈಮೆನ್ಷನಲ್ ಅರೇ",
+        "ಅರೇ ಮತ್ತು ಲಿಂಕ್ಡ್ ಲಿಸ್ಟ್ ವ್ಯತ್ಯಾಸ",
+        "ಅರೇ ಅನುಕೂಲಗಳು",
+        "ಅರೇ ಅನಾನುಕೂಲಗಳು",
+        "ಅರೇ ಸರ್ಚಿಂಗ್",
+        "ಅರೇ ಸೋರ್ಟಿಂಗ್",
+        "ಅರೇ ಆಪರೇಷನ್",
+        "ಸ್ಟ್ಯಾಟಿಕ್ ಅರೇ",
+        "ಡೈನಾಮಿಕ್ ಅರೇ",
+        "ಅರೇ ಇಂಡೆಕ್ಸಿಂಗ್",
+        "ಅರೇ ಮೆಮರಿ",
+        "ಅರೇ ಬಳಕೆ",
+        "ಅರೇ ಡಿಕ್ಲೇರೇಶನ್",
+        "ಅರೇ ಇನಿಶಿಯಲೈಜೇಶನ್",
+        "ಅರೇ ಟ್ರಾವರ್ಸಲ್",
+        "ಅರೇ ಇನ್ಸರ್ಶನ್",
+        "ಅರೇ ಡಿಲೀಶನ್",
+        "ಅರೇ ಟೈಮ್ ಕಾಂಪ್ಲೆಕ್ಸಿಟಿ",
+        "C ನಲ್ಲಿ ಅರೇ",
+        "Java ನಲ್ಲಿ ಅರೇ",
+        "Python ನಲ್ಲಿ ಅರೇ",
+        "ಜ್ಯಾಗ್ಡ್ ಅರೇ",
+        "ಸ್ಪಾರ್ಸ್ ಅರೇ",
+        "ಅರೇ ಉದಾಹರಣೆ",
+        "ಅರೇ ಪ್ರೋಗ್ರಾಂ",
+        "ಅರೇ ಸ್ಪೇಸ್ ಕಾಂಪ್ಲೆಕ್ಸಿಟಿ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Definition: An array is a collection of elements stored at contiguous memory locations.\nTypes: 1D, 2D, Multi-dimensional arrays.\nDifference: Array vs Linked List – array has fixed size, linked list is dynamic.\nUses: Used in searching, sorting, and storing homogeneous data."
+      ],
+      "hi": [
+        "परिभाषा: ऐरे समान प्रकार के डेटा का संग्रह है जो निरंतर मेमोरी में संग्रहीत होता है।\nप्रकार: 1D, 2D, मल्टी-डायमेंशनल।\nअंतर: ऐरे का आकार स्थिर होता है, लिंक्ड लिस्ट गतिशील होती है।\nउपयोग: सर्चिंग और सॉर्टिंग में उपयोग।"
+      ],
+      "kn": [
+        "ವಿವರಣೆ: ಅರೇ ಎಂದರೆ ನಿರಂತರ ಮೆಮರಿಯಲ್ಲಿ ಸಂಗ್ರಹಿಸಲಾದ ಡೇಟಾ ಸಂಗ್ರಹ.\nಪ್ರಕಾರಗಳು: 1D, 2D, ಮಲ್ಟಿ-ಡೈಮೆನ್ಷನಲ್.\nವ್ಯತ್ಯಾಸ: ಅರೇ ಸ್ಥಿರ ಗಾತ್ರ, ಲಿಂಕ್ಡ್ ಲಿಸ್ಟ್ ಡೈನಾಮಿಕ್.\nಬಳಕೆ: ಸರ್ಚಿಂಗ್ ಮತ್ತು ಸೋರ್ಟಿಂಗ್‌ನಲ್ಲಿ ಬಳಸಲಾಗುತ್ತದೆ."
+      ]
+    }
+  },
+  {
+    "tag": "stack",
+    "patterns": {
+      "en": [
+        "What is stack?",
+        "Explain stack",
+        "Stack data structure",
+        "Define stack",
+        "Stack in DSA",
+        "Stack LIFO",
+        "Stack operations",
+        "Stack push pop",
+        "Push operation in stack",
+        "Pop operation in stack",
+        "Stack peek",
+        "Stack overflow",
+        "Stack underflow",
+        "Stack applications",
+        "Uses of stack",
+        "Stack vs queue",
+        "Difference between stack and queue",
+        "Static stack",
+        "Dynamic stack",
+        "Stack implementation",
+        "Stack using array",
+        "Stack using linked list",
+        "Stack in C",
+        "Stack in Java",
+        "Stack in Python",
+        "Recursion and stack",
+        "Stack in expression evaluation",
+        "Infix to postfix using stack",
+        "Balanced parentheses stack",
+        "Stack memory",
+        "Call stack",
+        "Stack trace",
+        "Stack frame",
+        "Stack pointer",
+        "Stack time complexity",
+        "Stack space complexity",
+        "Stack advantages",
+        "Stack disadvantages",
+        "Stack top element",
+        "Stack empty check",
+        "Stack full check",
+        "Stack size",
+        "Stack traversal",
+        "Stack reverse",
+        "Stack sorting"
+      ],
+      "hi": [
+        "स्टैक क्या है?",
+        "स्टैक समझाइए",
+        "स्टैक की परिभाषा",
+        "स्टैक डेटा स्ट्रक्चर",
+        "LIFO क्या है",
+        "स्टैक ऑपरेशन",
+        "पुश ऑपरेशन",
+        "पॉप ऑपरेशन",
+        "स्टैक ओवरफ्लो",
+        "स्टैक अंडरफ्लो",
+        "स्टैक के उपयोग",
+        "स्टैक और क्यू में अंतर",
+        "स्टैक इम्प्लीमेंटेशन",
+        "ऐरे से स्टैक",
+        "लिंक्ड लिस्ट से स्टैक",
+        "C में स्टैक",
+        "Java में स्टैक",
+        "Python में स्टैक",
+        "रिकर्शन में स्टैक",
+        "एक्सप्रेशन इवैल्यूएशन",
+        "इनफिक्स से पोस्टफिक्स",
+        "बैलेंस्ड पैरेन्थेसिस",
+        "स्टैक मेमोरी",
+        "कॉल स्टैक",
+        "स्टैक टाइम कॉम्प्लेक्सिटी",
+        "स्टैक के फायदे",
+        "स्टैक के नुकसान",
+        "स्टैक का उदाहरण",
+        "स्टैक प्रोग्राम",
+        "स्टैक पीक"
+      ],
+      "kn": [
+        "ಸ್ಟಾಕ್ ಎಂದರೇನು?",
+        "ಸ್ಟಾಕ್ ವಿವರಿಸಿ",
+        "ಸ್ಟಾಕ್ ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್",
+        "LIFO ಎಂದರೇನು",
+        "ಸ್ಟಾಕ್ ಆಪರೇಷನ್",
+        "ಪುಶ್ ಆಪರೇಷನ್",
+        "ಪಾಪ್ ಆಪರೇಷನ್",
+        "ಸ್ಟಾಕ್ ಓವರ್‌ಫ್ಲೋ",
+        "ಸ್ಟಾಕ್ ಅಂಡರ್‌ಫ್ಲೋ",
+        "ಸ್ಟಾಕ್ ಬಳಕೆ",
+        "ಸ್ಟಾಕ್ ಮತ್ತು ಕ್ಯೂ ವ್ಯತ್ಯಾಸ",
+        "ಸ್ಟಾಕ್ ಇಂಪ್ಲಿಮೆಂಟೇಶನ್",
+        "ಅರೇ ಬಳಸಿ ಸ್ಟಾಕ್",
+        "ಲಿಂಕ್ಡ್ ಲಿಸ್ಟ್ ಬಳಸಿ ಸ್ಟಾಕ್",
+        "C ನಲ್ಲಿ ಸ್ಟಾಕ್",
+        "Java ನಲ್ಲಿ ಸ್ಟಾಕ್",
+        "ರಿಕರ್ಷನ್ ಮತ್ತು ಸ್ಟಾಕ್",
+        "ಇನ್‌ಫಿಕ್ಸ್ ಟು ಪೋಸ್ಟ್‌ಫಿಕ್ಸ್",
+        "ಸ್ಟಾಕ್ ಟೈಮ್ ಕಾಂಪ್ಲೆಕ್ಸಿಟಿ",
+        "ಸ್ಟಾಕ್ ಉದಾಹರಣೆ"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Definition: Stack is a linear data structure that follows LIFO (Last In First Out).\nTypes: Static and Dynamic stack.\nDifference: Stack vs Queue – stack uses LIFO, queue uses FIFO.\nUses: Used in recursion, expression evaluation, and backtracking."
+      ],
+      "hi": [
+        "परिभाषा: स्टैक एक डेटा संरचना है जो LIFO सिद्धांत पर काम करती है।\nप्रकार: स्थिर और गतिशील स्टैक।\nअंतर: स्टैक LIFO उपयोग करता है, क्यू FIFO।\nउपयोग: रिकर्शन और एक्सप्रेशन इवैल्यूएशन में।"
+      ],
+      "kn": [
+        "ವಿವರಣೆ: ಸ್ಟಾಕ್ ಒಂದು ಲೀನಿಯರ್ ಡೇಟಾ ಸ್ಟ್ರಕ್ಚರ್, LIFO ನಿಯಮ ಅನುಸರಿಸುತ್ತದೆ.\nಪ್ರಕಾರಗಳು: ಸ್ಟ್ಯಾಟಿಕ್ ಮತ್ತು ಡೈನಾಮಿಕ್.\nವ್ಯತ್ಯಾಸ: ಸ್ಟಾಕ್ LIFO, ಕ್ಯೂ FIFO.\nಬಳಕೆ: ರಿಕರ್ಷನ್ ಮತ್ತು ಎಕ್ಸ್‌ಪ್ರೆಷನ್ ಇವಾಲ್ಯುಯೇಷನ್‌ನಲ್ಲಿ."
+      ]
+    }
+  },
+  {
+    "tag": "machine_learning_definition",
+    "patterns": {
+      "en": [
+        "What is machine learning?",
+        "What is ML?",
+        "Define ML",
+        "Explain machine learning",
+        "Machine learning definition",
+        "What is ml",
+        "ml definition",
+        "Types of ML",
+        "Supervised learning",
+        "Unsupervised learning",
+        "Reinforcement learning",
+        "ML basics",
+        "ML vs AI",
+        "Machine learning algorithms"
+      ],
+      "hi": [
+        "मशीन लर्निंग क्या है?",
+        "ML क्या है?",
+        "मशीन लर्निंग की परिभाषा",
+        "ML समझाइए",
+        "Machine learning definition",
+        "ML types",
+        "Supervised learning",
+        "Unsupervised learning"
+      ],
+      "kn": [
+        "ಮಶೀನ್ ಲರ್ನಿಂಗ್ ಎಂದರೇನು?",
+        "ML ಎಂದರೇನು?",
+        "ಮಶೀನ್ ಲರ್ನಿಂಗ್ ವಿವರಣೆ",
+        "ML ಬೇಸಿಕ್ಸ್",
+        "ಸೂಪರ್‌ವೈಸ್ಡ್ ಲರ್ನಿಂಗ್"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Machine Learning (ML) is a subset of AI where systems learn from data patterns without being explicitly programmed. Key types: Supervised (labeled data), Unsupervised (patterns), Reinforcement (rewards). Algorithms improve automatically with experience. ML vs AI: ML is AI's learning method."
+      ],
+      "hi": [
+        "मशीन लर्निंग (ML) AI का उपसमुच्चय है जहाँ सिस्टम डेटा से सीखते हैं बिना स्पष्ट प्रोग्रामिंग के। प्रकार: Supervised, Unsupervised, Reinforcement। ML vs AI: ML AI का सीखने का तरीका है।"
+      ],
+      "kn": [
+        "ಮಶೀನ್ ಲರ್ನಿಂಗ್ (ML) AI ಉಪಗಣ. ಸಿಸ್ಟಮ್‌ಗಳು ಸ್ಪಷ್ಟ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಇಲ್ಲದೆ ಡೇಟಾ ಮಾದರಿಗಳಿಂದ ಕಲಿಯುತ್ತವೆ. ಪ್ರಕಾರ: Supervised, Unsupervised. ML vs AI: ML AI ಕಲಿಕೆ ವಿಧಾನ."
+      ]
+    }
+  },
+  {
+    "tag": "machine_learning_algorithms",
+    "patterns": {
+      "en": [
+        "ML algorithms",
+        "Linear regression",
+        "Logistic regression",
+        "Decision tree",
+        "Random forest",
+        "SVM",
+        "Support vector machine",
+        "K-means clustering",
+        "KNN algorithm",
+        "Naive Bayes",
+        "Gradient descent",
+        "Bias variance tradeoff",
+        "Overfitting underfitting",
+        "Regularization",
+        "Cross validation",
+        "Feature engineering",
+        "Feature selection",
+        "Dimensionality reduction",
+        "PCA",
+        "ML model evaluation",
+        "Accuracy precision recall F1",
+        "Confusion matrix",
+        "ROC curve AUC",
+        "ML with Python",
+        "Scikit-learn",
+        "ML pipeline",
+        "ML deployment",
+        "Transfer learning",
+        "Ensemble methods",
+        "Bagging boosting",
+        "XGBoost",
+        "Neural network",
+        "Deep learning basics"
+      ],
+      "hi": [
+        "ML algorithms",
+        "लीनियर रिग्रेशन",
+        "लॉजिस्टिक रिग्रेशन",
+        "डिसिजन ट्री",
+        "रैंडम फॉरेस्ट",
+        "SVM क्या है",
+        "K-means clustering",
+        "KNN algorithm",
+        "Naive Bayes classifier",
+        "Gradient descent",
+        "Bias variance tradeoff",
+        "Overfitting",
+        "Underfitting",
+        "Regularization",
+        "Cross validation",
+        "Feature engineering"
+      ],
+      "kn": [
+        "ML ಅಲ್ಗಾರಿದಮ್‌ಗಳು",
+        "ಲೀನಿಯರ್ ರಿಗ್ರೆಶನ್",
+        "ಡಿಸಿಷನ್ ಟ್ರೀ",
+        "ರ್ಯಾಂಡಮ್ ಫಾರೆಸ್ಟ್",
+        "SVM",
+        "K-ಮೀನ್ಸ್ ಕ್ಲಸ್ಟರಿಂಗ್",
+        "KNN",
+        "ನೈವ್ ಬೇಸ್",
+        "ಗ್ರೇಡಿಯೆಂಟ್ ಡಿಸೆಂಟ್",
+        "ಓವರ್‌ಫಿಟಿಂಗ್"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Common ML algorithms include:\n1. Linear/Logistic Regression - for prediction\n2. Decision Tree/Random Forest - for classification\n3. SVM - for margin-based classification\n4. KNN - instance-based learning\n5. K-Means - for clustering\n6. Naive Bayes - probabilistic classification"
+      ],
+      "hi": [
+        "सामान्य ML एल्गोरिदम में शामिल हैं:\n1. लीनियर/लॉजिस्टिक रिग्रेशन - भविष्यवाणी के लिए\n2. डिसिजन ट्री/रैंडम फॉरेस्ट - वर्गीकरण के लिए\n3. SVM - मार्जिन-आधारित वर्गीकरण\n4. KNN - इंस्टेंस-आधारित लर्निंग\n5. K-Means - क्लस्टरिंग के लिए"
+      ],
+      "kn": [
+        "ಸಾಮಾನ್ಯ ML ಅಲ್ಗಾರಿದಮ್‌ಗಳು:\n1. ಲೀನಿಯರ್ ರಿಗ್ರೆಶನ್ - ಮುನ್ಸಿನ ಊಹೆಗಾಗಿ\n2. ಡಿಸಿಷನ್ ಟ್ರೀ - ವರ್ಗೀಕರಣಕ್ಕಾಗಿ\n3. K-Means - ಕ್ಲಸ್ಟರಿಂಗ್‌ಗಾಗಿ"
+      ]
+    }
+  },
+  {
+    "tag": "problem_solving_lab",
+    "patterns": {
+      "en": [
+        "Problem Solving Lab practical",
+        "Problem Solving Lab viva",
+        "C lab program",
+        "Problem solving lab experiment",
+        "Flowchart program",
+        "Algorithm design lab",
+        "Debugging lab question",
+        "C programming lab"
+      ],
+      "hi": [
+        "Problem Solving Lab practical kya hai",
+        "Problem Solving Lab viva question",
+        "C program likho",
+        "C lab program kya hai",
+        "Problem solving lab experiment",
+        "Flowchart kaise banate hain",
+        "Algorithm design lab",
+        "Debugging lab question"
+      ],
+      "kn": [
+        "Problem Solving Lab practical enu",
+        "Problem Solving Lab viva prashne",
+        "C program baradu",
+        "C lab program enu",
+        "Problem solving lab experiment",
+        "Flowchart hege madodu",
+        "Algorithm design lab",
+        "Debugging lab prashne"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Problem Solving Lab: Programs include factorial, Fibonacci, prime check, palindrome, Armstrong number, sum of digits, GCD/LCM. Viva: What is an algorithm? Compiler vs interpreter? Syntax vs logical errors? Time complexity?",
+        "Debugging tips: Check semicolons, braces matching, variable initialization, loop conditions. Trace with printf. Common errors: segmentation fault, infinite loops, uninitialized variables, off-by-one errors."
+      ],
+      "hi": [
+        "Problem Solving Lab: Programs mein factorial, Fibonacci, prime check, palindrome, Armstrong number, sum of digits, GCD/LCM hain. Viva: Algorithm kya hai? Compiler vs interpreter? Syntax vs logical errors? Time complexity?",
+        "Debugging tips: Semicolons check karein, braces matching, variable initialization, loop conditions. Printf se trace karein. Common errors: segmentation fault, infinite loops, uninitialized variables, off-by-one errors."
+      ],
+      "kn": [
+        "Problem Solving Lab: Programs nalli factorial, Fibonacci, prime check, palindrome, Armstrong number, sum of digits, GCD/LCM idde. Viva: Algorithm enu? Compiler vs interpreter? Syntax vs logical errors? Time complexity?",
+        "Debugging tips: Semicolons check madu, braces matching, variable initialization, loop conditions. Printf inda trace madu. Common errors: segmentation fault, infinite loops, uninitialized variables, off-by-one errors."
+      ]
+    }
+  },
+  {
+    "tag": "data_structure_lab",
+    "patterns": {
+      "en": [
+        "Data Structure Lab practical",
+        "Data Structure Lab viva",
+        "Write a program for array",
+        "Linked list program",
+        "Stack implementation",
+        "Queue program",
+        "Tree traversal program",
+        "Graph program",
+        "DS lab experiment"
+      ],
+      "hi": [
+        "Data Structure Lab practical kya hai",
+        "Data Structure Lab viva question",
+        "Array ka program likho",
+        "Linked list program",
+        "Stack implementation",
+        "Queue program",
+        "Tree traversal program",
+        "Graph program",
+        "Data Structure Lab assignment"
+      ],
+      "kn": [
+        "Data Structure Lab practical enu",
+        "Data Structure Lab viva prashne",
+        "Array program baradu",
+        "Linked list program",
+        "Stack implementation",
+        "Queue program",
+        "Tree traversal program",
+        "Graph program",
+        "Data Structure Lab assignment"
+      ]
+    },
+    "responses": {
+      "en": [
+        "DS Lab Programs: Array insertion/deletion/search. Linked List: singly - create, insert, delete, display. Stack using array/linked list - push, pop, peek, isEmpty. Queue - enqueue, dequeue using circular array.",
+        "Tree Programs: Binary tree creation, inorder, preorder, postorder traversals. BST insertion, deletion, search. Graph Programs: Adjacency matrix/list, DFS, BFS. Viva: Array vs linked list? Stack vs Queue? BST vs BT?"
+      ],
+      "hi": [
+        "DS Lab Programs: Array insertion/deletion/search. Linked List: singly - create, insert, delete, display. Stack using array/linked list - push, pop, peek, isEmpty. Queue - enqueue, dequeue using circular array.",
+        "Tree Programs: Binary tree creation, inorder, preorder, postorder traversals. BST insertion, deletion, search. Graph Programs: Adjacency matrix/list, DFS, BFS. Viva: Array vs linked list? Stack vs Queue? BST vs BT?"
+      ],
+      "kn": [
+        "DS Lab Programs: Array insertion/deletion/search. Linked List: singly - create, insert, delete, display. Stack using array/linked list - push, pop, peek, isEmpty. Queue - enqueue, dequeue using circular array.",
+        "Tree Programs: Binary tree creation, inorder, preorder, postorder traversals. BST insertion, deletion, search. Graph Programs: Adjacency matrix/list, DFS, BFS. Viva: Array vs linked list? Stack vs Queue? BST vs BT?"
+      ]
+    }
+  },
+  {
+    "tag": "java_lab",
+    "patterns": {
+      "en": [
+        "Java Lab practical",
+        "Java Lab viva",
+        "Write a Java program",
+        "Java OOP program",
+        "Java applet program",
+        "Java exception handling program",
+        "Java thread program",
+        "Java file handling program",
+        "Java lab experiment"
+      ],
+      "hi": [
+        "Java Lab practical kya hai",
+        "Java Lab viva question",
+        "Java program likho",
+        "Java OOP program",
+        "Java applet program",
+        "Java exception handling program",
+        "Java thread program",
+        "Java file handling program",
+        "Java Lab assignment"
+      ],
+      "kn": [
+        "Java Lab practical enu",
+        "Java Lab viva prashne",
+        "Java program baradu",
+        "Java OOP program",
+        "Java applet program",
+        "Java exception handling program",
+        "Java thread program",
+        "Java file handling program",
+        "Java Lab assignment"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Java Lab Programs: Class & object with constructors, inheritance, method overloading/overriding, abstract class, interface, package. Applet: Draw shapes, handle mouse events. Exception Handling: Try-catch-finally, custom exceptions. Threading: Thread class, Runnable, synchronization.",
+        "Viva: JVM vs JRE vs JDK? Constructor overloading? Final vs finally vs finalize? String vs StringBuffer? Garbage collection?"
+      ],
+      "hi": [
+        "Java Lab Programs: Class & object with constructors, inheritance, method overloading/overriding, abstract class, interface, package. Applet: Shapes draw karein, mouse events handle. Exception Handling: Try-catch-finally, custom exceptions. Threading: Thread class, Runnable, synchronization.",
+        "Viva: JVM vs JRE vs JDK? Constructor overloading? Final vs finally vs finalize? String vs StringBuffer? Garbage collection?"
+      ],
+      "kn": [
+        "Java Lab Programs: Class & object with constructors, inheritance, method overloading/overriding, abstract class, interface, package. Applet: Shapes draw, mouse events handle. Exception Handling: Try-catch-finally, custom exceptions. Threading: Thread class, Runnable, synchronization.",
+        "Viva: JVM vs JRE vs JDK? Constructor overloading? Final vs finally vs finalize? String vs StringBuffer? Garbage collection?"
+      ]
+    }
+  },
+  {
+    "tag": "dbms_lab",
+    "patterns": {
+      "en": [
+        "DBMS Lab practical",
+        "DBMS Lab viva",
+        "Write a SQL query",
+        "SQL lab program",
+        "PL SQL program",
+        "DBMS Lab experiment",
+        "Normalization lab",
+        "ER diagram lab",
+        "Database lab practical"
+      ],
+      "hi": [
+        "DBMS Lab practical kya hai",
+        "DBMS Lab viva question",
+        "SQL query likho",
+        "SQL lab program",
+        "PL SQL program",
+        "DBMS Lab experiment",
+        "Normalization lab",
+        "ER diagram lab",
+        "DBMS Lab assignment"
+      ],
+      "kn": [
+        "DBMS Lab practical enu",
+        "DBMS Lab viva prashne",
+        "SQL query baradu",
+        "SQL lab program",
+        "PL SQL program",
+        "DBMS Lab experiment",
+        "Normalization lab",
+        "ER diagram lab",
+        "DBMS Lab assignment"
+      ]
+    },
+    "responses": {
+      "en": [
+        "DBMS Lab SQL: CREATE TABLE emp(emp_id INT PRIMARY KEY, name VARCHAR(50), salary DECIMAL(10,2), dept_id INT); INSERT INTO emp VALUES(1,'John',50000,10); SELECT * FROM emp WHERE salary > 40000;",
+        "Joins: SELECT e.name, d.dept_name FROM emp e INNER JOIN dept d ON e.dept_id = d.dept_id; Aggregate: SELECT dept_id, AVG(salary) FROM emp GROUP BY dept_id HAVING COUNT(*) > 2;",
+        "PL/SQL: CREATE OR REPLACE PROCEDURE get_bonus(p_id IN INT, bonus OUT DECIMAL) IS BEGIN SELECT salary*0.1 INTO bonus FROM emp WHERE emp_id = p_id; END;",
+        "Normalization: 1NF - atomic values, 2NF - no partial dependency, 3NF - no transitive dependency. ER diagrams: Entities (rectangle), Attributes (ellipse), Relationships (diamond).",
+        "Viva: Primary key vs Foreign key? WHERE vs HAVING? Types of joins? What is a trigger? ACID properties?"
+      ],
+      "hi": [
+        "DBMS Lab SQL: CREATE TABLE emp(emp_id INT PRIMARY KEY, name VARCHAR(50), salary DECIMAL(10,2), dept_id INT); INSERT INTO emp VALUES(1,'John',50000,10); SELECT * FROM emp WHERE salary > 40000;",
+        "Joins: SELECT e.name, d.dept_name FROM emp e INNER JOIN dept d ON e.dept_id = d.dept_id; Aggregate: SELECT dept_id, AVG(salary) FROM emp GROUP BY dept_id HAVING COUNT(*) > 2;",
+        "PL/SQL: CREATE OR REPLACE PROCEDURE get_bonus(p_id IN INT, bonus OUT DECIMAL) IS BEGIN SELECT salary*0.1 INTO bonus FROM emp WHERE emp_id = p_id; END;",
+        "Normalization: 1NF - atomic values, 2NF - no partial dependency, 3NF - no transitive dependency. ER diagrams: Entities (rectangle), Attributes (ellipse), Relationships (diamond).",
+        "Viva: Primary key vs Foreign key? WHERE vs HAVING? Joins ke types? Trigger kya hai? ACID properties?"
+      ],
+      "kn": [
+        "DBMS Lab SQL: CREATE TABLE emp(emp_id INT PRIMARY KEY, name VARCHAR(50), salary DECIMAL(10,2), dept_id INT); INSERT INTO emp VALUES(1,'John',50000,10); SELECT * FROM emp WHERE salary > 40000;",
+        "Joins: SELECT e.name, d.dept_name FROM emp e INNER JOIN dept d ON e.dept_id = d.dept_id; Aggregate: SELECT dept_id, AVG(salary) FROM emp GROUP BY dept_id HAVING COUNT(*) > 2;",
+        "PL/SQL: CREATE OR REPLACE PROCEDURE get_bonus(p_id IN INT, bonus OUT DECIMAL) IS BEGIN SELECT salary*0.1 INTO bonus FROM emp WHERE emp_id = p_id; END;",
+        "Normalization: 1NF - atomic values, 2NF - no partial dependency, 3NF - no transitive dependency. ER diagrams: Entities (rectangle), Attributes (ellipse), Relationships (diamond).",
+        "Viva: Primary key vs Foreign key? WHERE vs HAVING? Joins na taramgalu? Trigger enu? ACID properties?"
+      ]
+    }
+  },
+  {
+    "tag": "computer_networks_lab",
+    "patterns": {
+      "en": [
+        "Computer Networks Lab practical",
+        "Computer Networks Lab viva",
+        "CN Lab program",
+        "Socket programming lab",
+        "Packet tracer lab",
+        "Subnetting lab",
+        "Network protocol lab",
+        "CN Lab assignment"
+      ],
+      "hi": [
+        "Computer Networks Lab practical kya hai",
+        "Computer Networks Lab viva question",
+        "Socket programming lab",
+        "Packet tracer lab",
+        "Subnetting lab",
+        "Network protocol lab",
+        "CN Lab assignment"
+      ],
+      "kn": [
+        "Computer Networks Lab practical enu",
+        "Computer Networks Lab viva prashne",
+        "Socket programming lab",
+        "Packet tracer lab",
+        "Subnetting lab",
+        "Network protocol lab",
+        "CN Lab assignment"
+      ]
+    },
+    "responses": {
+      "en": [
+        "CN Lab: Socket programming (TCP/UDP), subnetting calculations, protocol analysis with Wireshark, Packet Tracer simulations.",
+        "TCP Server: socket() -> bind() -> listen() -> accept() -> recv/send() -> close(). TCP Client: socket() -> connect() -> send/recv() -> close().",
+        "Subnetting Example: 192.168.1.0/26 -> Subnet mask: 255.255.255.192, Networks: 192.168.1.0, 192.168.1.64, 192.168.1.128, 192.168.1.192. Hosts per subnet: 62.",
+        "Packet Tracer: Design network with routers, switches, PCs. Configure static routing, DHCP, DNS, VLANs, NAT, ACLs.",
+        "Viva: OSI 7 layers? TCP vs UDP? IP address classes? What is NAT? Router vs Switch? What is bandwidth?"
+      ],
+      "hi": [
+        "CN Lab: Socket programming (TCP/UDP), subnetting calculations, protocol analysis with Wireshark, Packet Tracer simulations.",
+        "TCP Server: socket() -> bind() -> listen() -> accept() -> recv/send() -> close(). TCP Client: socket() -> connect() -> send/recv() -> close().",
+        "Subnetting Example: 192.168.1.0/26 -> Subnet mask: 255.255.255.192, Networks: 192.168.1.0, 192.168.1.64, 192.168.1.128, 192.168.1.192. Hosts per subnet: 62.",
+        "Packet Tracer: Network design karein routers, switches, PCs ke saath. Static routing, DHCP, DNS, VLANs, NAT, ACLs configure karein.",
+        "Viva: OSI 7 layers? TCP vs UDP? IP address classes? NAT kya hai? Router vs Switch? Bandwidth kya hai?"
+      ],
+      "kn": [
+        "CN Lab: Socket programming (TCP/UDP), subnetting calculations, protocol analysis with Wireshark, Packet Tracer simulations.",
+        "TCP Server: socket() -> bind() -> listen() -> accept() -> recv/send() -> close(). TCP Client: socket() -> connect() -> send/recv() -> close().",
+        "Subnetting Example: 192.168.1.0/26 -> Subnet mask: 255.255.255.192, Networks: 192.168.1.0, 192.168.1.64, 192.168.1.128, 192.168.1.192. Hosts per subnet: 62.",
+        "Packet Tracer: Network design madu routers, switches, PCs jothege. Static routing, DHCP, DNS, VLANs, NAT, ACLs configure.",
+        "Viva: OSI 7 layers? TCP vs UDP? IP address classes? NAT enu? Router vs Switch? Bandwidth enu?"
+      ]
+    }
+  },
+  {
+    "tag": "python_programming_lab",
+    "patterns": {
+      "en": [
+        "Python Programming Lab practical",
+        "Python Lab viva",
+        "Write a Python program",
+        "Python NumPy program",
+        "Python Pandas program",
+        "Python file handling program",
+        "Python GUI program",
+        "Python lab experiment",
+        "Python Lab assignment",
+        "Python programming practical"
+      ],
+      "hi": [
+        "Python Programming Lab practical kya hai",
+        "Python Lab viva question",
+        "Python program likho",
+        "Python NumPy program",
+        "Python Pandas program",
+        "Python file handling program",
+        "Python GUI program",
+        "Python lab experiment",
+        "Python Lab assignment",
+        "Python practical"
+      ],
+      "kn": [
+        "Python Programming Lab practical enu",
+        "Python Lab viva prashne",
+        "Python program baradu",
+        "Python NumPy program",
+        "Python Pandas program",
+        "Python file handling program",
+        "Python GUI program",
+        "Python lab experiment",
+        "Python Lab assignment",
+        "Python practical"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Python Lab: Basic programs - factorial, Fibonacci, prime check, palindrome, list/dict operations, file read/write. NumPy: Array creation, reshape, slice, matrix multiply, mean/std.",
+        "Pandas: df = pd.read_csv('data.csv'); df.head(); df.describe(); df.groupby('col').sum(); df.dropna(); df.fillna(0); Data filtering and merging.",
+        "Matplotlib: plt.plot(x,y); plt.bar(x,y); plt.hist(data); plt.scatter(x,y); plt.title(); plt.show(). Seaborn: sns.heatmap(corr); sns.pairplot(df); sns.boxplot(x,y,data=df).",
+        "GUI (Tkinter): root = Tk(); Label(root,text='Hello').pack(); Entry(root).pack(); Button(root,command=callback).pack(); mainloop().",
+        "Viva: List vs Tuple vs Set? What is NumPy array? DataFrame vs Series? What is lambda? How to handle exceptions?"
+      ],
+      "hi": [
+        "Python Lab: Basic programs - factorial, Fibonacci, prime check, palindrome, list/dict operations, file read/write. NumPy: Array creation, reshape, slice, matrix multiply, mean/std.",
+        "Pandas: df = pd.read_csv('data.csv'); df.head(); df.describe(); df.groupby('col').sum(); df.dropna(); df.fillna(0); Data filtering and merging.",
+        "Matplotlib: plt.plot(x,y); plt.bar(x,y); plt.hist(data); plt.scatter(x,y); plt.title(); plt.show(). Seaborn: sns.heatmap(corr); sns.pairplot(df); sns.boxplot(x,y,data=df).",
+        "GUI (Tkinter): root = Tk(); Label(root,text='Hello').pack(); Entry(root).pack(); Button(root,command=callback).pack(); mainloop().",
+        "Viva: List vs Tuple vs Set? NumPy array kya hai? DataFrame vs Series? Lambda kya hai? Exceptions kaise handle karte hain?"
+      ],
+      "kn": [
+        "Python Lab: Basic programs - factorial, Fibonacci, prime check, palindrome, list/dict operations, file read/write. NumPy: Array creation, reshape, slice, matrix multiply, mean/std.",
+        "Pandas: df = pd.read_csv('data.csv'); df.head(); df.describe(); df.groupby('col').sum(); df.dropna(); df.fillna(0); Data filtering and merging.",
+        "Matplotlib: plt.plot(x,y); plt.bar(x,y); plt.hist(data); plt.scatter(x,y); plt.title(); plt.show(). Seaborn: sns.heatmap(corr); sns.pairplot(df); sns.boxplot(x,y,data=df).",
+        "GUI (Tkinter): root = Tk(); Label(root,text='Hello').pack(); Entry(root).pack(); Button(root,command=callback).pack(); mainloop().",
+        "Viva: List vs Tuple vs Set? NumPy array enu? DataFrame vs Series? Lambda enu? Exceptions hege handle maduttare?"
+      ]
+    }
+  },
+  {
+    "tag": "daa_lab",
+    "patterns": {
+      "en": [
+        "DAA Lab practical",
+        "DAA Lab viva",
+        "DAA Lab program",
+        "Design and Analysis of Algorithms Lab",
+        "Sorting program lab",
+        "Searching program lab",
+        "Greedy algorithm program",
+        "Dynamic programming lab",
+        "Graph algorithm program",
+        "DAA Lab assignment",
+        "Algorithm lab practical"
+      ],
+      "hi": [
+        "DAA Lab practical kya hai",
+        "DAA Lab viva question",
+        "DAA Lab program",
+        "Design and Analysis of Algorithms Lab",
+        "Sorting program lab",
+        "Searching program lab",
+        "Greedy algorithm program",
+        "Dynamic programming lab",
+        "Graph algorithm program",
+        "DAA Lab assignment",
+        "DAA lab experiment"
+      ],
+      "kn": [
+        "DAA Lab practical enu",
+        "DAA Lab viva prashne",
+        "DAA Lab program",
+        "Design and Analysis of Algorithms Lab",
+        "Sorting program lab",
+        "Searching program lab",
+        "Greedy algorithm program",
+        "Dynamic programming lab",
+        "Graph algorithm program",
+        "DAA Lab assignment",
+        "DAA lab experiment"
+      ]
+    },
+    "responses": {
+      "en": [
+        "DAA Lab: Sorting - Bubble Sort O(n^2), Selection Sort, Insertion Sort, Merge Sort O(n log n), Quick Sort O(n log n avg), Heap Sort. Searching - Linear O(n), Binary O(log n).",
+        "Greedy: Fractional Knapsack, Activity Selection, Huffman Coding, Prim's MST, Kruskal's MST, Dijkstra's Shortest Path. Make locally optimal choices.",
+        "Dynamic Programming: 0/1 Knapsack, Longest Common Subsequence, Matrix Chain Multiplication, Coin Change. Key: Optimal substructure + overlapping subproblems. Memoization vs tabulation.",
+        "Graph: DFS (recursion/stack), BFS (queue), shortest path algorithms, minimum spanning tree, topological sort, cycle detection. Represent graphs using adjacency list/matrix.",
+        "Viva: Time complexity notation? Divide and conquer? Greedy vs DP? P vs NP? Backtracking? What is amortized analysis?"
+      ],
+      "hi": [
+        "DAA Lab: Sorting - Bubble Sort O(n^2), Selection Sort, Insertion Sort, Merge Sort O(n log n), Quick Sort O(n log n avg), Heap Sort. Searching - Linear O(n), Binary O(log n).",
+        "Greedy: Fractional Knapsack, Activity Selection, Huffman Coding, Prim's MST, Kruskal's MST, Dijkstra's Shortest Path. Make locally optimal choices.",
+        "Dynamic Programming: 0/1 Knapsack, Longest Common Subsequence, Matrix Chain Multiplication, Coin Change. Key: Optimal substructure + overlapping subproblems. Memoization vs tabulation.",
+        "Graph: DFS (recursion/stack), BFS (queue), shortest path algorithms, minimum spanning tree, topological sort, cycle detection. Represent graphs using adjacency list/matrix.",
+        "Viva: Time complexity notation? Divide and conquer? Greedy vs DP? P vs NP? Backtracking? What is amortized analysis?"
+      ],
+      "kn": [
+        "DAA Lab: Sorting - Bubble Sort O(n^2), Selection Sort, Insertion Sort, Merge Sort O(n log n), Quick Sort O(n log n avg), Heap Sort. Searching - Linear O(n), Binary O(log n).",
+        "Greedy: Fractional Knapsack, Activity Selection, Huffman Coding, Prim's MST, Kruskal's MST, Dijkstra's Shortest Path. Make locally optimal choices.",
+        "Dynamic Programming: 0/1 Knapsack, Longest Common Subsequence, Matrix Chain Multiplication, Coin Change. Key: Optimal substructure + overlapping subproblems. Memoization vs tabulation.",
+        "Graph: DFS (recursion/stack), BFS (queue), shortest path algorithms, minimum spanning tree, topological sort, cycle detection. Represent graphs using adjacency list/matrix.",
+        "Viva: Time complexity notation? Divide and conquer? Greedy vs DP? P vs NP? Backtracking? What is amortized analysis?"
+      ]
+    }
+  },
+  {
+    "tag": "internet_technologies_lab",
+    "patterns": {
+      "en": [
+        "Internet Technologies Lab practical",
+        "Internet Technologies Lab viva",
+        "HTTP lab experiment",
+        "DNS lab practical",
+        "Socket programming lab",
+        "Web protocols lab",
+        "Internet tech lab assignment",
+        "Network layer lab",
+        "OSI model lab"
+      ],
+      "hi": [
+        "Internet Technologies Lab practical kya hai",
+        "Internet Technologies Lab viva question",
+        "HTTP lab experiment",
+        "DNS lab practical",
+        "Socket programming lab",
+        "Web protocols lab",
+        "Internet tech lab assignment",
+        "Network layer lab",
+        "OSI model lab"
+      ],
+      "kn": [
+        "Internet Technologies Lab practical enu",
+        "Internet Technologies Lab viva prashne",
+        "HTTP lab experiment",
+        "DNS lab practical",
+        "Socket programming lab",
+        "Web protocols lab",
+        "Internet tech lab assignment",
+        "Network layer lab",
+        "OSI model lab"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Internet Technologies Lab covers protocols like HTTP, DNS, TCP/IP, SSL/TLS and network services. Practical work includes socket programming, packet inspection, subnetting, and OSI model analysis.",
+        "Viva: What is HTTP? How does DNS resolve a domain? What are the OSI layers? Explain TCP vs UDP, DNS record types, SSL/TLS purpose, and how routers forward packets."
+      ],
+      "hi": [
+        "Internet Technologies Lab mein HTTP, DNS, TCP/IP, SSL/TLS jaise protocols cover kiye jaate hain. Practical tasks mein socket programming, packet inspection, subnetting, aur OSI model analysis hota hai.",
+        "Viva: HTTP kya hai? DNS domain ko kaise resolve karta hai? OSI layers kya hain? TCP vs UDP, DNS record types, SSL/TLS ka purpose, router packets kaise forward karta hai."
+      ],
+      "kn": [
+        "Internet Technologies Lab nalli HTTP, DNS, TCP/IP, SSL/TLS thara protocols cover agutte. Practical tasks alli socket programming, packet inspection, subnetting, mattu OSI model analysis irutte.",
+        "Viva: HTTP enu? DNS domain na hege resolve madutte? OSI layers yenu? TCP vs UDP, DNS record types, SSL/TLS purpose yenu, router packets na hege forward madutte?"
+      ]
+    }
+  },
+  {
+    "tag": "data_analytics_lab",
+    "patterns": {
+      "en": [
+        "Data Analytics Lab practical",
+        "Data Analytics Lab viva",
+        "Pandas lab program",
+        "Matplotlib lab exercise",
+        "Data cleaning lab",
+        "Data visualization lab",
+        "Analytics lab assignment",
+        "Exploratory data analysis lab",
+        "Data analytics experiment"
+      ],
+      "hi": [
+        "Data Analytics Lab practical kya hai",
+        "Data Analytics Lab viva question",
+        "Pandas lab program",
+        "Matplotlib lab exercise",
+        "Data cleaning lab",
+        "Data visualization lab",
+        "Analytics lab assignment",
+        "Exploratory data analysis lab",
+        "Data analytics experiment"
+      ],
+      "kn": [
+        "Data Analytics Lab practical enu",
+        "Data Analytics Lab viva prashne",
+        "Pandas lab program",
+        "Matplotlib lab exercise",
+        "Data cleaning lab",
+        "Data visualization lab",
+        "Analytics lab assignment",
+        "Exploratory data analysis lab",
+        "Data analytics experiment"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Data Analytics Lab includes reading datasets, cleaning data, analyzing trends, and creating visualizations with Pandas and Matplotlib. Common tasks: groupby, pivot tables, missing value handling, and plotting charts.",
+        "Viva: How do you load a CSV in Pandas? What is groupby? How do you handle missing values? What types of charts are used for categorical vs numerical data?"
+      ],
+      "hi": [
+        "Data Analytics Lab mein datasets read karna, data clean karna, trends analyze karna, aur Pandas aur Matplotlib se visualizations banana aata hai. Common tasks: groupby, pivot tables, missing values handle karna, aur charts banana.",
+        "Viva: Pandas mein CSV kaise load karte hain? Groupby kya hai? Missing values ko kaise handle karte hain? Categorical aur numerical data ke liye kaunse charts use hote hain?"
+      ],
+      "kn": [
+        "Data Analytics Lab nalli datasets na read madodu, data clean madodu, trends analyze madodu, mattu Pandas mattu Matplotlib use madi visualizations madodu barutte. Common tasks: groupby, pivot tables, missing values handle madodu, mattu charts madodu.",
+        "Viva: Pandas alli CSV hege load madutte? Groupby enu? Missing values na hege handle madutte? Categorical mattu numerical data ge yava charts use maduttare?"
+      ]
+    }
+  },
+  {
+    "tag": "web_programming_lab",
+    "patterns": {
+      "en": [
+        "Web Programming Lab practical",
+        "Web Programming Lab viva",
+        "HTML CSS JS lab",
+        "Web application lab",
+        "Frontend development lab",
+        "Web framework lab",
+        "Responsive design lab",
+        "Website lab experiment",
+        "Web programming assignment"
+      ],
+      "hi": [
+        "Web Programming Lab practical kya hai",
+        "Web Programming Lab viva question",
+        "HTML CSS JS lab",
+        "Web application lab",
+        "Frontend development lab",
+        "Web framework lab",
+        "Responsive design lab",
+        "Website lab experiment",
+        "Web programming assignment"
+      ],
+      "kn": [
+        "Web Programming Lab practical enu",
+        "Web Programming Lab viva prashne",
+        "HTML CSS JS lab",
+        "Web application lab",
+        "Frontend development lab",
+        "Web framework lab",
+        "Responsive design lab",
+        "Website lab experiment",
+        "Web programming assignment"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Web Programming Lab focuses on HTML, CSS, JavaScript, responsive design, and simple web apps. Common experiments include form handling, DOM manipulation, AJAX requests, and connecting frontend to backend APIs.",
+        "Viva: What is HTML? What is CSS box model? How does JavaScript manipulate the DOM? What is responsive design? How does client-server communication work?"
+      ],
+      "hi": [
+        "Web Programming Lab mein HTML, CSS, JavaScript, responsive design, aur simple web apps par focus hota hai. Common experiments mein form handling, DOM manipulation, AJAX requests, aur frontend-backend API connection shamil hain.",
+        "Viva: HTML kya hai? CSS box model kya hai? JavaScript DOM ko kaise manipulate karta hai? Responsive design kya hai? Client-server communication kaise kaam karti hai?"
+      ],
+      "kn": [
+        "Web Programming Lab nalli HTML, CSS, JavaScript, responsive design, mattu simple web apps mele focus idde. Common experiments alli form handling, DOM manipulation, AJAX requests, mattu frontend-backend API connection idde.",
+        "Viva: HTML enu? CSS box model enu? JavaScript DOM na hege manipulate madutte? Responsive design enu? Client-server communication hege kelasa madutte?"
+      ]
+    }
+  },
+  {
+    "tag": "machine_learning_lab",
+    "patterns": {
+      "en": [
+        "Machine Learning Lab practical",
+        "Machine Learning Lab viva",
+        "ML Lab experiment",
+        "Neural network lab",
+        "Classification lab",
+        "Regression lab",
+        "Model training lab",
+        "Data science lab",
+        "Machine Learning lab assignment"
+      ],
+      "hi": [
+        "Machine Learning Lab practical kya hai",
+        "Machine Learning Lab viva question",
+        "ML Lab experiment",
+        "Neural network lab",
+        "Classification lab",
+        "Regression lab",
+        "Model training lab",
+        "Data science lab",
+        "Machine Learning lab assignment"
+      ],
+      "kn": [
+        "Machine Learning Lab practical enu",
+        "Machine Learning Lab viva prashne",
+        "ML Lab experiment",
+        "Neural network lab",
+        "Classification lab",
+        "Regression lab",
+        "Model training lab",
+        "Data science lab",
+        "Machine Learning lab assignment"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Machine Learning Lab includes training models on datasets, working with supervised and unsupervised learning, and evaluating accuracy. Typical experiments include linear regression, logistic regression, decision trees, and clustering.",
+        "Viva: What is supervised learning? What is overfitting? How do you evaluate a model? What is a confusion matrix? What is feature engineering?"
+      ],
+      "hi": [
+        "Machine Learning Lab mein datasets par models train karna, supervised aur unsupervised learning se kaam lena, aur accuracy evaluate karna shamil hai. Typical experiments mein linear regression, logistic regression, decision trees, aur clustering hote hain.",
+        "Viva: Supervised learning kya hai? Overfitting kya hai? Model ko kaise evaluate karte hain? Confusion matrix kya hai? Feature engineering kya hai?"
+      ],
+      "kn": [
+        "Machine Learning Lab nalli datasets mele models train madodu, supervised mattu unsupervised learning mele kelasa madodu, mattu accuracy evaluate madodu shamil agutte. Typical experiments alli linear regression, logistic regression, decision trees, mattu clustering idde.",
+        "Viva: Supervised learning enu? Overfitting yenu? Model na hege evaluate madutte? Confusion matrix enu? Feature engineering enu?"
+      ]
+    }
+  },
+  {
+    "tag": "mobile_app_development_lab",
+    "patterns": {
+      "en": [
+        "Mobile App Development Lab practical",
+        "Mobile App Dev Lab viva",
+        "Android lab program",
+        "Flutter lab experiment",
+        "React Native lab",
+        "App deployment lab",
+        "Mobile app lab assignment",
+        "iOS lab practical",
+        "Mobile application lab"
+      ],
+      "hi": [
+        "Mobile App Development Lab practical kya hai",
+        "Mobile App Dev Lab viva question",
+        "Android lab program",
+        "Flutter lab experiment",
+        "React Native lab",
+        "App deployment lab",
+        "Mobile app lab assignment",
+        "iOS lab practical",
+        "Mobile application lab"
+      ],
+      "kn": [
+        "Mobile App Development Lab practical enu",
+        "Mobile App Dev Lab viva prashne",
+        "Android lab program",
+        "Flutter lab experiment",
+        "React Native lab",
+        "App deployment lab",
+        "Mobile app lab assignment",
+        "iOS lab practical",
+        "Mobile application lab"
+      ]
+    },
+    "responses": {
+      "en": [
+        "Mobile App Development Lab covers building Android/iOS apps, UI design, event handling, and deployment. Common experiments include simple calculator apps, ToDo lists, and API-based data fetching in Flutter or React Native.",
+        "Viva: What is an Activity/Fragment? How do you handle button clicks? What is an emulator? How do you publish an app to Google Play or App Store?"
+      ],
+      "hi": [
+        "Mobile App Development Lab mein Android/iOS apps banana, UI design, event handling, aur deployment cover hota hai. Common experiments mein calculator apps, ToDo lists, aur API-based data fetching in Flutter ya React Native shamil hain.",
+        "Viva: Activity/Fragment kya hai? Button clicks ko kaise handle karte hain? Emulator kya hota hai? App Google Play ya App Store par kaise publish karte hain?"
+      ],
+      "kn": [
+        "Mobile App Development Lab nalli Android/iOS apps build madodu, UI design, event handling, mattu deployment cover agutte. Common experiments alli calculator apps, ToDo lists, mattu API-based data fetching in Flutter athava React Native idde.",
+        "Viva: Activity/Fragment yenu? Button clicks na hege handle madutte? Emulator yenu? App na Google Play athava App Store ge hege publish madutte?"
+      ]
+    }
+  }
+]

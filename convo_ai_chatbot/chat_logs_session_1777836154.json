@@ -1,0 +1,9 @@
+{
+  "session_id": "session_1777836154",
+  "history": [
+    {
+      "timestamp": "2026-05-04T00:52:58.334191",
+      "user": "hello",
+      "bot": "Hello! How can I help you with your studies today? I can answer questions about programming, data structures, algorithms, web development, and other computer science subjects! [greeting:100%]",
+      "intent": "detected",
+      "confidence": 

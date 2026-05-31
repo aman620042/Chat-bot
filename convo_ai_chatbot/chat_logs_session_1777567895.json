@@ -1,0 +1,17 @@
+{
+  "session_id": "session_1777567895",
+  "history": [
+    {
+      "timestamp": "2026-04-30T22:21:40.360043",
+      "user": "hello",
+      "bot": "(general) 📌 English:\nI'm learning! Ask about programming, ML, web development, college life, or other technical subjects.\n\n📌 Hindi:\nMain seekh raha hoon! Programming, ML, web dev, college life ya anya technical vishayon ke baare mein poochiye.\n\n📌 Kannada (ಕನ್ನಡ):\nNaanu shikshisutteeni! Programming, ML, web dev, college life athava bere technical vishayagala bagge keḷi. [fallback:0%]",
+      "intent": "detected",
+      "confidence": 0.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-04-30T22:21:50.078180",
+      "user": "what is ml",
+      "bot": "ML is AI that learns from data without explicit programming.\nTypes: Supervised, Unsupervised, Reinforcement Learning.\nAlgorithms: Linear Regression, Decision Tree, SVM, KNN, K-Means.\nUses: Predictions, pattern recognition, recommendations. [machine_learning:98%]",
+      "intent": "detected",
+      "confidence": 

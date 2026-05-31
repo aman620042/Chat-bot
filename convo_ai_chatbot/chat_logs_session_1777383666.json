@@ -1,0 +1,33 @@
+{
+  "session_id": "session_1777383666",
+  "history": [
+    {
+      "timestamp": "2026-04-28T19:11:16.675967",
+      "user": "what is dbms",
+      "bot": "DBMS (Database Management System) is software that helps to create, store, manage, and control data in a database. It acts as an interface between the user and the database. [dbms:150%]",
+      "intent": "detected",
+      "confidence": 1.5,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-04-28T19:11:26.020008",
+      "user": "dbms kya hai",
+      "bot": "DBMS (डेटाबेस मैनेजमेंट सिस्टम) एक सॉफ्टवेयर है जो डेटा को स्टोर, मैनेज और कंट्रोल करने में मदद करता है। यह यूज़र और डेटाबेस के बीच इंटरफ़ेस की तरह काम करता है। [dbms:150%]",
+      "intent": "detected",
+      "confidence": 1.5,
+      "lang": "hi"
+    },
+    {
+      "timestamp": "2026-04-28T19:11:35.838994",
+      "user": "dbms enu?",
+      "bot": "DBMS (ಡೇಟಾಬೇಸ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಸಿಸ್ಟಮ್) ಒಂದು ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದ್ದು, ಡೇಟಾವನ್ನು ಸಂಗ್ರಹಿಸಲು, ನಿರ್ವಹಿಸಲು ಮತ್ತು ನಿಯಂತ್ರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಇದು ಬಳಕೆದಾರ ಮತ್ತು ಡೇಟಾಬೇಸ್ ನಡುವೆ ಇಂಟರ್ಫೇಸ್ ಆಗಿ ಕೆಲಸ ಮಾಡುತ್ತದೆ. [dbms:150%]",
+      "intent": "detected",
+      "confidence": 1.5,
+      "lang": "kn"
+    },
+    {
+      "timestamp": "2026-04-28T19:11:44.448413",
+      "user": "what is ml",
+      "bot": "Machine Learning is a field of AI where computers learn from data and make predictions or decisions. It uses algorithms to find patterns in data. [machine_learning:100%]",
+      "intent": "detected",
+      "confidence": 

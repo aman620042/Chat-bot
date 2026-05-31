@@ -1,0 +1,17 @@
+{
+  "session_id": "session_1777575143",
+  "history": [
+    {
+      "timestamp": "2026-05-01T00:22:32.079612",
+      "user": "hello",
+      "bot": "Hello! How can I help you with your studies today? I can answer questions about programming, data structures, algorithms, web development, and other computer science subjects! [greeting:100%]",
+      "intent": "detected",
+      "confidence": 1.0,
+      "lang": "en"
+    },
+    {
+      "timestamp": "2026-05-01T00:22:51.643518",
+      "user": "DBMS ಎಂದರೇನು?",
+      "bot": "ವಿವರಣೆ: DBMS ಡೇಟಾಬೇಸ್ ನಿರ್ವಹಣೆಯ ಸಾಫ್ಟ್‌ವೇರ್.\nಪ್ರಕಾರಗಳು: ಹೈರಾರ್ಕಿಕಲ್, ನೆಟ್ವರ್ಕ್, ರಿಲೇಶನಲ್.\nಬಳಕೆ: ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ. [dbms:100%]",
+      "intent": "detected",
+      "confidence": 

@@ -1,0 +1,9 @@
+{
+  "session_id": "session_1777377831",
+  "history": [
+    {
+      "timestamp": "2026-04-28T17:34:02.318854",
+      "user": "hello",
+      "bot": "📌 English:\nWelcome! How may I assist?\n\n📌 Hindi:\nNamaste! Aap kaise ho?\n\n📌 Kannada (ಕನ್ನಡ):\nಸ್ವಾಗತ! ನಾನು ನಿಮ್ಮ ಸಹಾಯಕ ಆಗಿರುವೆ [greeting:100%]",
+      "intent": "detected",
+      "confidence": 
